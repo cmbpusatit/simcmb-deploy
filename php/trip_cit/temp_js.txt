@@ -1,0 +1,203 @@
+            <?php } else { ?>
+            <p align="center">Tidak ada data untuk periode yang dipilih.</p>
+            <?php } ?>
+        </td>
+    </tr>
+    <tr>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+    <script>
+        const dateCount = <?= count($date_range) ?>;
+        const originalTotals = <?php echo json_encode(array_values($daily_totals)); ?>;
+        const originalGrandTotal = <?= $grand_total ?>;
+        const originalOverLimit = <?= $grand_over_limit ?>;
+        const periodKey = '<?= $period_key ?>';
+        
+        let manualData = <?php echo json_encode($saved_manual_data); ?>;
+        let nextIndex = <?php echo empty($saved_manual_data) ? 0 : max(array_keys($saved_manual_data)) + 1; ?>;
+        
+        function addManualRow() {
+            const tbody = document.querySelector('table[border="1"] tbody');
+            const grandTotalRow = document.getElementById('grand-total-row');
+            
+            while (manualData.hasOwnProperty(nextIndex)) {
+                nextIndex++;
+            }
+            
+            const rowIndex = nextIndex++;
+            manualData[rowIndex] = { name: '', values: new Array(dateCount).fill(0), ol_total: 0 };
+            
+            const newRow = document.createElement('tr');
+            newRow.className = 'manual-row';
+            newRow.dataset.index = rowIndex;
+            newRow.innerHTML = `
+                <td align="center">${document.querySelectorAll('tbody tr:not(.grand-total-row)').length + 1}</td>
+                <td><input type="text" placeholder="Nama Nasabah" onkeypress="handleEnter(event, ${rowIndex}, 'name')" onblur="finishEdit(${rowIndex}, 'name', this.value)"></td>
+                ${Array(dateCount).fill().map((_, i) => `<td align="center"><input type="number" min="0" value="0" onkeypress="handleEnter(event, ${rowIndex}, ${i})" onblur="finishEdit(${rowIndex}, ${i}, this.value)"></td>`).join('')}
+                <td align="center" class="row-total">0</td>
+                <td align="center" class="editable-cell row-ol" onclick="editCell(${rowIndex}, 'ol', this)">0</td>
+                <td align="center" class="noprint"><button class="delete-btn" onclick="deleteRow(${rowIndex})">Delete</button></td>
+            `;
+            
+            tbody.insertBefore(newRow, grandTotalRow);
+        }
+        
+        function handleEnter(event, rowIndex, field) {
+            if (event.key === 'Enter') {
+                finishEdit(rowIndex, field, event.target.value);
+            }
+        }
+        
+        function finishEdit(rowIndex, field, value) {
+            if (!manualData[rowIndex]) {
+                manualData[rowIndex] = { name: '', values: new Array(dateCount).fill(0), ol_total: 0 };
+            }
+            
+            if (field === 'name') {
+                manualData[rowIndex].name = value;
+            } else if (field === 'ol') {
+                manualData[rowIndex].ol_total = parseInt(value) || 0;
+            } else {
+                manualData[rowIndex].values[field] = parseInt(value) || 0;
+            }
+            
+            const row = document.querySelector(`[data-index="${rowIndex}"]`);
+            if (row) {
+                if (field === 'name') {
+                    const cell = row.cells[1];
+                    cell.className = 'editable-cell';
+                    cell.innerHTML = value || 'Nama Nasabah';
+                    cell.onclick = () => editCell(rowIndex, 'name', cell);
+                } else if (field === 'ol') {
+                    const cell = row.cells[2 + dateCount + 1];
+                    const displayValue = parseInt(value) || 0;
+                    cell.className = 'editable-cell row-ol';
+                    cell.innerHTML = displayValue > 0 ? displayValue : '0';
+                    cell.onclick = () => editCell(rowIndex, 'ol', cell);
+                } else {
+                    const cell = row.cells[2 + field];
+                    const displayValue = parseInt(value) || 0;
+                    cell.className = 'editable-cell';
+                    cell.innerHTML = displayValue > 0 ? displayValue : '-';
+                    cell.onclick = () => editCell(rowIndex, field, cell);
+                }
+            }
+            
+            updateTotals();
+            saveData();
+        }
+        
+        function editCell(rowIndex, field, element) {
+            const currentValue = field === 'name' ? manualData[rowIndex].name : 
+                                field === 'ol' ? (manualData[rowIndex].ol_total || 0) : 
+                                manualData[rowIndex].values[field];
+            const inputType = field === 'name' ? 'text' : 'number';
+            const placeholder = field === 'name' ? 'Nama Nasabah' : '0';
+            
+            element.onclick = null;
+            element.className = '';
+            
+            const fieldParam = field === 'name' ? "'name'" : field === 'ol' ? "'ol'" : field;
+            element.innerHTML = `<input type="${inputType}" value="${currentValue}" onkeypress="handleEnter(event, ${rowIndex}, ${fieldParam})" onblur="finishEdit(${rowIndex}, ${fieldParam}, this.value)" ${inputType === 'number' ? 'min="0"' : ''} placeholder="${placeholder}" style="width: 50px; text-align: center; border: 1px solid #ccc;">`;
+            
+            const input = element.querySelector('input');
+            input.focus();
+            input.select();
+        }
+        
+        function updateTotals() {
+            const dailyTotals = [...originalTotals];
+            let grandTotal = originalGrandTotal;
+            let grandOL = originalOverLimit;
+            
+            for (const rowIndex in manualData) {
+                const row = manualData[rowIndex];
+                if (!row || !row.values) continue;
+                
+                let rowTotal = 0;
+                for (let i = 0; i < row.values.length; i++) {
+                    const value = row.values[i] || 0;
+                    if (i < dailyTotals.length) {
+                        dailyTotals[i] += value;
+                        rowTotal += value;
+                    }
+                }
+                
+                const manualRow = document.querySelector(`[data-index="${rowIndex}"]`);
+                if (manualRow) {
+                    const rowTotalCell = manualRow.querySelector('.row-total');
+                    if (rowTotalCell) rowTotalCell.textContent = rowTotal;
+                }
+                
+                grandTotal += rowTotal;
+                grandOL += (row.ol_total || 0);
+            }
+            
+            const grandTotalRow = document.getElementById('grand-total-row');
+            grandTotalRow.innerHTML = `
+                <td align="center" colspan="2">GRAND TOTAL</td>
+                ${dailyTotals.map(total => `<td align="center">${total}</td>`).join('')}
+                <td align="center">${grandTotal}</td>
+                <td align="center">${grandOL}</td>
+                <td class="noprint"></td>
+            `;
+        }
+        
+        function saveData() {
+            fetch('', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `action=save&period_key=${periodKey}&manual_data=${encodeURIComponent(JSON.stringify(manualData))}`
+            });
+        }
+        
+        function deleteRow(rowIndex) {
+            if (confirm('Are you sure you want to delete this row?')) {
+                fetch('', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: `action=delete&period_key=${periodKey}&row_index=${rowIndex}`
+                }).then(() => {
+                    const params = new URLSearchParams();
+                    params.set('p_tgl_awal', '<?= $p_tgl_awal ?>');
+                    params.set('p_tgl_akhir', '<?= $p_tgl_akhir ?>');
+                    window.location.href = 'trip_rekap_harian.php?' + params.toString();
+                });
+            }
+        }
+        
+        function updateRowNumbers() {
+            const rows = document.querySelectorAll('tbody tr:not(.grand-total-row)');
+            rows.forEach((row, index) => {
+                row.cells[0].textContent = index + 1;
+            });
+        }
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            updateTotals();
+        });
+        
+        function refresh() {
+            const params = new URLSearchParams();
+            params.set('p_tgl_awal', '<?= $p_tgl_awal ?>');
+            params.set('p_tgl_akhir', '<?= $p_tgl_akhir ?>');
+            window.location.href = 'trip_rekap_harian.php?' + params.toString();
+        }
+
+        function print_view() {
+            window.print();
+        }
+
+        var isprint = "<?php echo (isset($_REQUEST['print']) ? 'Y' : 'N')?>";
+        if(isprint == 'Y'){
+            window.onload = function() {
+                window.print();  
+                window.onafterprint = function() {
+                    window.close(); 
+                };
+            };
+        }
+    </script>
+</body>
+</html>

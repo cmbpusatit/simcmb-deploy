@@ -1,0 +1,292 @@
+BODY,
+tr,
+td {
+   font-family: Helvetica, Arial, sans-serif;
+   font-size: 11px;
+   scrollbar-3dlight-color: #9FD468;
+   scrollbar-arrow-color: #9FD468;
+   scrollbar-base-color: #6BA730;
+   scrollbar-darkshadow-color: Black;
+   scrollbar-face-color: #6BA730;
+   scrollbar-highlight-color: #9FD468;
+   scrollbar-shadow-color: #9FD468;
+   scrollbar-track-color: #9FD468;
+}
+
+
+a:hover {
+   text-decoration: overline;
+   font-weight: bold;
+}
+
+
+.boxform {
+   BORDER-BOTTOM: #B0FF82 thin groove;
+   BORDER-LEFT: #B0FF82 thin groove;
+   BORDER-RIGHT: #B0FF82 thin groove;
+   BORDER-TOP: #B0FF82 thin groove;
+   FONT-FAMILY: Arial, Helvetica, sans-serif;
+   FONT-SIZE: 11px;
+   background: #F7FFF2;
+}
+
+.boxnobdr {
+   BORDER-BOTTOM: 1px;
+   BORDER-LEFT: 1px;
+   BORDER-RIGHT: 1px;
+   BORDER-TOP: 1px;
+   FONT-FAMILY: Arial;
+   FONT-SIZE: 11 px;
+}
+
+.boxhejo {
+   BORDER-BOTTOM: #CACACA thin groove;
+   BORDER-LEFT: #CACACA thin groove;
+   BORDER-RIGHT: #CACACA thin groove;
+   BORDER-TOP: #CACACA thin groove;
+   FONT-FAMILY: Arial;
+   SIZE: 9px;
+   color: #15165E;
+   background: #00FF33;
+}
+
+.boxlog {
+   BORDER-BOTTOM: #999999 thin groove;
+   BORDER-LEFT: #999999 thin groove;
+   BORDER-RIGHT: #999999 thin groove;
+   BORDER-TOP: #999999 thin groove;
+   FONT-FAMILY: Arial;
+   FONT-SIZE: 11 px;
+   background: #FFFFFF;
+}
+
+.bStyle {
+   BORDER-BOTTOM: #999999 thin groove;
+   BORDER-LEFT: #999999 thin groove;
+   BORDER-RIGHT: #999999 thin groove;
+   BORDER-TOP: #999999 thin groove;
+   FONT-FAMILY: Verdana;
+   FONT-SIZE: xx-small;
+   FONT-WEIGHT: bold;
+   background: #EBEBEB;
+}
+
+select {
+   background: #F7FFF2;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 11px;
+}
+
+textarea {
+   BORDER-BOTTOM: #B0FF82 thin groove;
+   BORDER-LEFT: #B0FF82 thin groove;
+   BORDER-RIGHT: #B0FF82 thin groove;
+   BORDER-TOP: #B0FF82 thin groove;
+   background: #F7FFF2;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 11px;
+}
+
+.title {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: bold;
+   color: #418101;
+}
+
+.titlebig {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 20px;
+   color: #FFFFFF;
+
+}
+
+.query {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: bold;
+   color: #666666;
+}
+
+.greeting {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 14px;
+   color: #2C1858;
+}
+
+.tlabel {
+   background: #EAFFDD;
+}
+
+.tfield {
+   background: #F3FFEC;
+}
+
+.list01 {
+   background: #F1F9E8;
+}
+
+.list02 {
+   background: #E9F5DC;
+}
+
+.putih {
+   font-family: Arial;
+   font-size: 9px;
+   BORDER-BOTTOM: #B0FF82 thin groove;
+   BORDER-LEFT: #B0FF82 thin groove;
+   BORDER-RIGHT: #B0FF82 thin groove;
+   BORDER-TOP: #B0FF82 thin groove;
+
+}
+
+.dotskiribawah {
+   BORDER-RIGHT: #3a3a3a 0px dotted;
+   BORDER-TOP: #3a3a3a 0px dotted;
+   BORDER-LEFT: #3a3a3a 1px dotted;
+   BORDER-BOTTOM: #3a3a3a 1px dotted
+}
+
+.dotskananbawah {
+   BORDER-RIGHT: #3a3a3a 1px dotted;
+   BORDER-TOP: #3a3a3a 0px dotted;
+   BORDER-LEFT: #3a3a3a 0px dotted;
+   BORDER-BOTTOM: #3a3a3a 1px dotted
+}
+
+.dotsbawah {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 0px dotted;
+   BORDER-TOP: #3a3a3a 0px dotted;
+   BORDER-LEFT: #3a3a3a 0px dotted;
+   BORDER-BOTTOM: #3a3a3a 1px dotted
+}
+
+.dotsall {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 1px dotted;
+   BORDER-TOP: #3a3a3a 1px dotted;
+   BORDER-LEFT: #3a3a3a 1px dotted;
+   BORDER-BOTTOM: #3a3a3a 1px dotted
+}
+
+.kiatba {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 0px;
+   BORDER-TOP: #3a3a3a 1px thin groove;
+   BORDER-LEFT: #3a3a3a 1px thin groove;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.kaatba {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 1px thin groove;
+   BORDER-TOP: #3a3a3a 1px thin groove;
+   BORDER-LEFT: #3a3a3a 0px thin groove;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.kiba {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 0px;
+   BORDER-TOP: #3a3a3a 0px;
+   BORDER-LEFT: #3a3a3a 1px thin groove;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.kaba {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 1px thin groove;
+   BORDER-TOP: #3a3a3a 0px;
+   BORDER-LEFT: #3a3a3a 0px;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.kikaat {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 1px thin groove;
+   BORDER-TOP: #3a3a3a 1px thin groove;
+   BORDER-LEFT: #3a3a3a 1px thin groove;
+   BORDER-BOTTOM: #3a3a3a 0px
+}
+
+.kikaba {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 1px thin groove;
+   BORDER-TOP: #3a3a3a 0px;
+   BORDER-LEFT: #3a3a3a 1px thin groove;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.kiri {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 0px;
+   BORDER-TOP: #3a3a3a 0px;
+   BORDER-LEFT: #3a3a3a 1px thin groove;
+   BORDER-BOTTOM: #3a3a3a 0px
+}
+
+.kabeh {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 1px thin groove;
+   BORDER-TOP: #3a3a3a 1px thin groove;
+   BORDER-LEFT: #3a3a3a 1px thin groove;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.ngisor {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-BOTTOM: #3a3a3a 1px thin groove
+}
+
+.lineall {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a thin groove;
+   BORDER-TOP: #3a3a3a thin groove;
+   BORDER-LEFT: #3a3a3a thin groove;
+   BORDER-BOTTOM: #3a3a3a thin groove;
+   background: #E9F5DC
+}
+
+.linenoright {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 10px;
+   BORDER-RIGHT: #3a3a3a 0px;
+   BORDER-TOP: #3a3a3a thin groove;
+   BORDER-LEFT: #3a3a3a thin groove;
+   BORDER-BOTTOM: #3a3a3a thin groove;
+   background: #E9F5DC
+}
+
+@media print {
+   .noprint {
+      display: none;
+   }
+
+
+   th {
+      font-family: Arial;
+      color: black;
+      background-color: lightgrey;
+   }
+
+   thead {
+      display: table-header-group;
+   }
+
+   tbody {
+      display: table-row-group;
+   }
+}

@@ -1,0 +1,26 @@
+# Upload & media files
+../erp_91763574/upload/
+../RBC_CRM/
+../RBC_BACKUP_CRM/
+../RBC_BACKUP/
+upload/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Temp & log files
+/tmp/
+*.log
+debug_*.php
+
+# Config sensitif
+../include/mainconfig.php
+
+# OS files
+.DS_Store
+Thumbs.db

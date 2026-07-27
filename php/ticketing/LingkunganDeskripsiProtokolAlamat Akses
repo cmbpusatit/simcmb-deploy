@@ -1,0 +1,16 @@
+LingkunganDeskripsiProtokolAlamat Akses (Domain/IP)Contoh Base URLKeteranganDevelopment (DEV)Digunakan untuk pengujian integrasi awal, pengembangan fitur baru, dan staging sebelum rilis resmi.HTTP/HTTPS[Masukkan IP atau Domain DEV di sini]https://dev-api.ptcmb.co.id/v1/Data bersifat tidak permanen dan bisa berubah sewaktu-waktu.Production (PROD)Lingkungan live yang digunakan untuk transaksi dan operasional sesungguhnya.HTTPS[Masukkan IP atau Domain PROD di sini]https://api.ptcmb.co.id/v1/Hanya digunakan untuk data dan transaksi riil. Wajib menggunakan protokol aman (HTTPS).
+
+
+Production:
+Host CMBSRV_SCALA
+  HostName 78.128.8.83
+  User cmbsrv1
+  Port 6543
+base url: https://drc.simcmbonline.com/erp/main.php
+
+Development:
+Host CMBSRV
+  HostName 113.20.28.16
+  User cmbsrv
+  port 22
+base url: kita belum menggunakan ini, gimana cara liat udah ada domain atau belum vps nya ada di ardhosting

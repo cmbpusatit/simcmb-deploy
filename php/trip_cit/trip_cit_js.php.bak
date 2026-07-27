@@ -1,0 +1,1176 @@
+<script>
+
+    function getDateTimeYmdhis() {
+        let now = new Date();
+
+        let year = now.getFullYear();
+        let month = String(now.getMonth() + 1).padStart(2, '0'); // 01-12
+        let day = String(now.getDate()).padStart(2, '0'); // 01-31
+        let hours = String(now.getHours()).padStart(2, '0'); // 00-23
+        let minutes = String(now.getMinutes()).padStart(2, '0'); // 00-59
+        let seconds = String(now.getSeconds()).padStart(2, '0'); // 00-59
+
+        return `${year}${month}${day}${hours}${minutes}${seconds}`;
+    }
+
+    function formatTglIndo(tanggal) {
+        let bulanIndo = [
+            "Januari", "Februari", "Maret", "April", "Mei", "Juni",
+            "Juli", "Agustus", "September", "Oktober", "November", "Desember"
+        ];
+
+        let dateObj = new Date(tanggal);
+        if (isNaN(dateObj)) return "Tanggal tidak valid"; // Validasi jika tanggal tidak sesuai
+
+        let hari = dateObj.getDate();
+        let bulan = dateObj.getMonth();
+        let tahun = dateObj.getFullYear();
+
+        return `${hari} ${bulanIndo[bulan]} ${tahun}`;
+    }
+
+    function refresh() {
+        document.location.href = "trip_cit_index.php"
+    }
+
+    function resetForm() {
+        $("#popupForm")[0].reset();
+        $("#p_id").val("");
+        $("#popupForm .chosen-select").empty().trigger("chosen:updated");
+
+        load_jenis()
+        load_vendor()
+    }
+
+    function resetForm3() {
+        $("#popupForm3")[0].reset();
+        $("#popupForm3 .chosen-select").empty().trigger("chosen:updated");
+        load_valuta()
+        load_denom()
+    }
+
+    function cek_form() {
+        var form = document.popupForm;
+
+        // Menelusuri semua elemen input dalam form yang memiliki atribut required
+        for (var i = 0; i < form.elements.length; i++) {
+            var el = form.elements[i];
+
+            // Lewati elemen dengan ID 'p_id' dan elemen yang tidak memiliki atribut 'required'
+            if (el.id === "p_id" || !el.hasAttribute('required')) continue;
+
+            // Ambil nilai elemen
+            var value = el.value.trim();
+
+            // Validasi: jika elemen kosong
+            if (value.length == 0) {
+                showToast("info", el.id.replace('p_', '').replace('_', ' ') + " tidak boleh kosong..");
+                el.focus();
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+
+    function focusNext(elemName, evt) {
+        evt = (evt) ? evt : event;
+        var charCode = (evt.charCode) ? evt.charCode :
+            ((evt.which) ? evt.which : evt.keyCode);
+        if (charCode == 13) {
+            document.getElementById(elemName).focus();
+            return false;
+        }
+        return true;
+    }
+
+    function panggil(elem) {
+        var lain = [];
+
+        $('#popupForm').find('*').each(function () {
+            var id = $(this).attr('id');
+            if (id) {
+                lain.push(id);
+            }
+        });
+
+        for (i = 0; i < lain.length; i++) {
+            if (lain[i] == elem) {
+                document.getElementById(elem).style.background = '#FFFF99';
+            } else {
+                document.getElementById(lain[i]).style.background = '#FFFFFF';
+            }
+        }
+    }
+
+    load_jenis()
+    function load_jenis() {
+
+        let f_jenis = '<?= $f_jenis ?>';
+
+        $.ajax({
+            url: 'get_data_jenis.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { f_jenis: f_jenis },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#f_jenis")
+                select.empty()
+                select.html(response.data)
+                select.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+        $.ajax({
+            url: 'get_data_jenis.php?noall=1',
+            type: 'POST',
+            dataType: 'json',
+            data: { f_jenis: f_jenis },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_jenis")
+                select.empty()
+                select.html(response.data)
+                select.trigger('chosen:updated');
+
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+    }
+
+    load_vendor()
+    function load_vendor() {
+
+        let f_kode_vendor = '<?= $f_kode_vendor ?>';
+
+        $.ajax({
+            url: 'get_data_vendor.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { f_kode_vendor: f_kode_vendor },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#f_kode_vendor")
+                select.empty()
+                select.html(response.data)
+                select.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+        $.ajax({
+            url: 'get_data_vendor.php?noall=1',
+            type: 'POST',
+            dataType: 'json',
+            data: { f_kode_vendor: f_kode_vendor },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_kode_vendor")
+                select.empty()
+                select.html(response.data)
+                select.trigger('chosen:updated');
+
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+    }
+
+    function load_nasabah(nasabah = '') {
+
+        let p_jenis = $('#p_jenis').val();
+        let p_kode_vendor = $('#p_kode_vendor').val();
+
+        $.ajax({
+            url: 'get_data_nasabah.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { p_jenis: p_jenis, p_kode_vendor: p_kode_vendor },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_nasabah")
+                select.empty()
+                select.html(response.data)
+                select.val(nasabah)
+                select.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+    }
+
+    function load_nasabah_tujuan(tujuan = '') {
+
+        let p_jenis = $('#p_jenis').val();
+        let p_kode_vendor = $('#p_kode_vendor').val();
+
+        $.ajax({
+            url: 'get_data_nasabah_tujuan.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { p_jenis: p_jenis, p_kode_vendor: p_kode_vendor },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_tujuan")
+                select.empty()
+                select.html(response.data)
+                select.val(tujuan)
+                select.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+    }
+
+    function load_pegawai(petugas = '', pengawal = '', driver = '') {
+
+        let p_kode_vendor = $('#p_kode_vendor').val();
+
+        $.ajax({
+            url: 'get_data_pegawai.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { p_kode_vendor: p_kode_vendor },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_petugas")
+                select.empty()
+                select.html(response.data)
+                select.val(petugas)
+                select.trigger('chosen:updated');
+
+                var select2 = $("#p_pengawal")
+                select2.empty()
+                select2.html(response.data)
+                select2.val(pengawal)
+                select2.trigger('chosen:updated');
+
+                var select3 = $("#p_driver")
+                select3.empty()
+                select3.html(response.data)
+                select3.val(driver)
+                select3.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+    }
+
+    function load_detail() {
+        load_nasabah()
+        load_nasabah_tujuan()
+        load_pegawai()
+    }
+
+    function tambah() {
+        resetForm()
+        $("#dialog-form").dialog("option", "title", "Tambah Trip CIT");
+        $("#dialog-form").data("callback", function () {
+
+            if (cek_form()) {
+
+                let formData = new FormData(document.getElementById("popupForm"));
+
+                $.ajax({
+                    url: 'trip_cit_add.php',
+                    type: 'POST',
+                    dataType: 'json',
+                    data: formData,
+                    processData: false,
+                    contentType: false,
+                    success: function (response) {
+
+                        if (response.status) {
+                            showToast("success", response.message);
+                        } else {
+                            showToast("error", response.message);
+                        }
+
+                        reloadGrid()
+
+                        $("#dialog-form").dialog("close");
+
+                    },
+                    error: function (xhr, status, error) {
+                        showToast("error", "Terjadi kesalahan saat tambah data.");
+                    }
+                });
+            }
+
+        }).dialog("open");
+    }
+
+    function edit(p_id) {
+        resetForm()
+        $.ajax({
+            url: 'get_data_by_id.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { p_id: p_id },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                    return false
+                }
+
+                $('#p_id').val(response.data.ID)
+                $('#p_tanggal').val(response.data.TANGGAL)
+                $('#p_nomor_or').val(response.data.NOMOR_OR)
+
+                let select1 = $('#p_jenis')
+                select1.val(response.data.JENIS_ID)
+                select1.trigger('chosen:updated');
+
+                let select2 = $('#p_kode_vendor')
+                select2.val(response.data.KODE_VENDOR)
+                select2.trigger('chosen:updated');
+
+                let nasabah = response.data.NASABAH_TYPE + '#*#' + response.data.NASABAH_ID + '#*#' + response.data.NASABAH_SPK_NO + '#*#' + response.data.NASABAH_SPK_FILE + '#*#' + response.data.NASABAH_NAMA + '#*#' + response.data.NASABAH_LOKASI + '#*#' + response.data.NASABAH_PREMI_CIT + '#*#' + response.data.NASABAH_PREMI_CIS + '#*#' + response.data.NASABAH_FEE_OL + '#*#' + response.data.NASABAH_FEE_INVOICE
+
+                load_nasabah(nasabah)
+
+                let tujuan = response.data.TUJUAN_TYPE + '#*#' + response.data.TUJUAN_ID + '#*#' + response.data.TUJUAN_NAMA + '#*#' + response.data.TUJUAN_LOKASI
+
+                load_nasabah_tujuan(tujuan)
+
+                let petugas = response.data.PETUGAS_ID + '#*#' + response.data.PETUGAS_NIP + '#*#' + response.data.PETUGAS_NAMA
+
+                let pengawal = response.data.PENGAWAL_ID + '#*#' + response.data.PENGAWAL_NIP + '#*#' + response.data.PENGAWAL_NAMA
+
+                let driver = response.data.DRIVER_ID + '#*#' + response.data.DRIVER_NIP + '#*#' + response.data.DRIVER_NAMA
+
+                load_pegawai(petugas, pengawal, driver)
+
+                $('#p_kendaraan_nama').val(response.data.KENDARAAN_NAMA)
+                $('#p_kendaraan_nopol').val(response.data.KENDARAAN_NOPOL)
+                $('#p_keterangan').val(response.data.KETERANGAN)
+
+                $("#dialog-form").dialog("option", "title", "Edit Trip CIT");
+                $("#dialog-form").data("callback", function () {
+
+                    if (cek_form()) {
+
+                        let formData = new FormData(document.getElementById("popupForm"));
+
+                        $.ajax({
+                            url: 'trip_cit_add.php',
+                            type: 'POST',
+                            dataType: 'json',
+                            data: formData,
+                            processData: false,
+                            contentType: false,
+                            success: function (response) {
+
+                                if (response.status) {
+                                    showToast("success", response.message);
+                                } else {
+                                    showToast("error", response.message);
+                                }
+
+                                reloadGrid()
+
+                                $("#dialog-form").dialog("close");
+
+                            },
+                            error: function (xhr, status, error) {
+                                showToast("error", "Terjadi kesalahan saat tambah data.");
+                            }
+                        });
+                    }
+
+                }).dialog("open");
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+    }
+
+    function view(p_id) {
+        $.ajax({
+            url: 'get_data_by_id.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { p_id: p_id },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                    return false
+                }
+
+                $('#v_tanggal').text(formatTglIndo(response.data.TANGGAL))
+                $('#v_nomor_or').text(response.data.NOMOR_OR)
+                $('#v_kode_vendor').text(response.data.KODE_VENDOR)
+                $('#v_jenis').text(response.data.JENIS_NAMA)
+                $('#v_kode_vendor').text(response.data.KODE_VENDOR)
+                $('#v_nasabah').text(response.data.NASABAH_NAMA + ' ' + response.data.NASABAH_LOKASI)
+                $('#v_tujuan').text(response.data.TUJUAN_NAMA + ' ' + response.data.TUJUAN_LOKASI)
+
+                $('#v_petugas').text(response.data.PETUGAS_NAMA + ' - ' + response.data.PETUGAS_NIP)
+                $('#v_pengawal').text(response.data.PENGAWAL_NAMA + ' - ' + response.data.PENGAWAL_NIP)
+                $('#v_driver').text(response.data.DRIVER_NAMA + ' - ' + response.data.DRIVER_NIP)
+
+                $('#v_kendaraan').text(response.data.KENDARAAN_NAMA + ' ' + response.data.KENDARAAN_NOPOL)
+
+                $('#v_keterangan').text(response.data.KETERANGAN)
+                $('#v_tanggal_kurs').text(formatTglIndo(response.data.KURS_TANGGAL))
+
+                $('#v_created_by').text(response.data.CREATED_BY)
+                $('#v_created_at').text(response.data.CREATED_AT)
+                $('#v_updated_by').text(response.data.UPDATED_BY)
+                $('#v_updated_at').text(response.data.UPDATED_AT)
+
+                if ($("#grid2")[0].grid) {
+                    $("#grid2").jqGrid("GridUnload");
+                }
+
+                $("#grid2").jqGrid({
+                    url: "tabel_data_sub_json.php",
+                    postData: { p_id_hdr: p_id },
+                    datatype: "json",
+                    colModel: [
+                        { name: "NO", label: "NO.", key: true, align: "center", classes: 'word-wrap' },
+                        { name: "VALUTA_KODE", label: "VALUTA", align: "center", classes: 'word-wrap' },
+                        { name: "TOTAL_LEMBAR", label: "TOTAL LEMBAR", align: "right", classes: 'word-wrap' },
+                        { name: "TOTAL_NOMINAL_RP", label: "TOTAL NOMINAL (Rp.)", align: "right", classes: 'word-wrap' },
+                        { name: "ID", label: "#", align: "center", formatter: actionFormatter, classes: 'word-wrap' }
+                    ],
+                    viewrecords: true,
+                    rowNum: 10,
+                    pager: "#pager2",
+                    rowList: [10, 50, 100, 1000],
+                    autowidth: true,
+                    sortname: "ID",
+                    sortorder: "DESC",
+                    emptyrecords: "",
+                    loadComplete: function (data) {
+                        let grid = $("#grid2");
+                        let colSpan = grid.getGridParam("colModel").length;
+
+                        $("#subTotalRow2").remove();
+                        $("#grandTotalRow2").remove();
+
+                        // Hitung subtotal per halaman
+                        var subtotal = 0;
+                        var subtotal_nominal = 0;
+                        for (var i = 0; i < data.rows.length; i++) {
+                            subtotal += parseFloat(data.rows[i].TOTAL_LEMBAR) || 0;
+                            subtotal_nominal += parseFloat(data.rows[i].TOTAL_NOMINAL) || 0;
+                        }
+
+
+                        // Tampilkan subtotal di footer
+
+                        if(subtotal > 0 && subtotal_nominal > 0){
+
+                            grid.parents(".ui-jqgrid-bdiv").find("table.main-table2").append(`
+                                <tr id="subTotalRow2" role="row" class="ui-widget-content jqgrow ui-row-ltr">
+                                    <td colspan="2" style="text-align: right; font-weight: bold;">Sub Total:</td>
+                                    <td style="text-align: right;font-weight: bold;">${subtotal.toLocaleString()}</td>
+                                    <td style="text-align: right;font-weight: bold;">Rp. ${subtotal_nominal.toLocaleString()}</td>
+                                    <td></td>
+                                </tr>
+                            `);
+
+                        }
+
+                        // Ambil Grand Total dari server dan buat baris tambahan
+                        if (data.userData && data.userData.GRAND_TOTAL && data.userData.GRAND_TOTAL_NOMINAL) {
+
+                            grid.parents(".ui-jqgrid-bdiv").find("table.main-table2").append(`
+                                <tr id="grandTotalRow2" role="row" class="ui-widget-content jqgrow ui-row-ltr">
+                                    <td colspan="2" style="text-align: right; font-weight: bold;">Grand Total:</td>
+                                    <td style="text-align: right;font-weight: bold;">${data.userData.GRAND_TOTAL.toLocaleString()}</td>
+                                    <td style="text-align: right;font-weight: bold;">Rp. ${data.userData.GRAND_TOTAL_NOMINAL.toLocaleString()}</td>
+                                    <td></td>
+                                </tr>
+                            `);
+                        }
+
+
+                        if (!data || data.rows.length === 0) {
+                            let emptyRow = `
+                                <tr class="no-data">
+                                    <td colspan="${colSpan}" style="text-align: center; color: #888; font-size: 14px;">
+                                        No data available
+                                    </td>
+                                </tr>
+                            `;
+
+                            $("#grid2 tbody").append(emptyRow);
+                        }
+
+                    }
+                });
+
+
+                //pencarian
+                $("#searchBox2").on("keyup", function () {
+                    let searchText = $(this).val().toLowerCase();
+                    let grid = $("#grid2");
+
+                    grid.jqGrid("setGridParam", {
+                        postData: { searchText: searchText },
+                        page: 1
+                    }).trigger("reloadGrid");
+
+                });
+
+                function actionFormatter(cellvalue, options, rowObject) {
+                    // let id = rowObject.ID;
+                    // return `<a href="javascript:void(0)" onClick="hapus(${id})"><img src="../images/ico/hapus.png" border="0" onMouseOver="showhint('Hapus Data !', this, event, '80px')" /></a>`;
+
+                    return ``;
+                }
+
+                $("#dialog-view").dialog("option", "title", "Detail Trip CIT");
+                $("#dialog-view").dialog("open");
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+    }
+
+    function load_valuta() {
+
+        $.ajax({
+            url: 'get_data_valuta.php',
+            type: 'POST',
+            dataType: 'json',
+            data: '',
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_valuta_kode3")
+                select.empty()
+                select.html(response.data)
+                select.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+    }
+
+    function load_denom() {
+
+        let p_valuta_kode3 = $('#p_valuta_kode3').val();
+
+        $.ajax({
+            url: 'get_data_denom.php',
+            type: 'POST',
+            dataType: 'json',
+            data: { p_valuta_kode3: p_valuta_kode3 },
+            success: function (response) {
+
+                if (!response.status) {
+                    showToast("error", response.message);
+                }
+
+                var select = $("#p_denom3")
+                select.empty()
+                select.html(response.data)
+                select.trigger('chosen:updated');
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat mengambil data.");
+            }
+        });
+
+    }
+
+    function input_detail(p_id) {
+
+        $('#p_id3').val(p_id)
+
+        if ($("#grid3")[0].grid) {
+            $("#grid3").jqGrid("GridUnload");
+        }
+
+        $("#grid3").jqGrid({
+            url: "tabel_data_sub_json.php",
+            postData: { p_id_hdr: p_id },
+            datatype: "json",
+            colModel: [
+                { name: "NO", label: "NO.", key: true, align: "center", classes: 'word-wrap' },
+                { name: "VALUTA_KODE", label: "VALUTA", align: "center", classes: 'word-wrap' },
+                { name: "TOTAL_LEMBAR", label: "TOTAL LEMBAR", align: "right", classes: 'word-wrap' },
+                { name: "TOTAL_NOMINAL_RP", label: "TOTAL NOMINAL (Rp.)", align: "right", classes: 'word-wrap' },
+                { name: "ID", label: "#", align: "center", formatter: actionFormatter, classes: 'word-wrap' }
+            ],
+            viewrecords: true,
+            rowNum: 10,
+            pager: "#pager3",
+            rowList: [10, 50, 100, 1000],
+            autowidth: true,
+            sortname: "ID",
+            sortorder: "DESC",
+            emptyrecords: "",
+            userDataOnFooter: true,
+            loadComplete: function (data) {
+                let grid = $("#grid3");
+                let colSpan = grid.getGridParam("colModel").length;
+
+                $("#subTotalRow3").remove();
+                $("#grandTotalRow3").remove();
+
+                // Hitung subtotal per halaman
+                var subtotal = 0;
+                var subtotal_nominal = 0;
+                for (var i = 0; i < data.rows.length; i++) {
+                    subtotal += parseFloat(data.rows[i].TOTAL_LEMBAR) || 0;
+                    subtotal_nominal += parseFloat(data.rows[i].TOTAL_NOMINAL) || 0;
+                }
+
+
+                // Tampilkan subtotal di footer
+                if (subtotal > 0 && subtotal_nominal > 0) {
+
+
+                    grid.parents(".ui-jqgrid-bdiv").find("table.main-table3").append(`
+                        <tr id="subTotalRow3" role="row" class="ui-widget-content jqgrow ui-row-ltr">
+                            <td colspan="${colSpan-3}" style="text-align: right; font-weight: bold;">Sub Total:</td>
+                            <td style="text-align: right;font-weight: bold;">${subtotal.toLocaleString()}</td>
+                            <td style="text-align: right;font-weight: bold;">Rp. ${subtotal_nominal.toLocaleString()}</td>
+                            <td></td>
+                        </tr>
+                    `);
+                }
+
+                // Ambil Grand Total dari server dan buat baris tambahan
+                if (data.userData && data.userData.GRAND_TOTAL && data.userData.GRAND_TOTAL_NOMINAL) {
+
+
+                    grid.parents(".ui-jqgrid-bdiv").find("table.main-table3").append(`
+                        <tr id="grandTotalRow3" role="row" class="ui-widget-content jqgrow ui-row-ltr">
+                            <td colspan="${colSpan-3}" style="text-align: right; font-weight: bold;">Grand Total:</td>
+                            <td style="text-align: right;font-weight: bold;">${data.userData.GRAND_TOTAL.toLocaleString()}</td>
+                            <td style="text-align: right;font-weight: bold;">Rp. ${data.userData.GRAND_TOTAL_NOMINAL.toLocaleString()}</td>
+                            <td></td>
+                        </tr>
+                    `);
+                }
+
+                if (!data || data.rows.length === 0) {
+                    let emptyRow = `
+                        <tr class="no-data">
+                            <td colspan="${colSpan}" style="text-align: center; color: #888; font-size: 14px;">
+                                No data available
+                            </td>
+                        </tr>
+                    `;
+
+                    $("#grid3 tbody").append(emptyRow);
+
+                }
+
+            }
+        });
+
+
+        //pencarian
+        $("#searchBox3").on("keyup", function () {
+            let searchText = $(this).val().toLowerCase();
+            let grid = $("#grid3");
+
+            grid.jqGrid("setGridParam", {
+                postData: { searchText: searchText },
+                page: 1
+            }).trigger("reloadGrid");
+
+        });
+
+        function actionFormatter(cellvalue, options, rowObject) {
+            let id = rowObject.ID;
+            return `<a href="javascript:void(0)" onClick="hapus_detail(${id})"><img src="../images/ico/hapus.png" border="0" onMouseOver="showhint('Hapus Data !', this, event, '80px')" /></a>`;
+        }
+
+        load_valuta()
+
+        $("#dialog-input").dialog("option", "title", "Input Angkutan");
+        $("#dialog-input").dialog("open");
+    }
+
+    function submit_detail() {
+
+        var form = document.popupForm3;
+
+        // Menelusuri semua elemen input dalam form yang memiliki atribut required
+        for (var i = 0; i < form.elements.length; i++) {
+            var el = form.elements[i];
+
+            // Lewati elemen dengan ID 'p_id3' dan elemen yang tidak memiliki atribut 'required'
+            if (el.id === "p_id3" || !el.hasAttribute('required')) continue;
+
+            // Ambil nilai elemen
+            var value = el.value.trim();
+
+            // Validasi: jika elemen kosong
+            if (value.length == 0) {
+                showToast("info", el.id.replace('p_', '').replace('_', ' ') + " tidak boleh kosong..");
+                el.focus();
+                return false;
+            }
+        }
+
+        let formData = new FormData(document.getElementById("popupForm3"));
+
+        $.ajax({
+            url: 'trip_cit_add_detail.php',
+            type: 'POST',
+            dataType: 'json',
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: function (response) {
+
+                if (response.status) {
+                    showToast("success", response.message);
+                } else {
+                    showToast("error", response.message);
+                }
+
+                reloadGrid()
+                reloadGrid3()
+                resetForm3()
+
+                // $("#dialog-input").dialog("close");
+
+            },
+            error: function (xhr, status, error) {
+                showToast("error", "Terjadi kesalahan saat tambah data.");
+            }
+        });
+    }
+
+    function hapus_detail(p_id) {
+        confirm("Apakah anda yakin ingin menghapus data ini?", function () {
+            $.ajax({
+                url: 'trip_cit_hapus_detail.php',
+                type: 'POST',
+                dataType: 'json',
+                data: { p_id: p_id },
+                success: function (response) {
+
+                    if (response.status) {
+                        showToast("success", response.message);
+                    } else {
+                        showToast("error", response.message);
+                    }
+
+                    reloadGrid()
+                    reloadGrid3()
+
+                },
+                error: function (xhr, status, error) {
+                    showToast("error", "Terjadi kesalahan saat menghapus data.");
+                }
+            });
+        });
+    }
+
+    function hapus(p_id) {
+        confirm("Apakah anda yakin ingin menghapus data ini?", function () {
+            $.ajax({
+                url: 'trip_cit_hapus.php',
+                type: 'POST',
+                dataType: 'json',
+                data: { p_id: p_id },
+                success: function (response) {
+
+                    if (response.status) {
+                        showToast("success", response.message);
+                    } else {
+                        showToast("error", response.message);
+                    }
+
+                    reloadGrid()
+
+                },
+                error: function (xhr, status, error) {
+                    showToast("error", "Terjadi kesalahan saat menghapus data.");
+                }
+            });
+        });
+    }
+
+    $(document).ready(function () {
+
+        let f_tgl_awal = '<?= $f_tgl_awal ?>'
+        let f_tgl_akhir = '<?= $f_tgl_akhir ?>'
+        let f_jenis = '<?= $f_jenis ?>'
+        let f_kode_vendor = '<?= $f_kode_vendor ?>'
+
+        $("#grid").jqGrid({
+            url: "tabel_data_json.php",
+            postData: { f_tgl_awal: f_tgl_awal, f_tgl_akhir: f_tgl_akhir, f_jenis: f_jenis, f_kode_vendor: f_kode_vendor },
+            datatype: "json",
+            colModel: [
+                { name: "NO", label: "NO.", width: '40%', key: true, align: "center", classes: 'word-wrap' },
+                { name: "TANGGAL", label: "TANGGAL", align: "left", classes: 'word-wrap', formatter: tglFormatter },
+                { name: "NOMOR_OR", label: "NOMOR OR", align: "center", classes: 'word-wrap' },
+                { name: "NASABAH_NAMA", label: "DARI", align: "left", formatter: dariFormatter, classes: 'word-wrap' },
+                { name: "TUJUAN_NAMA", label: "KE", align: "left", formatter: keFormatter, classes: 'word-wrap' },
+                { name: "PETUGAS_NAMA", label: "PETUGAS", align: "left", formatter: petugasFormatter, classes: 'word-wrap', width: '200' },
+                { name: "TOTAL_LEMBAR", label: "ANGKUTAN", align: "left", formatter: angkutanFormatter, classes: 'word-wrap', width: '250' },
+                { name: "ID", label: "#", align: "center", formatter: actionFormatter, classes: 'word-wrap' }
+            ],
+            viewrecords: true,
+            rowNum: 10,
+            pager: "#pager",
+            rowList: [10, 50, 100, 1000],
+            autowidth: true,
+            sortname: "TANGGAL",
+            sortorder: "DESC",
+            emptyrecords: "",
+            // footerrow: true,
+            userDataOnFooter: true,
+            loadComplete: function (data) {
+                let grid = $("#grid");
+                let colSpan = grid.getGridParam("colModel").length;
+
+                $("#subTotalRow").remove();
+                $("#grandTotalRow").remove();
+
+                // Hitung subtotal per halaman
+                var subtotal = 0;
+                var subtotal_nominal = 0;
+                var trip = 0;
+                for (var i = 0; i < data.rows.length; i++) {
+                    var value = parseFloat(data.rows[i].TOTAL_LEMBAR) || 0;
+                    var value_nominal = parseFloat(data.rows[i].TOTAL_NOMINAL) || 0;
+                    subtotal += value;
+                    subtotal_nominal += value_nominal;
+                    trip++
+                }
+
+                if(subtotal > 0 && subtotal_nominal > 0){
+
+                    // Tampilkan subtotal di footer
+
+                    grid.parents(".ui-jqgrid-bdiv").find("table.main-table").append(`
+                        <tr id="subTotalRow" role="row" class="ui-widget-content jqgrow ui-row-ltr">
+                            <td colspan="6" style="text-align: right; font-weight: bold;">Sub Total:</td>
+                            <td style="text-align: right;font-weight: bold;">
+                                <table style="width:100%">
+                                    <tr>
+                                        <td>${trip}</td>
+                                        <td>&nbsp;</td>
+                                        <td>${subtotal.toLocaleString()}</td>
+                                        <td>Rp. ${subtotal_nominal.toLocaleString()}</td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td></td>
+                        </tr>
+                    `);   
+                }
+
+                // Ambil Grand Total dari server dan buat baris tambahan
+                if (data.userData && data.userData.GRAND_TOTAL && data.userData.GRAND_TOTAL_NOMINAL) {
+
+                    grid.parents(".ui-jqgrid-bdiv").find("table.main-table").append(`
+                        <tr id="grandTotalRow" role="row" class="ui-widget-content jqgrow ui-row-ltr">
+                            <td colspan="6" style="text-align: right; font-weight: bold;">Grand Total:</td>
+                            <td style="text-align: right;font-weight: bold;">
+                                <table style="width:100%">
+                                    <tr>
+                                        <td>${data.userData.GRAND_TOTAL_TRIP}</td>
+                                        <td>&nbsp;</td>
+                                        <td>${data.userData.GRAND_TOTAL.toLocaleString()}</td>
+                                        <td>Rp. ${data.userData.GRAND_TOTAL_NOMINAL.toLocaleString()}</td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td></td>
+                        </tr>
+                    `);
+                }
+
+                if (!data || data.rows.length === 0) {
+                    let emptyRow = `
+                        <tr class="no-data">
+                            <td colspan="${colSpan}" style="text-align: center; color: #888; font-size: 14px;">
+                                No data available
+                            </td>
+                        </tr>
+                    `;
+
+                    $("#grid tbody").append(emptyRow);
+                }
+
+
+                $(".ui-jqgrid tr.jqgrow td").css("white-space", "normal");
+            }
+        });
+
+
+        //pencarian
+        $("#searchBox").on("keyup", function () {
+            let searchText = $(this).val().toLowerCase();
+            let grid = $("#grid");
+
+            grid.jqGrid("setGridParam", {
+                postData: { searchText: searchText },
+                page: 1
+            }).trigger("reloadGrid");
+
+        });
+
+        function tglFormatter(cellvalue, options, rowObject) {
+            let tgl = rowObject.TANGGAL;
+            let jenis = rowObject.JENIS_NAMA;
+            let vendor = rowObject.KODE_VENDOR;
+            return `${tgl}<br>${jenis}<br>${vendor}`;
+        }
+
+        function dariFormatter(cellvalue, options, rowObject) {
+            let nama = rowObject.NASABAH_NAMA;
+            let lokasi = rowObject.NASABAH_LOKASI;
+            return `${nama}<br>${lokasi}`;
+        }
+
+        function keFormatter(cellvalue, options, rowObject) {
+            let nama = rowObject.TUJUAN_NAMA;
+            let lokasi = rowObject.TUJUAN_LOKASI;
+            return `${nama}<br>${lokasi}`;
+        }
+
+        function petugasFormatter(cellvalue, options, rowObject) {
+            let nama_petugas = rowObject.PETUGAS_NAMA;
+            let nip_petugas = rowObject.PETUGAS_NIP;
+            let nama_pengawal = rowObject.PENGAWAL_NAMA;
+            let nip_pengawal = rowObject.PENGAWAL_NIP;
+            let nama_driver = rowObject.DRIVER_NAMA;
+            let nip_driver = rowObject.DRIVER_NIP;
+
+            let nama_kendaraan = rowObject.KENDARAAN_NAMA;
+            let nopol_kendaraan = rowObject.KENDARAAN_NOPOL;
+
+            return `<table style="width:100%">
+                <tr>
+                    <td>Petugas</td>
+                    <td width="5%">:</td>
+                    <td>${nama_petugas} - ${nip_petugas}</td>
+                </tr>
+                <tr>
+                    <td>Pengawal</td>
+                    <td width="5%">:</td>
+                    <td>${nama_pengawal} - ${nip_pengawal}</td>
+                </tr>
+                <tr>
+                    <td>Driver</td>
+                    <td width="5%">:</td>
+                    <td>${nama_driver} - ${nip_driver}</td>
+                </tr>
+                <tr>
+                    <td>Kendaraan</td>
+                    <td width="5%">:</td>
+                    <td>${nama_kendaraan} - ${nopol_kendaraan}</td>
+                </tr>
+            </table>`;
+        }
+
+        function angkutanFormatter(cellvalue, options, rowObject) {
+
+            return rowObject.DETAIL;
+        }
+
+        function actionFormatter(cellvalue, options, rowObject) {
+            let id = rowObject.ID;
+            return `<a href="javascript:view(${id})"><img src="../images/ico/lihat.png" border="0" onMouseOver="showhint('Detail Data !', this, event, '80px')" /></a>&nbsp;<a href="javascript:edit(${id})"><img src="../images/ico/ubah.png" border="0" onMouseOver="showhint('Edit Data !', this, event, '80px')" /></a>&nbsp;<a href="javascript:void(0)" onClick="hapus(${id})"><img src="../images/ico/hapus.png" border="0" onMouseOver="showhint('Hapus Data !', this, event, '80px')" /></a>`;
+        }
+
+    });
+
+    //reload grid
+    function reloadGrid() {
+        $("#grid").jqGrid('setGridParam', {
+            datatype: 'json'
+        }).trigger("reloadGrid", [{ current: true }]); // Agar tetap di halaman saat ini
+    }
+
+    function reloadGrid3() {
+        $("#grid3").jqGrid('setGridParam', {
+            datatype: 'json'
+        }).trigger("reloadGrid", [{ current: true }]); // Agar tetap di halaman saat ini
+    }
+
+    const notyf = new Notyf({
+        duration: 5000,
+        position: { x: "center", y: "top" },
+        types: [
+            {
+                type: "info",
+                background: "#0078D7",
+                icon: {
+                    className: "fas fa-info-circle",
+                    tagName: "i",
+                    color: "white"
+                }
+            },
+            {
+                type: "warning",
+                background: "#FFD700",
+                icon: {
+                    className: "fas fa-exclamation-triangle",
+                    tagName: "i",
+                    color: "white"
+                }
+            }
+        ]
+    });
+
+    function showToast(type, txt) {
+        notyf.open({
+            type: type,
+            message: txt
+        });
+    }
+
+    $(function () {
+        $("#dialog-confirm").dialog({
+            autoOpen: false,
+            resizable: true,
+            height: "auto",
+            width: "auto",
+            modal: true,
+            buttons: {
+                "Ya": function () {
+                    if (typeof $(this).data("callback") === "function") {
+                        $(this).data("callback")(); // Jalankan aksi dinamis
+                    }
+                    $(this).dialog("close");
+                },
+                "Batal": function () {
+                    $(this).dialog("close");
+                }
+            }
+        });
+
+        //dialog form
+        $("#dialog-form").dialog({
+            autoOpen: false,
+            height: "400",
+            modal: true,
+            width: "auto",
+            buttons: {
+                "Submit": function () {
+                    if (typeof $(this).data("callback") === "function") {
+                        $(this).data("callback")(); // Jalankan aksi dinamis
+                    }
+                },
+                "Tutup": function () {
+                    $(this).dialog("close");
+                }
+            }
+        });
+
+        $("#popupForm input, #popupForm textarea").keypress(function (event) {
+            if (event.which === 13) {  // 13 = Enter key
+                event.preventDefault(); // Mencegah submit form default
+                $(".ui-dialog-buttonpane button:contains('Submit')").click(); // Klik tombol "Submit"
+            }
+        });
+
+        //dialog view
+        $("#dialog-view").dialog({
+            autoOpen: false,
+            height: "auto",
+            modal: true,
+            width: "auto",
+            buttons: {
+                "Tutup": function () {
+                    $(this).dialog("close");
+                }
+            }
+        });
+
+        //dialog input
+        $("#dialog-input").dialog({
+            autoOpen: false,
+            height: "auto",
+            modal: true,
+            width: "auto",
+            buttons: {
+                "Tutup": function () {
+                    $(this).dialog("close");
+                }
+            }
+        });
+
+    });
+
+    function confirm(txt, callback) {
+        $("#dialog-text").text(txt);
+        $("#dialog-confirm").data("callback", callback).dialog("open");
+    }
+
+    $(".chosen-select").chosen({
+        no_results_text: "Data tidak ditemukan",
+        width: "100%"
+    });
+
+</script>

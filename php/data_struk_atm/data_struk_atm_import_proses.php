@@ -1,0 +1,180 @@
+<?php     
+//ini_set('memory_limit',-1);
+set_time_limit(600);
+require_once("../../include/sessionchecker.php");  
+require_once("../../include/common.php");  
+require_once("../../include/rupiah.php");  
+require_once("../../include/mainconfig.php");  
+require_once("../../include/db_functions.php");  
+require_once("../../include/theme.php");  
+require_once("../../include/sessioninfo.php");  
+require_once("../../include/excel_reader2.php");
+OpenDb();    
+$s_user = $_SESSION[login];  
+$g_title  			= "data_struk_atm";
+$g_nama_applikasi 	= "cmb";
+$g_nama_user 			= $s_user;
+if ($s_user == "Admin")
+ {
+ $g_nama_user = "Administrator";
+ }
+$g_tanggal_ini 		= date("d")." ".getBulanSingkat(date("m"))." ".date("Y");
+$g_hari_ini 			= GetHari(date("Ymd"));
+$id=$_REQUEST["id"];
+$tanggal=$_REQUEST["tanggal"];
+$type_file=$_REQUEST["type_file"];
+$nama_file=$_REQUEST["nama_file"];
+$txt=$_REQUEST["txt"];
+$remark=$_REQUEST["remark"];
+$created_by=$_REQUEST["created_by"];
+$created_date=$_REQUEST["created_date"];
+$updated_by=$_REQUEST["updated_by"];
+$updated_date=$_REQUEST["updated_date"];
+
+for ($i = 0; $i < count($_FILES['userfile']['name']); $i++) 
+{
+	$userfile = "";  
+	{
+	$fileName = $_FILES["userfile"]["name"][$i];  
+	$fileSize = $_FILES["userfile"]["size"][$i];  
+	$fileError = $_FILES["userfile"]["error"][$i];  
+	$fileType = strtoupper(substr($fileName,-3));
+	if($fileSize > 0 && $fileError == 0)
+	{  
+		$created  = date("YmdHis");   
+		$fileName = $created."_".$s_user."_".$fileName;
+		//echo $_FILES["userfile"]["tmp_name"][$i];
+		$move = move_uploaded_file($_FILES["userfile"]["tmp_name"][$i], "../../RBC/".$fileName);  
+		if($move)
+		{
+			$fileName=$fileName;
+		}
+		else
+		{
+			$fileName="xxx";
+		}  
+	}
+	else
+	{
+		$fileName="xxx";
+	}  
+		$cover_foto=$fileName;
+	}	
+}
+
+
+$oksukses=0;
+$okgagal=0;
+$error="";
+$periode  = date("Ymd");   
+mysqli_query($koneksi,"truncate table data_struk_atm_rowdata");
+$folder = "../../RBC/";
+$folder_bck = "../../RBC_BACKUP/";
+
+$dirnamenya = $folder_bck.$periode."/";
+
+if (!file_exists($dirnamenya)) {
+    mkdir($folder_bck.$periode);
+} 
+
+$folder_bck_ok = "../../RBC_BACKUP/".$periode."/";
+
+if ($handle_dir = opendir($folder)) {
+    while (false !== ($entry = readdir($handle_dir))) {
+        if ($entry != "." && $entry != "..") {
+            //echo "$entry<br>";
+			$filename = $entry;
+	  $newphrase = file_get_contents($folder.$filename);
+	  $newphrase = preg_replace('/\015/', '<br>', $newphrase);
+	  $newphrase = str_replace('','',$newphrase);
+	  //echo $newphrase;
+	  $newphrase = explode('<br>',$newphrase);	
+		foreach($newphrase as $value){
+			//echo $value . "<br>";
+			$rs = mysqli_query($koneksi,"insert into data_struk_atm_rowdata set nama_file='$entry', txt='$value'");
+			if ($rs)
+			{
+				$oksukses = $oksukses + 1;
+			}
+			else
+			{
+				$okgagal = $okgagal + 1;
+				$error .= $error.$entry."|".$value."<br>";
+			}
+		}
+		
+		copy($folder.$filename,$folder_bck_ok.$filename);
+		unlink($folder.$filename);
+    }
+	}
+    closedir($handle_dir);
+}
+mysqli_query($koneksi,"call proc_data_struk_atm_rowdata_spv()");
+mysqli_query($koneksi,"call proc_data_struk_atm_rowdata_tarik()");
+?>
+<script language=javascript>
+opener.refresh();
+//window.close();
+</script>
+<body onload="document.getElementById('no_telp').focus()">    
+<TABLE align=center border=0 width="98%" height="100%" cellpadding="0" cellspacing="0" >
+<TR height=5>
+	<TD colspan=2></TD>
+</TR>
+<TR height=3 bgcolor=gray>
+	<TD colspan=2></TD>
+</TR>
+<TR height=3 bgcolor=gray>
+	<TD colspan=2></TD>
+</TR>
+<!-- Start Content -->
+<TR valign=top>
+	<TD colspan=2 width="100%">
+    <table class="tab" id="table" border="0" style="border-collapse:collapse" width="100%" align="center" bordercolor="#000000" />    
+    <tr><td colspan=3><h3>Proses Upload Sb Donasi Progress </h3>
+</td></tr>
+  <tr >    
+    <td width="60%">Jumlah Record yang sukses diimport</td>
+    <td width="5%">:</td>
+    <td width="*"><?php echo $oksukses?></td>
+    </tr>
+  <tr >    
+    <td width="30%">Jumlah Record yang gagal diimport</td>
+    <td width="5%">:</td>
+    <td width="*"><?php echo $okgagal?><br><?php echo $$error?></td>
+</tr>
+  <tr >    
+    <td width="30%">Petugas</td>
+    <td width="5%">:</td>
+    <td width="*"><?php echo $s_user?></td>
+</TR>
+  <tr ><td colspan=3 ><input type=button value="Tutup" onclick="javascript:window.close()"></td></TR>
+</table>
+</TD>
+</TR>  
+<!--End Content -->  
+<script language='JavaScript'>    
+      Tables('table', 1, 0);    
+</script>    
+    <?php    if ($page==0){     
+    $disback="style='visibility:hidden;'";    
+    $disnext="style='visibility:visible;'";    
+    }    
+    if ($page<$total & $page>0){    
+    $disback="style='visibility:visible;'";    
+    $disnext="style='visibility:visible;'";    
+    }    
+    if ($page==$total-1 & $page>0){    
+    $disback="style='visibility:visible;'";    
+    $disnext="style='visibility:hidden;'";    
+    }    
+    if ($page==$total-1 & $page==0){    
+    $disback="style='visibility:hidden;'";    
+    $disnext="style='visibility:hidden;'";    
+    }    
+  ?>    
+</TABLE>
+</BODY>
+</HTML>
+
+

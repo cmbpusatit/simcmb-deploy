@@ -1,0 +1,4 @@
+PIN	Name	Privilege	Password	RFID	Cloud ID
+1	John Doe	1	1234	ABC123	
+2	Jane Smith	2	5678	DEF456	
+3	Bob Johnson	1	9999	GHI789	CLOUD123

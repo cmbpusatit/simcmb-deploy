@@ -1,0 +1,6 @@
+{
+    "require": {
+        "react/socket": "^1.0",
+        "textalk/websocket-php": "^1.5"
+    }
+}

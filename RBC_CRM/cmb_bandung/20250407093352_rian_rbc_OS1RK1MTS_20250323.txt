@@ -1,0 +1,4455 @@
+==> 03-23-2025 00:17:17  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069610
+    00:17:18 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 00:17:18  Terminal ID : S1RK1MTS
+    Card Number : 601900******4016
+    00:17:24 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 00:17:29  Terminal ID : S1RK1MTS
+    Card Number : 601900******4016
+    00:17:41 Transaction Req. Send : Succeeded
+    (Operation Code : ABC    B)
+    00:17:43 Transaction Res. Received
+    (Host Sequence No. : 4523)
+    00:17:48 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:3    Reject   :0    
+    00:17:52 Take Picture(Face) : Succeeded
+             CardRemoved
+    00:17:52 Card ejection : Succeeded
+    00:17:52 Shutter Open -> Take Cash
+    00:18:03 Shutter Close
+    00:18:03 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    00:18:03 Take Picture(Face) : Succeeded
+             NotesRemoved
+    00:18:03 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2467:C2034:D0000:E1150:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     00:18      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4523
+PENARIKAN  RP.          300,000.00
+        
+SALDO REK. RP.116,656.21        
+CALL MANDIRI:14000/(021)52997777
+    00:18:03 SolicitedStatus  Send : Succeeded
+    00:18:06 Take Picture(Face) : Succeeded
+             Receipt printed
+    00:18:06 Card ejection : Succeeded
+    00:18:06 Transaction End
+==> 03-23-2025 05:02:25  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069611
+    05:02:25 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 05:02:25  Terminal ID : S1RK1MTS
+    Card Number : 603298******9248
+    05:02:33 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 05:02:38  Terminal ID : S1RK1MTS
+    Card Number : 603298******9248
+    05:02:43 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    05:02:45 Transaction Res. Received
+    (Host Sequence No. : 4524)
+    05:02:50 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :0    
+    05:02:53 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:02:53 Card ejection : Succeeded
+    05:02:53 Shutter Open -> Take Cash
+    05:03:03 Shutter Close
+    05:03:03 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:03:03 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:03:03 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2467:C2029:D0000:E1150:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:03      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4524
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.            1,544,786.88
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:03:03 SolicitedStatus  Send : Succeeded
+    05:03:03 Card ejection : Succeeded
+    05:03:06 Transaction End
+==> 03-23-2025 05:18:23  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069612
+    05:18:23 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 05:18:23  Terminal ID : S1RK1MTS
+    Card Number : 461699******2210
+    05:18:35 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 05:18:38  Terminal ID : S1RK1MTS
+    Card Number : 461699******2210
+    05:18:50 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    05:18:52 Transaction Res. Received
+    (Host Sequence No. : 4524)
+    05:18:52 SolicitedStatus  Send : Succeeded
+    05:18:56 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    05:18:58 Transaction Res. Received
+    (Host Sequence No. : 4524)
+    05:18:58 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:19:13  Terminal ID : S1RK1MTS
+    Card Number : 461699******2210
+    05:19:15 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    05:19:18 Transaction Res. Received
+    (Host Sequence No. : 4525)
+    05:19:40 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :20   IDR100000:0    Reject   :3    
+    05:19:51 Shutter Close
+    05:19:51 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:19:51 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:19:51 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2444:C2029:D0000:E1153:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:19      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4525
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.            1,129,326.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:19:55 Take Picture(Face) : Succeeded
+             Receipt printed
+    05:19:55 SolicitedStatus  Send : Succeeded
+    05:20:17 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:20:18 Card ejection : Succeeded
+    05:20:18 Transaction End
+==> 03-23-2025 05:20:21  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069613
+    05:20:21 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 05:20:21  Terminal ID : S1RK1MTS
+    Card Number : 461699******2210
+    05:20:28 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 05:20:32  Terminal ID : S1RK1MTS
+    Card Number : 461699******2210
+    05:20:50 Transaction Req. Send : Succeeded
+    (Operation Code : CCC    B)
+    05:20:52 Transaction Res. Received
+    (Host Sequence No. : 4525)
+    05:20:52 SolicitedStatus  Send : Succeeded
+    05:21:04 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    05:21:05 Transaction Res. Received
+    (Host Sequence No. : 4525)
+    05:21:06 SolicitedStatus  Send : Succeeded
+    05:21:38 Req Addition Time -> Y
+    05:21:57 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    05:21:59 Transaction Res. Received
+    (Host Sequence No. : 4525)
+    05:21:59 SolicitedStatus  Send : Succeeded
+    05:22:08 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    05:22:10 Transaction Res. Received
+    (Host Sequence No. : 4526)
+    05:22:11 SolicitedStatus  Send : Succeeded
+    05:22:19 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    05:22:20 Transaction Res. Received
+    (Host Sequence No. : 4526)
+    05:22:20 SolicitedStatus  Send : Succeeded
+    05:22:26 Transaction Req. Send : Succeeded
+    (Operation Code : GG   C B)
+    05:22:29 Transaction Res. Received
+    (Host Sequence No. : 4527)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:22      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4527
+ DANATOPUP           
+ NO VA     :    89508083843386566   
+ PELANGGAN : DNID OYOX SUHXXXXX     
+ TIPE PEMBA: DANATOPUP              
+ ID TRX    : 3192437490323052703710     
+              
+ ADMIN     : RP. 0.00              
+ TOTAL     : RP. 1,100,000.00      
+    SIMPAN BUKTI PEMBAYARAN.
+    GANTI PIN SECARA BERKALA
+    05:22:33 Take Picture(Face) : Succeeded
+             Receipt printed
+    05:22:33 SolicitedStatus  Send : Succeeded
+    05:22:40 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:22:41 Card ejection : Succeeded
+    05:22:41 Transaction End
+==> 03-23-2025 05:23:16  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069614
+    05:23:17 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 05:23:17  Terminal ID : S1RK1MTS
+    Card Number : 461699******9927
+    05:23:24 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 05:23:28  Terminal ID : S1RK1MTS
+    Card Number : 461699******9927
+    05:23:35 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    05:23:37 Transaction Res. Received
+    (Host Sequence No. : 4527)
+    05:23:37 SolicitedStatus  Send : Succeeded
+    05:23:41 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    05:23:42 Transaction Res. Received
+    (Host Sequence No. : 4527)
+    05:23:43 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:23:54  Terminal ID : S1RK1MTS
+    Card Number : 461699******9927
+    05:23:57 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    05:23:58 Transaction Res. Received
+    (Host Sequence No. : 4528)
+    05:24:09 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :12   IDR100000:0    Reject   :1    
+    05:24:21 Shutter Close
+    05:24:22 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:24:22 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:24:22 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C2029:D0000:E1154:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:24      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4528
+PENARIKAN  RP.          600,000.00
+        
+SALDO REK. RP.            3,825,000.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:24:22 SolicitedStatus  Send : Succeeded
+    05:24:30 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:24:30 Card ejection : Succeeded
+    05:24:30 Transaction End
+==> 03-23-2025 05:53:51  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069615
+    05:53:51 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 05:53:51  Terminal ID : S1RK1MTS
+    Card Number : 603298******0279
+    05:53:56 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 05:54:01  Terminal ID : S1RK1MTS
+    Card Number : 603298******0279
+    05:54:10 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    05:54:12 Transaction Res. Received
+    (Host Sequence No. : 4529)
+    05:54:13 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:54:21  Terminal ID : S1RK1MTS
+    Card Number : 603298******0279
+    05:54:27 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    05:54:29 Transaction Res. Received
+    (Host Sequence No. : 4529)
+    05:54:30 SolicitedStatus  Send : Succeeded
+    05:54:33 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    05:54:35 Transaction Res. Received
+    (Host Sequence No. : 4529)
+    05:54:35 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:54:45  Terminal ID : S1RK1MTS
+    Card Number : 603298******0279
+    05:54:48 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    05:54:51 Transaction Res. Received
+    (Host Sequence No. : 4530)
+    05:54:57 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:11   Reject   :0    
+    05:55:07 Shutter Close
+    05:55:07 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:55:07 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:55:07 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C2018:D0000:E1154:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:55      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4530
+PENARIKAN  RP.        1,100,000.00
+        
+SALDO REK. RP.              131,277.42
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:55:11 Take Picture(Face) : Succeeded
+             Receipt printed
+    05:55:11 SolicitedStatus  Send : Succeeded
+    05:55:19 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:55:19 Card ejection : Succeeded
+    05:55:19 Transaction End
+==> 03-23-2025 05:55:24  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069616
+    05:55:24 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 05:55:24  Terminal ID : S1RK1MTS
+    Card Number : 461699******5070
+    05:55:31 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 05:55:35  Terminal ID : S1RK1MTS
+    Card Number : 461699******5070
+    05:55:39 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    05:55:41 Transaction Res. Received
+    (Host Sequence No. : 4530)
+    05:55:41 SolicitedStatus  Send : Succeeded
+    05:55:45 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    05:55:47 Transaction Res. Received
+    (Host Sequence No. : 4530)
+    05:55:47 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:55:58  Terminal ID : S1RK1MTS
+    Card Number : 461699******5070
+    05:56:01 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    05:56:03 Transaction Res. Received
+    (Host Sequence No. : 4531)
+    05:56:09 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:25   Reject   :0    
+    05:56:20 Shutter Close
+    05:56:20 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:56:20 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:56:20 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C1993:D0000:E1154:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:56      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4531
+PENARIKAN  RP.        2,500,000.00
+        
+SALDO REK. RP.            2,315,429.02
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:56:23 Take Picture(Face) : Succeeded
+             Receipt printed
+    05:56:23 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:56:30  Terminal ID : S1RK1MTS
+    Card Number : 461699******5070
+    05:56:35 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    05:56:37 Transaction Res. Received
+    (Host Sequence No. : 4531)
+    05:56:37 SolicitedStatus  Send : Succeeded
+    05:56:42 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    05:56:43 Transaction Res. Received
+    (Host Sequence No. : 4531)
+    05:56:43 SolicitedStatus  Send : Succeeded
+    03-23-2025 05:56:57  Terminal ID : S1RK1MTS
+    Card Number : 461699******5070
+    05:57:00 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    05:57:02 Transaction Res. Received
+    (Host Sequence No. : 4532)
+    05:57:24 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:20   Reject   :3    
+    05:57:34 Shutter Close
+    05:57:34 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:57:34 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:57:34 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C1970:D0000:E1157:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     05:57      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4532
+PENARIKAN  RP.        2,000,000.00
+        
+SALDO REK. RP.              315,429.02
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:57:37 Take Picture(Face) : Succeeded
+             Receipt printed
+    05:57:37 SolicitedStatus  Send : Succeeded
+    05:57:42 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:57:43 Card ejection : Succeeded
+    05:57:43 Transaction End
+==> 03-23-2025 06:24:38  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069617
+    06:24:38 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 06:24:38  Terminal ID : S1RK1MTS
+    Card Number : 603298******5451
+    06:24:44 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 06:24:48  Terminal ID : S1RK1MTS
+    Card Number : 603298******5451
+    06:24:53 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    06:24:55 Transaction Res. Received
+    (Host Sequence No. : 4533)
+    06:24:59 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:3    Reject   :0    
+    06:25:02 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:25:02 Card ejection : Succeeded
+    06:25:02 Shutter Open -> Take Cash
+    06:25:12 Shutter Close
+    06:25:12 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    06:25:12 Take Picture(Face) : Succeeded
+             NotesRemoved
+    06:25:12 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C1967:D0000:E1157:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     06:25      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4533
+PENARIKAN  RP.          300,000.00
+        
+SALDO REK. RP.            1,556,884.14
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    06:25:12 SolicitedStatus  Send : Succeeded
+    06:25:12 Card ejection : Succeeded
+    06:25:15 Transaction End
+==> 03-23-2025 06:36:58  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069618
+    06:36:59 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 06:36:59  Terminal ID : S1RK1MTS
+    Card Number : 603298******8628
+    06:37:05 Take Picture(Face) : Succeeded
+             PINEntered
+    06:37:12 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    06:37:14 Transaction Res. Received
+    (Host Sequence No. : 4534)
+    06:37:14 SolicitedStatus  Send : Succeeded
+    06:37:22 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:37:22 Card ejection : Succeeded
+    06:37:23 Transaction End
+==> 03-23-2025 07:01:37  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069619
+    07:01:37 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:01:37  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:01:41 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:01:45  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:01:50 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:01:51 Transaction Res. Received
+    (Host Sequence No. : 4534)
+    07:01:51 SolicitedStatus  Send : Succeeded
+    07:01:55 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    07:01:57 Transaction Res. Received
+    (Host Sequence No. : 4534)
+    07:01:57 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:02:08  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:02:11 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:02:13 Transaction Res. Received
+    (Host Sequence No. : 4535)
+    07:02:25 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:25   Reject   :1    
+    07:02:37 Shutter Close
+    07:02:38 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:02:38 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:02:38 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C1941:D0000:E1158:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:02      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4535
+PENARIKAN  RP.        2,500,000.00
+        
+SALDO REK. RP.            5,561,500.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:02:41 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:02:41 SolicitedStatus  Send : Succeeded
+    07:02:50 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:02:50 Card ejection : Succeeded
+    07:02:50 Transaction End
+==> 03-23-2025 07:02:55  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069620
+    07:02:55 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:02:55  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:02:59 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:03:03  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:03:09 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:03:11 Transaction Res. Received
+    (Host Sequence No. : 4535)
+    07:03:11 SolicitedStatus  Send : Succeeded
+    07:03:15 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    07:03:16 Transaction Res. Received
+    (Host Sequence No. : 4535)
+    07:03:16 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:03:27  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:03:30 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:03:32 Transaction Res. Received
+    (Host Sequence No. : 4536)
+    07:03:49 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:25   Reject   :2    
+    07:03:58 Shutter Close
+    07:03:58 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:03:58 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:03:58 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C1914:D0000:E1160:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:04      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4536
+PENARIKAN  RP.        2,500,000.00
+        
+SALDO REK. RP.            3,061,500.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:04:01 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:04:01 SolicitedStatus  Send : Succeeded
+    07:04:07 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:04:07 Card ejection : Succeeded
+    07:04:07 Transaction End
+==> 03-23-2025 07:04:11  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069621
+    07:04:11 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:04:11  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:04:14 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:04:19  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:04:22 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:04:24 Transaction Res. Received
+    (Host Sequence No. : 4536)
+    07:04:24 SolicitedStatus  Send : Succeeded
+    07:04:28 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    07:04:30 Transaction Res. Received
+    (Host Sequence No. : 4536)
+    07:04:30 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:04:40  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:04:43 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:04:44 Transaction Res. Received
+    (Host Sequence No. : 4537)
+    07:04:57 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:25   Reject   :1    
+    07:05:07 Shutter Close
+    07:05:07 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:05:08 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:05:08 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2431:C1888:D0000:E1161:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:05      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4537
+PENARIKAN  RP.        2,500,000.00
+        
+SALDO REK. RP.              561,500.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:05:11 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:05:11 SolicitedStatus  Send : Succeeded
+    07:05:17 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:05:17 Card ejection : Succeeded
+    07:05:17 Transaction End
+==> 03-23-2025 07:05:21  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069622
+    07:05:21 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:05:21  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:05:26 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:05:30  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:05:34 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:05:36 Transaction Res. Received
+    (Host Sequence No. : 4537)
+    07:05:36 SolicitedStatus  Send : Succeeded
+    07:05:40 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    07:05:41 Transaction Res. Received
+    (Host Sequence No. : 4537)
+    07:05:41 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:05:52  Terminal ID : S1RK1MTS
+    Card Number : 603298******7539
+    07:05:55 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:05:57 Transaction Res. Received
+    (Host Sequence No. : 4538)
+    07:06:07 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :10   IDR100000:0    Reject   :1    
+    07:06:17 Shutter Close
+    07:06:17 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:06:17 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:06:17 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2420:C1888:D0000:E1162:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:06      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4538
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.               61,500.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:06:20 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:06:20 SolicitedStatus  Send : Succeeded
+    07:06:26 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:06:26 Card ejection : Succeeded
+    07:06:27 Transaction End
+==> 03-23-2025 07:14:46  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069623
+    07:14:47 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:14:47  Terminal ID : S1RK1MTS
+    Card Number : 522184******7201
+    07:15:05 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:15:08  Terminal ID : S1RK1MTS
+    Card Number : 522184******7201
+    07:15:13 Transaction Req. Send : Succeeded
+    (Operation Code : ABC    B)
+    07:15:16 Transaction Res. Received
+    (Host Sequence No. : 4539)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:15      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+    *RECORD NO.         4539
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    058
+    *INSUFFICIENT FUNDS     
+    07:15:17 SolicitedStatus  Send : Succeeded
+    07:15:25 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:15:25 Card ejection : Succeeded
+    07:15:25 Transaction End
+==> 03-23-2025 07:19:03  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069624
+    07:19:03 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:19:03  Terminal ID : S1RK1MTS
+    Card Number : 461699******4170
+    07:19:10 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:19:13  Terminal ID : S1RK1MTS
+    Card Number : 461699******4170
+    07:19:19 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:19:21 Transaction Res. Received
+    (Host Sequence No. : 4539)
+    07:19:21 SolicitedStatus  Send : Succeeded
+    07:19:25 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    07:19:27 Transaction Res. Received
+    (Host Sequence No. : 4539)
+    07:19:27 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:19:39  Terminal ID : S1RK1MTS
+    Card Number : 461699******4170
+    07:19:42 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:19:43 Transaction Res. Received
+    (Host Sequence No. : 4540)
+    07:19:59 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:10   Reject   :2    
+    07:20:09 Shutter Close
+    07:20:09 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:20:09 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:20:09 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2420:C1876:D0000:E1164:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:20      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4540
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.              468,660.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:20:13 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:20:13 SolicitedStatus  Send : Succeeded
+    07:20:18 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:20:18 Card ejection : Succeeded
+    07:20:19 Transaction End
+==> 03-23-2025 07:44:48  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069625
+    07:44:48 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:44:48  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:44:59 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:45:03  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:45:07 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:45:08 Transaction Res. Received
+    (Host Sequence No. : 4540)
+    07:45:08 SolicitedStatus  Send : Succeeded
+    07:45:12 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    07:45:14 Transaction Res. Received
+    (Host Sequence No. : 4540)
+    07:45:14 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:45:28  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:45:30 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:45:32 Transaction Res. Received
+    (Host Sequence No. : 4541)
+    07:46:00 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :20   IDR100000:0    Reject   :4    
+    07:46:11 Shutter Close
+    07:46:11 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:46:11 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:46:11 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2396:C1876:D0000:E1168:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:46      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4541
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.              789,705.65
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:46:14 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:46:14 SolicitedStatus  Send : Succeeded
+    07:46:19 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:46:19 Card ejection : Succeeded
+    07:46:19 Transaction End
+==> 03-23-2025 07:46:31  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069626
+    07:46:31 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:46:31  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:46:48 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:46:51  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:46:57 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:46:59 Transaction Res. Received
+    (Host Sequence No. : 4541)
+    07:46:59 SolicitedStatus  Send : Succeeded
+    07:47:05 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    07:47:07 Transaction Res. Received
+    (Host Sequence No. : 4541)
+    07:47:07 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:47:17  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:47:19 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    07:47:21 Transaction Res. Received
+    (Host Sequence No. : 4542)
+    07:47:25 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :0    
+    07:47:36 Shutter Close
+    07:47:36 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:47:36 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:47:36 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2396:C1871:D0000:E1168:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:47      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4542
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.              289,705.65
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:47:40 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:47:40 SolicitedStatus  Send : Succeeded
+    07:47:47 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:47:47 Card ejection : Succeeded
+    07:47:48 Transaction End
+==> 03-23-2025 07:47:55  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069627
+    07:47:55 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 07:47:55  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:48:05 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 07:48:09  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:48:13 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:48:15 Transaction Res. Received
+    (Host Sequence No. : 4542)
+    07:48:15 SolicitedStatus  Send : Succeeded
+    07:48:19 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    07:48:21 Transaction Res. Received
+    (Host Sequence No. : 4542)
+    07:48:21 SolicitedStatus  Send : Succeeded
+    03-23-2025 07:48:31  Terminal ID : S1RK1MTS
+    Card Number : 483795******5146
+    07:48:34 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    07:48:36 Transaction Res. Received
+    (Host Sequence No. : 4543)
+    07:48:40 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :1    IDR100000:0    Reject   :0    
+    07:48:50 Shutter Close
+    07:48:50 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:48:50 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:48:50 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2395:C1871:D0000:E1168:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     07:49      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4543
+PENARIKAN  RP.           50,000.00
+        
+SALDO REK. RP.              239,705.65
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:48:50 SolicitedStatus  Send : Succeeded
+    07:48:54 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:48:54 Card ejection : Succeeded
+    07:48:55 Transaction End
+==> 03-23-2025 08:12:00  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069628
+    08:12:00 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 08:12:00  Terminal ID : S1RK1MTS
+    Card Number : 461699******7611
+    08:12:06 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 08:12:10  Terminal ID : S1RK1MTS
+    Card Number : 461699******7611
+    08:12:14 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    08:12:15 Transaction Res. Received
+    (Host Sequence No. : 4543)
+    08:12:16 SolicitedStatus  Send : Succeeded
+    08:12:19 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    08:12:21 Transaction Res. Received
+    (Host Sequence No. : 4543)
+    08:12:21 SolicitedStatus  Send : Succeeded
+    03-23-2025 08:12:35  Terminal ID : S1RK1MTS
+    Card Number : 461699******7611
+    08:12:38 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    08:12:39 Transaction Res. Received
+    (Host Sequence No. : 4543)
+    08:12:40 SolicitedStatus  Send : Succeeded
+    08:12:44 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:12:44 Card ejection : Succeeded
+    08:12:45 Transaction End
+==> 03-23-2025 08:23:00  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069629
+    03-23-2025 08:23:00  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    08:23:05 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    08:23:06 Transaction Res. Received
+    (Host Sequence No. : 4543)
+    08:23:06 SolicitedStatus  Send : Succeeded
+    Phone number : 08156001624
+    08:23:25 Transaction Req. Send : Succeeded
+    (Operation Code : AAG A  B)
+    08:23:27 Transaction Res. Received
+    (Host Sequence No. : 4543)
+    08:23:27 SolicitedStatus  Send : Succeeded
+    08:23:37 Transaction Req. Send : Succeeded
+    (Operation Code : AAG AC B)
+    08:23:39 Transaction Res. Received
+    (Host Sequence No. : 4544)
+    08:23:49 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:10   Reject   :1    
+    08:23:49 Shutter Open -> Take Cash
+    08:23:59 Shutter Close
+    08:23:59 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:23:59 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:23:59 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2395:C1860:D0000:E1169:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     08:24      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4544
+ TARIK TUNAI BERHASIL
+  
+NO HANDPHONE: XXXXXXX1624           
+NOMINAL     : RP. 1,000,000.00      
+SILAHKAN GUNAKAN APLIKASI
+LIVIN' BY MANDIRI UNTUK
+TRANSAKSI SELANJUTNYA
+    08:24:03 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:24:03 SolicitedStatus  Send : Succeeded
+    08:24:03 Card ejection : Succeeded
+    08:24:06 Transaction End
+==> 03-23-2025 08:26:50  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069630
+    08:26:50 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 08:26:50  Terminal ID : S1RK1MTS
+    Card Number : 461699******9174
+    08:26:58 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 08:27:02  Terminal ID : S1RK1MTS
+    Card Number : 461699******9174
+    08:27:08 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    08:27:10 Transaction Res. Received
+    (Host Sequence No. : 4544)
+    08:27:10 SolicitedStatus  Send : Succeeded
+    08:27:14 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    08:27:16 Transaction Res. Received
+    (Host Sequence No. : 4544)
+    08:27:16 SolicitedStatus  Send : Succeeded
+    03-23-2025 08:27:27  Terminal ID : S1RK1MTS
+    Card Number : 461699******9174
+    08:27:30 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    08:27:31 Transaction Res. Received
+    (Host Sequence No. : 4545)
+    08:27:37 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :3    IDR100000:0    Reject   :0    
+    08:27:46 Shutter Close
+    08:27:46 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:27:46 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:27:46 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2392:C1860:D0000:E1169:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     08:28      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4545
+PENARIKAN  RP.          150,000.00
+        
+SALDO REK. RP.              102,039.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    08:27:50 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:27:50 SolicitedStatus  Send : Succeeded
+    08:28:08 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:28:08 Card ejection : Succeeded
+    08:28:08 Transaction End
+==> 03-23-2025 08:28:12  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069631
+    08:28:12 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 08:28:12  Terminal ID : S1RK1MTS
+    Card Number : 461699******9174
+    08:28:21 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 08:28:25  Terminal ID : S1RK1MTS
+    Card Number : 461699******9174
+    08:28:31 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    08:28:32 Transaction Res. Received
+    (Host Sequence No. : 4545)
+    08:28:32 SolicitedStatus  Send : Succeeded
+    08:28:35 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    08:28:37 Transaction Res. Received
+    (Host Sequence No. : 4545)
+    08:28:37 SolicitedStatus  Send : Succeeded
+    03-23-2025 08:28:47  Terminal ID : S1RK1MTS
+    Card Number : 461699******9174
+    08:28:50 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    08:28:53 Transaction Res. Received
+    (Host Sequence No. : 4546)
+    08:28:57 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :1    IDR100000:0    Reject   :0    
+    08:29:07 Shutter Close
+    08:29:07 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:29:07 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:29:07 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2391:C1860:D0000:E1169:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     08:29      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4546
+PENARIKAN  RP.           50,000.00
+        
+SALDO REK. RP.               52,039.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    08:29:10 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:29:10 SolicitedStatus  Send : Succeeded
+    08:29:17 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:29:17 Card ejection : Succeeded
+    08:29:17 Transaction End
+==> 03-23-2025 08:33:08  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069632
+    08:33:08 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 08:33:08  Terminal ID : S1RK1MTS
+    Card Number : 461699******6601
+    08:33:13 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 08:33:17  Terminal ID : S1RK1MTS
+    Card Number : 461699******6601
+    08:33:24 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    08:33:25 Transaction Res. Received
+    (Host Sequence No. : 4546)
+    08:33:25 SolicitedStatus  Send : Succeeded
+    08:33:32 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    08:33:34 Transaction Res. Received
+    (Host Sequence No. : 4546)
+    08:33:34 SolicitedStatus  Send : Succeeded
+    03-23-2025 08:33:56  Terminal ID : S1RK1MTS
+    Card Number : 461699******6601
+    08:33:59 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    08:34:01 Transaction Res. Received
+    (Host Sequence No. : 4547)
+    08:34:11 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:11   Reject   :1    
+    08:34:22 Shutter Close
+    08:34:22 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:34:22 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:34:22 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2391:C1848:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     08:34      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4547
+PENARIKAN  RP.        1,100,000.00
+        
+SALDO REK. RP.              674,747.40
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    08:34:25 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:34:25 SolicitedStatus  Send : Succeeded
+    08:34:29 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:34:29 Card ejection : Succeeded
+    08:34:30 Transaction End
+==> 03-23-2025 08:35:47  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069633
+    08:35:47 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 08:35:47  Terminal ID : S1RK1MTS
+    Card Number : 603298******6747
+    08:35:59 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 08:36:03  Terminal ID : S1RK1MTS
+    Card Number : 603298******6747
+    08:36:05 Shutter Open -> Insert Cash
+    08:36:11 Shutter Close
+    08:36:16 Take Picture(Hand) : Succeeded
+             NotesInserted
+    08:36:17 Take Picture(Face) : Succeeded
+             NotesInserted
+    08:36:22 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x5     
+     IDR100000x11   Rejectx0       
+    Total Amount IDR1350000
+    08:36:24 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    08:36:26 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    08:36:28 Transaction Res. Received
+    (Host Sequence No. : 4547)
+    08:36:28 SolicitedStatus  Send : Succeeded
+    08:36:34 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    08:36:35 Transaction Res. Received
+    (Host Sequence No. : 4548)
+    08:36:42 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :5    
+    IDR100000:11   
+A0000:B2396:C1859:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     08:37      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4548
+SETORAN    RP.        1,350,000.00
+KE         XXXXXXXXX9889
+SALDO REK. RP.            4,360,280.81
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    08:36:45 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:36:45 SolicitedStatus  Send : Succeeded
+    08:36:53 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:36:53 Card ejection : Succeeded
+    08:36:54 Transaction End
+==> 03-23-2025 09:02:43  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069634
+    09:02:43 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:02:43  Terminal ID : S1RK1MTS
+    Card Number : 603298******0781
+    09:03:20 Req Addition Time -> Y
+    09:03:33 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:03:37  Terminal ID : S1RK1MTS
+    Card Number : 603298******0781
+    09:03:45 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    09:03:47 Transaction Res. Received
+    (Host Sequence No. : 4548)
+    09:03:47 SolicitedStatus  Send : Succeeded
+    09:03:53 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    09:03:56 Transaction Res. Received
+    (Host Sequence No. : 4548)
+    09:03:56 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:04:06  Terminal ID : S1RK1MTS
+    Card Number : 603298******0781
+    09:04:09 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    09:04:11 Transaction Res. Received
+    (Host Sequence No. : 4549)
+    09:04:16 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :1    IDR100000:0    Reject   :0    
+    09:04:25 Shutter Close
+    09:04:25 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:04:26 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:04:26 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2395:C1859:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:04      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4549
+PENARIKAN  RP.           50,000.00
+        
+SALDO REK. RP.            6,150,020.72
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    09:04:29 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:04:29 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:04:36  Terminal ID : S1RK1MTS
+    Card Number : 603298******0781
+    09:04:39 Shutter Open -> Insert Cash
+    09:04:44 Shutter Close
+    09:04:50 Take Picture(Hand) : Succeeded
+             NotesInserted
+    09:04:50 Take Picture(Face) : Succeeded
+             NotesInserted
+    09:04:54 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x6    Rejectx0       
+    Total Amount IDR600000
+    09:05:02 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    09:05:04 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    09:05:06 Transaction Res. Received
+    (Host Sequence No. : 4549)
+    09:05:06 SolicitedStatus  Send : Succeeded
+    09:05:11 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    09:05:13 Transaction Res. Received
+    (Host Sequence No. : 4550)
+    09:05:19 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:6    
+A0000:B2395:C1865:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:05      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4550
+SETORAN    RP.          600,000.00
+KE         XXXXXXXXX8318
+SALDO REK. RP.            6,750,020.72
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    09:05:22 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:05:22 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:05:27  Terminal ID : S1RK1MTS
+    Card Number : 603298******0781
+    09:05:33 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:05:33 Card ejection : Succeeded
+    09:05:33 Transaction End
+==> 03-23-2025 09:07:26  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069635
+    09:07:27 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:07:27  Terminal ID : S1RK1MTS
+    Card Number : 603298******2422
+    09:07:34 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:07:37  Terminal ID : S1RK1MTS
+    Card Number : 603298******2422
+    09:07:44 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    09:07:46 Transaction Res. Received
+    (Host Sequence No. : 4550)
+    09:07:46 SolicitedStatus  Send : Succeeded
+    09:07:51 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    09:07:52 Transaction Res. Received
+    (Host Sequence No. : 4550)
+    09:07:52 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:08:16  Terminal ID : S1RK1MTS
+    Card Number : 603298******2422
+    09:08:19 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    09:08:20 Transaction Res. Received
+    (Host Sequence No. : 4551)
+    09:08:28 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:20   Reject   :0    
+    09:08:38 Shutter Close
+    09:08:38 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:08:38 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:08:38 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2395:C1845:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:08      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4551
+PENARIKAN  RP.        2,000,000.00
+        
+SALDO REK. RP.            1,473,173.50
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    09:08:41 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:08:41 SolicitedStatus  Send : Succeeded
+    09:08:48 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:08:48 Card ejection : Succeeded
+    09:08:48 Transaction End
+==> 03-23-2025 09:20:23  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069636
+    09:20:23 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:20:23  Terminal ID : S1RK1MTS
+    Card Number : 603298******5762
+    09:20:31 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:20:35  Terminal ID : S1RK1MTS
+    Card Number : 603298******5762
+    09:20:42 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    09:20:43 Transaction Res. Received
+    (Host Sequence No. : 4551)
+    09:20:44 SolicitedStatus  Send : Succeeded
+    09:20:48 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    09:20:50 Transaction Res. Received
+    (Host Sequence No. : 4551)
+    09:20:50 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:21:04  Terminal ID : S1RK1MTS
+    Card Number : 603298******5762
+    09:21:07 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    09:21:09 Transaction Res. Received
+    (Host Sequence No. : 4552)
+    09:21:14 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :10   IDR100000:0    Reject   :0    
+    09:21:24 Shutter Close
+    09:21:24 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:21:25 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:21:25 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2385:C1845:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:21      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4552
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.              565,887.53
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    09:21:28 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:21:28 SolicitedStatus  Send : Succeeded
+    09:21:34 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:21:34 Card ejection : Succeeded
+    09:21:34 Transaction End
+==> 03-23-2025 09:27:26  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069637
+    09:27:26 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:27:26  Terminal ID : S1RK1MTS
+    Card Number : 461700******4205
+    09:27:36 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:27:40  Terminal ID : S1RK1MTS
+    Card Number : 461700******4205
+    09:27:44 Shutter Open -> Insert Cash
+    09:27:51 Shutter Close
+    09:27:57 Take Picture(Hand) : Succeeded
+             NotesInserted
+    09:27:57 Take Picture(Face) : Succeeded
+             NotesInserted
+    09:28:40 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x82    
+     IDR100000x93   Rejectx8       
+    Total Amount IDR13400000
+    09:28:40 Shutter Open -> Take Cash
+    09:28:50 Shutter Close
+    09:28:50 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:28:50 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:28:52 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    09:28:54 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    09:28:56 Transaction Res. Received
+    (Host Sequence No. : 4552)
+    09:28:56 SolicitedStatus  Send : Succeeded
+    09:29:00 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    09:29:02 Transaction Res. Received
+    (Host Sequence No. : 4553)
+    09:29:23 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :82   
+    IDR100000:93   
+A0000:B2467:C1938:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:29      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4553
+SETORAN    RP.       13,400,000.00
+KE         XXXXXXXXX0100
+SALDO REK. RP.           31,556,478.79
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    09:29:26 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:29:26 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:29:34  Terminal ID : S1RK1MTS
+    Card Number : 461700******4205
+    09:29:36 Shutter Open -> Insert Cash
+    09:29:41 Shutter Close
+    09:29:46 Take Picture(Hand) : Succeeded
+             NotesInserted
+    09:29:46 Take Picture(Face) : Succeeded
+             NotesInserted
+    09:30:23 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x95   Rejectx13      
+    Total Amount IDR9500000
+    09:30:24 Shutter Open -> Take Cash
+    09:30:33 Shutter Close
+    09:30:34 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:30:34 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:30:35 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    09:30:37 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    09:30:39 Transaction Res. Received
+    (Host Sequence No. : 4553)
+    09:30:39 SolicitedStatus  Send : Succeeded
+    09:30:43 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    09:30:45 Transaction Res. Received
+    (Host Sequence No. : 4554)
+    09:30:59 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:95   
+A0000:B2467:C2033:D0000:E1170:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:31      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4554
+SETORAN    RP.        9,500,000.00
+KE         XXXXXXXXX0100
+SALDO REK. RP.           41,056,478.79
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    09:31:02 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:31:02 SolicitedStatus  Send : Succeeded
+    09:31:05 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:31:05 Card ejection : Succeeded
+    09:31:06 Transaction End
+==> 03-23-2025 09:38:23  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069638
+    09:38:23 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:38:23  Terminal ID : S1RK1MTS
+    Card Number : 483796******6147
+    09:38:31 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:38:35  Terminal ID : S1RK1MTS
+    Card Number : 483796******6147
+    09:38:43 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    09:38:45 Transaction Res. Received
+    (Host Sequence No. : 4554)
+    09:38:45 SolicitedStatus  Send : Succeeded
+    09:39:15 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:39:15 Card ejection : Succeeded
+    09:39:16 Transaction End
+==> 03-23-2025 09:39:19  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069639
+    09:39:19 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:39:19  Terminal ID : S1RK1MTS
+    Card Number : 483796******6147
+    09:39:28 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:39:32  Terminal ID : S1RK1MTS
+    Card Number : 483796******6147
+    09:39:38 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    09:39:40 Transaction Res. Received
+    (Host Sequence No. : 4555)
+    09:39:51 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :1    
+    09:39:54 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:39:54 Card ejection : Succeeded
+    09:39:54 Shutter Open -> Take Cash
+    09:40:04 Shutter Close
+    09:40:04 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:40:04 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:40:04 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2467:C2027:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:40      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4555
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.          285,786,688.18
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    09:40:04 SolicitedStatus  Send : Succeeded
+    09:40:04 Card ejection : Succeeded
+    09:40:07 Transaction End
+==> 03-23-2025 09:42:03  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069640
+    03-23-2025 09:42:03  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    09:42:07 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    09:42:08 Transaction Res. Received
+    (Host Sequence No. : 4555)
+    09:42:08 SolicitedStatus  Send : Succeeded
+    Phone number : 081220491214
+    09:42:24 Transaction Req. Send : Succeeded
+    (Operation Code : AAG A  B)
+    09:42:26 Transaction Res. Received
+    (Host Sequence No. : 4555)
+    09:42:26 SolicitedStatus  Send : Succeeded
+    09:42:41 Transaction Req. Send : Succeeded
+    (Operation Code : AAG AC B)
+    09:42:43 Transaction Res. Received
+    (Host Sequence No. : 4556)
+    09:42:48 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:3    Reject   :0    
+    09:42:48 Shutter Open -> Take Cash
+    09:42:59 Shutter Close
+    09:42:59 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:42:59 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:42:59 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2467:C2024:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:43      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4556
+ TARIK TUNAI BERHASIL
+  
+NO HANDPHONE: XXXXXXXX1214          
+NOMINAL     : RP. 300,000.00        
+SILAHKAN GUNAKAN APLIKASI
+LIVIN' BY MANDIRI UNTUK
+TRANSAKSI SELANJUTNYA
+    09:43:03 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:43:03 SolicitedStatus  Send : Succeeded
+    09:43:03 Card ejection : Succeeded
+    09:43:06 Transaction End
+==> 03-23-2025 09:50:29  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069641
+    09:50:29 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 09:50:29  Terminal ID : S1RK1MTS
+    Card Number : 603298******7360
+    09:50:33 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 09:50:37  Terminal ID : S1RK1MTS
+    Card Number : 603298******7360
+    09:50:40 Shutter Open -> Insert Cash
+    09:50:48 Shutter Close
+    09:50:53 Take Picture(Hand) : Succeeded
+             NotesInserted
+    09:50:53 Take Picture(Face) : Succeeded
+             NotesInserted
+    09:51:09 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x1     
+     IDR100000x1    Rejectx1       
+    Total Amount IDR150000
+    09:51:09 Shutter Open -> Take Cash
+    09:51:19 Shutter Close
+    09:51:19 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:51:19 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:51:25 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    09:51:28 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    09:51:29 Transaction Res. Received
+    (Host Sequence No. : 4556)
+    09:51:30 SolicitedStatus  Send : Succeeded
+    09:51:43 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    09:51:45 Transaction Res. Received
+    (Host Sequence No. : 4557)
+    09:51:50 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :1    
+    IDR100000:1    
+A0000:B2468:C2025:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:52      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4557
+SETORAN    RP.          150,000.00
+KE         XXXXXXXXX7417
+SALDO REK. RP.            4,298,254.12
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    09:51:53 Take Picture(Face) : Succeeded
+             Receipt printed
+    09:51:53 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:52:09  Terminal ID : S1RK1MTS
+    Card Number : 603298******7360
+    09:52:19 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    09:52:21 Transaction Res. Received
+    (Host Sequence No. : 4557)
+    09:52:21 SolicitedStatus  Send : Succeeded
+    09:52:26 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    09:52:28 Transaction Res. Received
+    (Host Sequence No. : 4557)
+    09:52:28 SolicitedStatus  Send : Succeeded
+    03-23-2025 09:52:40  Terminal ID : S1RK1MTS
+    Card Number : 603298******7360
+    09:52:42 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    09:52:44 Transaction Res. Received
+    (Host Sequence No. : 4558)
+    09:52:49 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :12   IDR100000:0    Reject   :0    
+    09:53:02 Shutter Close
+    09:53:02 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    09:53:02 Take Picture(Face) : Succeeded
+             NotesRemoved
+    09:53:02 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2456:C2025:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     09:53      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4558
+PENARIKAN  RP.          600,000.00
+        
+SALDO REK. RP.            3,698,254.12
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    09:53:02 SolicitedStatus  Send : Succeeded
+    09:53:15 Take Picture(Face) : Succeeded
+             CardRemoved
+    09:53:15 Card ejection : Succeeded
+    09:53:15 Transaction End
+==> 03-23-2025 10:07:56  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069642
+    10:07:56 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:07:56  Terminal ID : S1RK1MTS
+    Card Number : 461699******1598
+    10:08:01 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:08:05  Terminal ID : S1RK1MTS
+    Card Number : 461699******1598
+    10:08:09 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    10:08:11 Transaction Res. Received
+    (Host Sequence No. : 4558)
+    10:08:11 SolicitedStatus  Send : Succeeded
+    10:08:14 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    10:08:16 Transaction Res. Received
+    (Host Sequence No. : 4558)
+    10:08:16 SolicitedStatus  Send : Succeeded
+    03-23-2025 10:08:26  Terminal ID : S1RK1MTS
+    Card Number : 461699******1598
+    10:08:28 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    10:08:30 Transaction Res. Received
+    (Host Sequence No. : 4559)
+    10:08:37 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:25   Reject   :0    
+    10:08:46 Shutter Close
+    10:08:46 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:08:46 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:08:46 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2456:C2000:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:08      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4559
+PENARIKAN  RP.        2,500,000.00
+        
+SALDO REK. RP.            2,329,853.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    10:08:50 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:08:50 SolicitedStatus  Send : Succeeded
+    03-23-2025 10:08:57  Terminal ID : S1RK1MTS
+    Card Number : 461699******1598
+    10:09:02 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    10:09:03 Transaction Res. Received
+    (Host Sequence No. : 4559)
+    10:09:03 SolicitedStatus  Send : Succeeded
+    10:09:08 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    10:09:09 Transaction Res. Received
+    (Host Sequence No. : 4559)
+    10:09:09 SolicitedStatus  Send : Succeeded
+    03-23-2025 10:09:19  Terminal ID : S1RK1MTS
+    Card Number : 461699******1598
+    10:09:22 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    10:09:24 Transaction Res. Received
+    (Host Sequence No. : 4560)
+    10:09:29 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:22   Reject   :0    
+    10:09:39 Shutter Close
+    10:09:40 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:09:40 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:09:40 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2456:C1978:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:09      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4560
+PENARIKAN  RP.        2,200,000.00
+        
+SALDO REK. RP.              129,853.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    10:09:43 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:09:43 SolicitedStatus  Send : Succeeded
+    10:09:50 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:09:50 Card ejection : Succeeded
+    10:09:50 Transaction End
+==> 03-23-2025 10:10:33  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069643
+    10:10:33 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:10:33  Terminal ID : S1RK1MTS
+    Card Number : 502996******8716
+    10:10:41 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:10:44  Terminal ID : S1RK1MTS
+    Card Number : 502996******8716
+    10:10:49 Transaction Req. Send : Succeeded
+    (Operation Code : DDH    B)
+    10:10:51 Transaction Res. Received
+    (Host Sequence No. : 4560)
+    10:10:51 SolicitedStatus  Send : Succeeded
+    10:11:47 Transaction Req. Send : Succeeded
+    (Operation Code : DA     B)
+    10:11:49 Transaction Res. Received
+    (Host Sequence No. : 4561)
+    10:11:49 SolicitedStatus  Send : Succeeded
+    03-23-2025 10:11:56  Terminal ID : S1RK1MTS
+    Card Number : 502996******8716
+    10:11:59 Transaction Req. Send : Succeeded
+    (Operation Code : DA   C B)
+    10:12:04 Transaction Res. Received
+    (Host Sequence No. : 4562)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:12      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4562
+===== TRANSFER DARI =====
+BANK: BANK MANTAP
+NAMA: ANTON GULTOM                  
+NO. REK: 22028051XXXXX
+========== KE ===========
+BANK: BANK MANDIRI        
+NAMA: ALBERTO MULATUA L
+NO. REK: 1310018436420
+JUMLAH : RP.           220,000.00
+   HARAP SIMPAN RESI INI
+   SEBAGAI BUKTI TRANSFER
+    10:12:08 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:12:08 SolicitedStatus  Send : Succeeded
+    10:12:15 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:12:15 Card ejection : Succeeded
+    10:12:16 Transaction End
+==> 03-23-2025 10:12:24  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069644
+    10:12:24 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:12:24  Terminal ID : S1RK1MTS
+    Card Number : 502996******8716
+    10:12:31 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:12:34  Terminal ID : S1RK1MTS
+    Card Number : 502996******8716
+    10:12:48 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    10:12:53 Transaction Res. Received
+    (Host Sequence No. : 4563)
+    10:12:53 SolicitedStatus  Send : Succeeded
+    10:13:02 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:13:02 Card ejection : Succeeded
+    10:13:03 Transaction End
+==> 03-23-2025 10:30:58  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069645
+    10:30:58 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:30:58  Terminal ID : S1RK1MTS
+    Card Number : 461699******8379
+    10:31:06 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:31:10  Terminal ID : S1RK1MTS
+    Card Number : 461699******8379
+    10:31:20 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    10:31:22 Transaction Res. Received
+    (Host Sequence No. : 4563)
+    10:31:22 SolicitedStatus  Send : Succeeded
+    10:31:26 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    10:31:28 Transaction Res. Received
+    (Host Sequence No. : 4563)
+    10:31:28 SolicitedStatus  Send : Succeeded
+    03-23-2025 10:31:45  Terminal ID : S1RK1MTS
+    Card Number : 461699******8379
+    10:31:48 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    10:31:50 Transaction Res. Received
+    (Host Sequence No. : 4564)
+    10:31:56 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:10   Reject   :0    
+    10:32:07 Shutter Close
+    10:32:07 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:32:07 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:32:07 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2456:C1968:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:32      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4564
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.            2,732,909.14
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    10:32:10 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:32:10 SolicitedStatus  Send : Succeeded
+    10:32:19 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:32:19 Card ejection : Succeeded
+    10:32:19 Transaction End
+==> 03-23-2025 10:32:26  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069646
+    10:32:27 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:32:27  Terminal ID : S1RK1MTS
+    Card Number : 461699******8379
+    10:32:36 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:32:41  Terminal ID : S1RK1MTS
+    Card Number : 461699******8379
+    10:33:18 Transaction Req. Send : Succeeded
+    (Operation Code : DAB D  B)
+    10:33:20 Transaction Res. Received
+    (Host Sequence No. : 4565)
+    10:33:20 SolicitedStatus  Send : Succeeded
+    03-23-2025 10:33:28  Terminal ID : S1RK1MTS
+    Card Number : 461699******8379
+    10:33:31 Transaction Req. Send : Succeeded
+    (Operation Code : DAB DC B)
+    10:33:33 Transaction Res. Received
+    (Host Sequence No. : 4566)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:34      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4566
+===== TRANSFER DARI =====
+BANK: MANDIRI
+NAMA: MUHARLAN                      
+NO. REK: XXXXXXXXX8850
+========== KE ===========
+BANK: BANK BCA            
+NAMA: RINI IRYANTI     
+NO. REK: 1570063592
+NO. REF: 303025          
+JUMLAH : RP.         2,600,000.00
+ SIMPAN BUKTI TRANSFER.
+GANTI PIN SECARA BERKALA
+  
+    10:33:37 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:33:37 SolicitedStatus  Send : Succeeded
+    10:33:43 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:33:43 Card ejection : Succeeded
+    10:33:44 Transaction End
+==> 03-23-2025 10:38:10  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069647
+    03-23-2025 10:38:10  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    10:38:13 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    10:38:15 Transaction Res. Received
+    (Host Sequence No. : 4566)
+    10:38:15 SolicitedStatus  Send : Succeeded
+    Phone number : 085798717072
+    10:38:26 Transaction Req. Send : Succeeded
+    (Operation Code : AAG A  B)
+    10:38:28 Transaction Res. Received
+    (Host Sequence No. : 4566)
+    10:38:28 SolicitedStatus  Send : Succeeded
+    10:38:38 Transaction Req. Send : Succeeded
+    (Operation Code : AAG AC B)
+    10:38:41 Transaction Res. Received
+    (Host Sequence No. : 4567)
+    10:38:45 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:3    Reject   :0    
+    10:38:45 Shutter Open -> Take Cash
+    10:38:55 Shutter Close
+    10:38:55 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:38:56 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:38:56 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2456:C1965:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:39      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4567
+ TARIK TUNAI BERHASIL
+  
+NO HANDPHONE: XXXXXXXX7072          
+NOMINAL     : RP. 300,000.00        
+SILAHKAN GUNAKAN APLIKASI
+LIVIN' BY MANDIRI UNTUK
+TRANSAKSI SELANJUTNYA
+    10:38:59 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:38:59 SolicitedStatus  Send : Succeeded
+    10:38:59 Card ejection : Succeeded
+    10:39:02 Transaction End
+==> 03-23-2025 10:45:36  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069648
+    10:45:36 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:45:36  Terminal ID : S1RK1MTS
+    Card Number : 461699******5501
+    10:45:45 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:45:48  Terminal ID : S1RK1MTS
+    Card Number : 461699******5501
+    10:45:55 Transaction Req. Send : Succeeded
+    (Operation Code : GHI    B)
+    10:45:57 Transaction Res. Received
+    (Host Sequence No. : 4567)
+    10:45:57 SolicitedStatus  Send : Succeeded
+    10:46:03 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    10:46:05 Transaction Res. Received
+    (Host Sequence No. : 4567)
+    10:46:05 SolicitedStatus  Send : Succeeded
+    10:46:36 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    10:46:38 Transaction Res. Received
+    (Host Sequence No. : 4567)
+    10:46:38 SolicitedStatus  Send : Succeeded
+    10:46:50 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    10:46:52 Transaction Res. Received
+    (Host Sequence No. : 4568)
+    10:46:52 SolicitedStatus  Send : Succeeded
+    10:47:13 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    10:47:14 Transaction Res. Received
+    (Host Sequence No. : 4568)
+    10:47:14 SolicitedStatus  Send : Succeeded
+    10:47:40 Transaction Req. Send : Succeeded
+    (Operation Code : GG     B)
+    10:47:42 Transaction Res. Received
+    (Host Sequence No. : 4568)
+    10:47:42 SolicitedStatus  Send : Succeeded
+    10:47:53 Transaction Req. Send : Succeeded
+    (Operation Code : GG   C B)
+    10:47:55 Transaction Res. Received
+    (Host Sequence No. : 4569)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:48      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4569
+ UTBK SNPMB 2025     
+ KODE BAYAR: 32378265               
+ NISN      : 0064307674             
+ NAMA SISWA: REVALDY DEARLY ZALIAND 
+ TGL LAHIR : 2006-08-29             
+ NO REF BAN: 202503231052671        
+ NO REF SNP: 3D618A8D-8876-4C92-803 
+ NOMINAL   : RP. 200,000.00             
+     
+ ADMIN     : RP. 0.00              
+ TOTAL     : RP. 200,000.00        
+    SIMPAN BUKTI PEMBAYARAN.
+    GANTI PIN SECARA BERKALA
+    10:47:59 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:47:59 SolicitedStatus  Send : Succeeded
+    10:48:08 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:48:08 Card ejection : Succeeded
+    10:48:08 Transaction End
+==> 03-23-2025 10:50:36  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069649
+    10:50:36 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:50:36  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:50:40 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:50:44  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:50:46 Shutter Open -> Insert Cash
+    10:51:22 Shutter Close
+    10:51:23 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:51:23 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:51:23 Shutter Open -> Take Cash
+    10:51:32 Shutter Close
+    10:51:32 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:51:32 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:51:33 Shutter Open -> Insert Cash
+    10:51:37 Shutter Close
+    10:51:44 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:51:44 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:51:54 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x70   Rejectx0       
+    Total Amount IDR7000000
+    10:51:56 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    10:51:58 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    10:52:00 Transaction Res. Received
+    (Host Sequence No. : 4569)
+    10:52:01 SolicitedStatus  Send : Succeeded
+    10:52:07 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    10:52:08 Transaction Res. Received
+    (Host Sequence No. : 4570)
+    10:52:19 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:70   
+A0000:B2456:C2035:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:52      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4570
+SETORAN    RP.        7,000,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           10,002,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    10:52:22 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:52:23 SolicitedStatus  Send : Succeeded
+    10:52:30 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:52:30 Card ejection : Succeeded
+    10:52:30 Transaction End
+==> 03-23-2025 10:52:33  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069650
+    10:52:33 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:52:33  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:52:40 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:52:44  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:52:47 Shutter Open -> Insert Cash
+    10:52:51 Shutter Close
+    10:52:57 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:52:57 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:53:04 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x30   Rejectx0       
+    Total Amount IDR3000000
+    10:53:07 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    10:53:09 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    10:53:11 Transaction Res. Received
+    (Host Sequence No. : 4570)
+    10:53:11 SolicitedStatus  Send : Succeeded
+    10:53:21 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    10:53:23 Transaction Res. Received
+    (Host Sequence No. : 4571)
+    10:53:30 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:30   
+A0000:B2456:C2065:D0000:E1171:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:53      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4571
+SETORAN    RP.        3,000,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           13,002,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    10:53:33 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:53:33 SolicitedStatus  Send : Succeeded
+    10:53:39 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:53:39 Card ejection : Succeeded
+    10:53:39 Transaction End
+==> 03-23-2025 10:53:43  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069651
+    10:53:43 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:53:43  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:53:54 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:53:58  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:54:00 Shutter Open -> Insert Cash
+    10:54:05 Shutter Close
+    10:54:11 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:54:11 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:54:30 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x48    
+     IDR100000x0    Rejectx1       
+    Total Amount IDR2400000
+    10:54:30 Shutter Open -> Take Cash
+    10:54:40 Shutter Close
+    10:54:40 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:54:40 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:54:42 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    10:54:44 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    10:54:46 Transaction Res. Received
+    (Host Sequence No. : 4571)
+    10:54:46 SolicitedStatus  Send : Succeeded
+    10:54:50 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    10:54:52 Transaction Res. Received
+    (Host Sequence No. : 4572)
+    10:55:01 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :48   
+    IDR100000:0    
+A0000:B2502:C2065:D0000:E1173:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:55      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4572
+SETORAN    RP.        2,400,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           15,402,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    10:55:04 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:55:04 SolicitedStatus  Send : Succeeded
+    10:55:13 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:55:13 Card ejection : Succeeded
+    10:55:13 Transaction End
+==> 03-23-2025 10:55:17  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069652
+    10:55:18 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:55:18  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:55:25 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:55:29  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:55:31 Shutter Open -> Insert Cash
+    10:55:36 Shutter Close
+    10:55:41 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:55:41 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:56:00 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x50    
+     IDR100000x0    Rejectx2       
+    Total Amount IDR2500000
+    10:56:00 Shutter Open -> Take Cash
+    10:56:10 Shutter Close
+    10:56:10 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:56:10 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:56:12 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    10:56:14 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    10:56:16 Transaction Res. Received
+    (Host Sequence No. : 4572)
+    10:56:16 SolicitedStatus  Send : Succeeded
+    10:56:28 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    10:56:29 Transaction Res. Received
+    (Host Sequence No. : 4573)
+    10:56:39 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :50   
+    IDR100000:0    
+A0000:B2502:C2065:D0000:E1223:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:56      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4573
+SETORAN    RP.        2,500,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           17,902,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    10:56:42 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:56:42 SolicitedStatus  Send : Succeeded
+    10:56:50 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:56:50 Card ejection : Succeeded
+    10:56:51 Transaction End
+==> 03-23-2025 10:56:55  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069653
+    10:56:56 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:56:56  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:57:03 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:57:06  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:57:09 Shutter Open -> Insert Cash
+    10:57:13 Shutter Close
+    10:57:19 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:57:19 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:57:39 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x22    
+     IDR100000x30   Rejectx2       
+    Total Amount IDR4100000
+    10:57:39 Shutter Open -> Take Cash
+    10:57:49 Shutter Close
+    10:57:49 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:57:50 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:57:51 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    10:57:54 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    10:57:55 Transaction Res. Received
+    (Host Sequence No. : 4573)
+    10:57:55 SolicitedStatus  Send : Succeeded
+    10:58:03 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    10:58:05 Transaction Res. Received
+    (Host Sequence No. : 4574)
+    10:58:15 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :22   
+    IDR100000:30   
+A0000:B2502:C2095:D0000:E1245:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     10:58      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4574
+SETORAN    RP.        4,100,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           22,002,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    10:58:18 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:58:18 SolicitedStatus  Send : Succeeded
+    10:58:29 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:58:29 Card ejection : Succeeded
+    10:58:29 Transaction End
+==> 03-23-2025 10:58:32  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069654
+    10:58:32 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 10:58:32  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:58:38 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 10:58:41  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    10:58:45 Shutter Open -> Insert Cash
+    10:58:51 Shutter Close
+    10:58:57 Take Picture(Hand) : Succeeded
+             NotesInserted
+    10:58:57 Take Picture(Face) : Succeeded
+             NotesInserted
+    10:59:19 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x69   Rejectx3       
+    Total Amount IDR6900000
+    10:59:19 Shutter Open -> Take Cash
+    10:59:30 Shutter Close
+    10:59:30 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    10:59:30 Take Picture(Face) : Succeeded
+             NotesRemoved
+    10:59:31 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    10:59:34 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    10:59:36 Transaction Res. Received
+    (Host Sequence No. : 4574)
+    10:59:36 SolicitedStatus  Send : Succeeded
+    10:59:40 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    10:59:41 Transaction Res. Received
+    (Host Sequence No. : 4575)
+    10:59:52 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:69   
+A0000:B2502:C2164:D0000:E1245:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:00      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4575
+SETORAN    RP.        6,900,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           28,902,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    10:59:55 Take Picture(Face) : Succeeded
+             Receipt printed
+    10:59:55 SolicitedStatus  Send : Succeeded
+    10:59:59 Take Picture(Face) : Succeeded
+             CardRemoved
+    10:59:59 Card ejection : Succeeded
+    11:00:00 Transaction End
+==> 03-23-2025 11:00:04  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069655
+    11:00:04 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:00:04  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    11:00:11 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:00:15  Terminal ID : S1RK1MTS
+    Card Number : 461699******5849
+    11:00:17 Shutter Open -> Insert Cash
+    11:00:20 Shutter Close
+    11:00:25 Take Picture(Hand) : Succeeded
+             NotesInserted
+    11:00:26 Take Picture(Face) : Succeeded
+             NotesInserted
+    11:00:41 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x2     
+     IDR100000x0    Rejectx3       
+    Total Amount IDR100000
+    11:00:41 Shutter Open -> Take Cash
+    11:00:51 Shutter Close
+    11:00:51 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    11:00:51 Take Picture(Face) : Succeeded
+             NotesRemoved
+    11:00:53 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    11:00:55 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    11:00:56 Transaction Res. Received
+    (Host Sequence No. : 4575)
+    11:00:57 SolicitedStatus  Send : Succeeded
+    11:01:04 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    11:01:05 Transaction Res. Received
+    (Host Sequence No. : 4576)
+    11:01:11 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :2    
+    IDR100000:0    
+A0000:B2502:C2164:D0000:E1247:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:01      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4576
+SETORAN    RP.          100,000.00
+KE         XXXXXXXXX8406
+SALDO REK. RP.           29,002,453.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    11:01:14 Take Picture(Face) : Succeeded
+             Receipt printed
+    11:01:14 SolicitedStatus  Send : Succeeded
+    11:01:20 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:01:20 Card ejection : Succeeded
+    11:01:20 Transaction End
+==> 03-23-2025 11:13:38  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069656
+    11:13:38 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:13:38  Terminal ID : S1RK1MTS
+    Card Number : 461700******4448
+    11:13:46 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:13:50  Terminal ID : S1RK1MTS
+    Card Number : 461700******4448
+    11:13:55 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    11:13:57 Transaction Res. Received
+    (Host Sequence No. : 4576)
+    11:13:57 SolicitedStatus  Send : Succeeded
+    11:14:02 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    11:14:03 Transaction Res. Received
+    (Host Sequence No. : 4576)
+    11:14:04 SolicitedStatus  Send : Succeeded
+    11:14:30 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:14:30 Card ejection : Succeeded
+    11:14:31 Transaction End
+==> 03-23-2025 11:14:45  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069657
+    11:14:45 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:14:45  Terminal ID : S1RK1MTS
+    Card Number : 461700******4448
+    11:14:59 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:15:03  Terminal ID : S1RK1MTS
+    Card Number : 461700******4448
+    11:15:08 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    11:15:11 Transaction Res. Received
+    (Host Sequence No. : 4576)
+    11:15:11 SolicitedStatus  Send : Succeeded
+    11:15:14 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    11:15:16 Transaction Res. Received
+    (Host Sequence No. : 4576)
+    11:15:16 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:15:35  Terminal ID : S1RK1MTS
+    Card Number : 461700******4448
+    11:15:38 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    11:15:40 Transaction Res. Received
+    (Host Sequence No. : 4577)
+    11:15:47 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:20   Reject   :0    
+    11:15:57 Shutter Close
+    11:15:57 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    11:15:57 Take Picture(Face) : Succeeded
+             NotesRemoved
+    11:15:57 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2502:C2144:D0000:E1247:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:16      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4577
+PENARIKAN  RP.        2,000,000.00
+        
+SALDO REK. RP.               34,688.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    11:16:01 Take Picture(Face) : Succeeded
+             Receipt printed
+    11:16:01 SolicitedStatus  Send : Succeeded
+    11:16:07 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:16:07 Card ejection : Succeeded
+    11:16:07 Transaction End
+==> 03-23-2025 11:37:13  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069658
+    11:37:13 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:37:13  Terminal ID : S1RK1MTS
+    Card Number : 603298******0403
+    11:37:20 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:37:23  Terminal ID : S1RK1MTS
+    Card Number : 603298******0403
+    11:37:31 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    11:37:33 Transaction Res. Received
+    (Host Sequence No. : 4578)
+    11:37:34 SolicitedStatus  Send : Succeeded
+    11:37:45 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:37:45 Card ejection : Succeeded
+    11:37:45 Transaction End
+==> 03-23-2025 11:37:49  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069659
+    11:37:49 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:37:49  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:37:55 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:37:59  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:38:08 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    11:38:09 Transaction Res. Received
+    (Host Sequence No. : 4579)
+    11:38:10 SolicitedStatus  Send : Succeeded
+    11:38:16 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:38:16 Card ejection : Succeeded
+    11:38:16 Transaction End
+==> 03-23-2025 11:38:21  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069660
+    11:38:21 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:38:21  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:38:28 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:38:31  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:38:36 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    11:38:38 Transaction Res. Received
+    (Host Sequence No. : 4579)
+    11:38:38 SolicitedStatus  Send : Succeeded
+    11:38:42 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    11:38:43 Transaction Res. Received
+    (Host Sequence No. : 4579)
+    11:38:43 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:38:57  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:38:59 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    11:39:01 Transaction Res. Received
+    (Host Sequence No. : 4580)
+    11:39:07 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :25   IDR100000:0    Reject   :0    
+    11:39:18 Shutter Close
+    11:39:18 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    11:39:18 Take Picture(Face) : Succeeded
+             NotesRemoved
+    11:39:18 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2477:C2144:D0000:E1247:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:39      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4580
+PENARIKAN  RP.        1,250,000.00
+        
+SALDO REK. RP.           12,020,081.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    11:39:18 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:39:22  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:39:27 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    11:39:29 Transaction Res. Received
+    (Host Sequence No. : 4580)
+    11:39:29 SolicitedStatus  Send : Succeeded
+    11:39:33 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    11:39:35 Transaction Res. Received
+    (Host Sequence No. : 4580)
+    11:39:35 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:39:46  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:39:49 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    11:39:50 Transaction Res. Received
+    (Host Sequence No. : 4581)
+    11:40:02 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :25   IDR100000:0    Reject   :1    
+    11:40:12 Shutter Close
+    11:40:12 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    11:40:12 Take Picture(Face) : Succeeded
+             NotesRemoved
+    11:40:12 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2451:C2144:D0000:E1248:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:40      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4581
+PENARIKAN  RP.        1,250,000.00
+        
+SALDO REK. RP.           10,770,081.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    11:40:13 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:40:16  Terminal ID : S1RK1MTS
+    Card Number : 483796******3062
+    11:40:21 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    11:40:23 Transaction Res. Received
+    (Host Sequence No. : 4582)
+    11:40:27 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :0    
+    11:40:30 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:40:30 Card ejection : Succeeded
+    11:40:30 Shutter Open -> Take Cash
+    11:40:40 Shutter Close
+    11:40:40 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    11:40:40 Take Picture(Face) : Succeeded
+             NotesRemoved
+    11:40:40 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2451:C2139:D0000:E1248:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:40      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4582
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.           10,270,081.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    11:40:40 SolicitedStatus  Send : Succeeded
+    11:40:40 Card ejection : Succeeded
+    11:40:43 Transaction End
+==> 03-23-2025 11:55:06  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069661
+    11:55:06 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 11:55:06  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:55:10 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 11:55:14  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:55:18 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    11:55:20 Transaction Res. Received
+    (Host Sequence No. : 4582)
+    11:55:20 SolicitedStatus  Send : Succeeded
+    11:55:24 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    11:55:26 Transaction Res. Received
+    (Host Sequence No. : 4582)
+    11:55:26 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:55:34  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:55:36 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    11:55:38 Transaction Res. Received
+    (Host Sequence No. : 4583)
+    11:55:38 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:55:43  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:55:46 Transaction Req. Send : Succeeded
+    (Operation Code : C  A   B)
+    11:55:48 Transaction Res. Received
+    (Host Sequence No. : 4583)
+    11:55:53 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :4    IDR100000:0    Reject   :0    
+    11:56:02 Shutter Close
+    11:56:03 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    11:56:03 Take Picture(Face) : Succeeded
+             NotesRemoved
+    11:56:03 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2447:C2139:D0000:E1248:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     11:56      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4583
+PENARIKAN  RP.          200,000.00
+        
+SALDO REK. RP.            1,609,534.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    11:56:06 Take Picture(Face) : Succeeded
+             Receipt printed
+    11:56:06 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:56:12  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:56:20 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    11:56:21 Transaction Res. Received
+    (Host Sequence No. : 4584)
+    11:56:22 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:56:27  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:56:30 Transaction Req. Send : Succeeded
+    (Operation Code : DI B   B)
+    11:56:31 Transaction Res. Received
+    (Host Sequence No. : 4584)
+    11:56:32 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:56:49  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:56:55 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    11:56:56 Transaction Res. Received
+    (Host Sequence No. : 4585)
+    11:56:57 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:57:02  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:57:04 Transaction Req. Send : Succeeded
+    (Operation Code : DI A   B)
+    11:57:06 Transaction Res. Received
+    (Host Sequence No. : 4585)
+    11:57:06 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:57:33  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:57:39 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    11:57:40 Transaction Res. Received
+    (Host Sequence No. : 4586)
+    11:57:41 SolicitedStatus  Send : Succeeded
+    03-23-2025 11:57:46  Terminal ID : S1RK1MTS
+    Card Number : 461699******9972
+    11:57:49 Transaction Req. Send : Succeeded
+    (Operation Code : DI B   B)
+    11:57:51 Transaction Res. Received
+    (Host Sequence No. : 4586)
+    11:57:51 SolicitedStatus  Send : Succeeded
+    11:58:07 Take Picture(Face) : Succeeded
+             CardRemoved
+    11:58:07 Card ejection : Succeeded
+    11:58:07 Transaction End
+==> 03-23-2025 12:03:21  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069662
+    12:03:21 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:03:21  Terminal ID : S1RK1MTS
+    Card Number : 603298******3938
+    12:03:35 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 12:03:39  Terminal ID : S1RK1MTS
+    Card Number : 603298******3938
+    12:03:41 Shutter Open -> Insert Cash
+    12:03:47 Shutter Close
+    12:03:53 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:03:53 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:04:12 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x36    
+     IDR100000x5    Rejectx1       
+    Total Amount IDR2300000
+    12:04:12 Shutter Open -> Take Cash
+    12:04:21 Shutter Close
+    12:04:21 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    12:04:22 Take Picture(Face) : Succeeded
+             NotesRemoved
+    12:04:24 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    12:04:26 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    12:04:27 Transaction Res. Received
+    (Host Sequence No. : 4586)
+    12:04:28 SolicitedStatus  Send : Succeeded
+    12:04:32 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    12:04:34 Transaction Res. Received
+    (Host Sequence No. : 4587)
+    12:04:42 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :36   
+    IDR100000:5    
+A0000:B2483:C2144:D0000:E1248:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     12:05      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4587
+SETORAN    RP.        2,300,000.00
+KE         XXXXXXXXX4018
+SALDO REK. RP.            2,475,000.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    12:04:45 Take Picture(Face) : Succeeded
+             Receipt printed
+    12:04:45 SolicitedStatus  Send : Succeeded
+    03-23-2025 12:04:51  Terminal ID : S1RK1MTS
+    Card Number : 603298******3938
+    12:04:53 Shutter Open -> Insert Cash
+    12:04:57 Shutter Close
+    12:05:04 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:05:04 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:05:21 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x6     
+     IDR100000x20   Rejectx3       
+    Total Amount IDR2300000
+    12:05:21 Shutter Open -> Take Cash
+    12:05:31 Shutter Close
+    12:05:31 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    12:05:31 Take Picture(Face) : Succeeded
+             NotesRemoved
+    12:05:33 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    12:05:35 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    12:05:37 Transaction Res. Received
+    (Host Sequence No. : 4587)
+    12:05:37 SolicitedStatus  Send : Succeeded
+    12:05:41 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    12:05:43 Transaction Res. Received
+    (Host Sequence No. : 4588)
+    12:05:50 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :6    
+    IDR100000:20   
+A0000:B2489:C2164:D0000:E1248:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     12:06      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4588
+SETORAN    RP.        2,300,000.00
+KE         XXXXXXXXX4018
+SALDO REK. RP.            4,775,000.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    12:05:53 Take Picture(Face) : Succeeded
+             Receipt printed
+    12:05:53 SolicitedStatus  Send : Succeeded
+    12:05:58 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:05:59 Card ejection : Succeeded
+    12:05:59 Transaction End
+==> 03-23-2025 12:16:27  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069663
+    12:16:27 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:16:27  Terminal ID : S1RK1MTS
+    Card Number : 461699******8021
+    12:16:46 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:16:46 Card ejection : Succeeded
+    12:16:47 Transaction End
+==> 03-23-2025 12:16:52  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069664
+    12:16:52 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:16:52  Terminal ID : S1RK1MTS
+    Card Number : 461699******8021
+    12:16:59 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 12:17:03  Terminal ID : S1RK1MTS
+    Card Number : 461699******8021
+    12:17:04 Shutter Open -> Insert Cash
+    12:17:10 Shutter Close
+    12:17:15 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:17:15 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:17:20 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x1     
+     IDR100000x2    Rejectx0       
+    Total Amount IDR250000
+    12:17:21 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    12:17:24 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    12:17:25 Transaction Res. Received
+    (Host Sequence No. : 4588)
+    12:17:25 SolicitedStatus  Send : Succeeded
+    12:17:29 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    12:17:31 Transaction Res. Received
+    (Host Sequence No. : 4589)
+    12:17:36 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :1    
+    IDR100000:2    
+A0000:B2490:C2166:D0000:E1248:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     12:18      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4589
+SETORAN    RP.          250,000.00
+KE         XXXXXXXXX8205
+SALDO REK. RP.              481,698.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    12:17:39 Take Picture(Face) : Succeeded
+             Receipt printed
+    12:17:39 SolicitedStatus  Send : Succeeded
+    12:17:44 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:17:44 Card ejection : Succeeded
+    12:17:45 Transaction End
+==> 03-23-2025 12:49:48  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069665
+    12:49:48 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:49:48  Terminal ID : S1RK1MTS
+    Card Number : 2011******541214
+    12:49:58 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 12:50:02  Terminal ID : S1RK1MTS
+    Card Number : 2011******541214
+    12:50:13 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:50:13 Card ejection : Succeeded
+    12:50:14 Transaction End
+==> 03-23-2025 12:51:35  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069666
+    12:51:36 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:51:36  Terminal ID : S1RK1MTS
+    Card Number : 603298******3468
+    12:51:57 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 12:52:01  Terminal ID : S1RK1MTS
+    Card Number : 603298******3468
+    12:52:07 Shutter Open -> Insert Cash
+    12:52:33 Shutter Close
+    12:52:39 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:52:39 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:52:57 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x5     
+     IDR100000x26   Rejectx2       
+    Total Amount IDR2850000
+    12:52:57 Shutter Open -> Take Cash
+    12:53:08 Shutter Close
+    12:53:08 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    12:53:08 Take Picture(Face) : Succeeded
+             NotesRemoved
+    12:53:12 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    12:53:14 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    12:53:16 Transaction Res. Received
+    (Host Sequence No. : 4589)
+    12:53:16 SolicitedStatus  Send : Succeeded
+    12:53:21 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    12:53:23 Transaction Res. Received
+    (Host Sequence No. : 4590)
+    12:53:31 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :5    
+    IDR100000:26   
+A0000:B2490:C2192:D0000:E1253:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     12:53      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4590
+SETORAN    RP.        2,850,000.00
+KE         XXXXXXXXX9917
+SALDO REK. RP.            2,368,900.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    12:53:34 Take Picture(Face) : Succeeded
+             Receipt printed
+    12:53:34 SolicitedStatus  Send : Succeeded
+    12:53:44 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:53:44 Card ejection : Succeeded
+    12:53:44 Transaction End
+==> 03-23-2025 12:53:55  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069667
+    12:53:55 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:53:55  Terminal ID : S1RK1MTS
+    Card Number : 603298******3468
+    12:54:17 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 12:54:21  Terminal ID : S1RK1MTS
+    Card Number : 603298******3468
+    12:54:23 Shutter Open -> Insert Cash
+    12:54:32 Shutter Close
+    12:54:37 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:54:37 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:54:52 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x1    Rejectx1       
+    Total Amount IDR100000
+    12:54:52 Shutter Open -> Take Cash
+    12:55:04 Shutter Close
+    12:55:04 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    12:55:04 Take Picture(Face) : Succeeded
+             NotesRemoved
+    12:55:06 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    12:55:08 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    12:55:10 Transaction Res. Received
+    (Host Sequence No. : 4590)
+    12:55:10 SolicitedStatus  Send : Succeeded
+    12:55:15 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    12:55:17 Transaction Res. Received
+    (Host Sequence No. : 4591)
+    12:55:22 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:1    
+A0000:B2490:C2193:D0000:E1253:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     12:55      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4591
+SETORAN    RP.          100,000.00
+KE         XXXXXXXXX9917
+SALDO REK. RP.            2,468,900.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    12:55:25 Take Picture(Face) : Succeeded
+             Receipt printed
+    12:55:25 SolicitedStatus  Send : Succeeded
+    12:55:38 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:55:38 Card ejection : Succeeded
+    12:55:38 Transaction End
+==> 03-23-2025 12:55:48  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069668
+    12:55:48 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 12:55:48  Terminal ID : S1RK1MTS
+    Card Number : 603298******3468
+    12:56:03 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 12:56:07  Terminal ID : S1RK1MTS
+    Card Number : 603298******3468
+    12:56:16 Shutter Open -> Insert Cash
+    12:56:22 Shutter Close
+    12:56:27 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:56:27 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:56:40 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x0    Rejectx1       
+    Total Amount IDR0
+    12:56:41 Shutter Open -> Take Cash
+    12:56:51 Shutter Close
+    12:56:52 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    12:56:52 Take Picture(Face) : Succeeded
+             NotesRemoved
+    12:56:52 Shutter Open -> Insert Cash
+    12:56:59 Shutter Close
+    12:57:05 Take Picture(Hand) : Succeeded
+             NotesInserted
+    12:57:05 Take Picture(Face) : Succeeded
+             NotesInserted
+    12:57:16 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x1     
+     IDR100000x0    Rejectx0       
+    Total Amount IDR50000
+    12:57:19 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    12:57:22 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    12:57:23 Transaction Res. Received
+    (Host Sequence No. : 4591)
+    12:57:23 SolicitedStatus  Send : Succeeded
+    12:57:28 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    12:57:30 Transaction Res. Received
+    (Host Sequence No. : 4592)
+    12:57:35 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :1    
+    IDR100000:0    
+A0000:B2490:C2193:D0000:E1254:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     12:57      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4592
+SETORAN    RP.           50,000.00
+KE         XXXXXXXXX9917
+SALDO REK. RP.            2,518,900.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    12:57:38 Take Picture(Face) : Succeeded
+             Receipt printed
+    12:57:38 SolicitedStatus  Send : Succeeded
+    12:57:45 Take Picture(Face) : Succeeded
+             CardRemoved
+    12:57:45 Card ejection : Succeeded
+    12:57:45 Transaction End
+==> 03-23-2025 13:10:21  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069669
+    13:10:21 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 13:10:21  Terminal ID : S1RK1MTS
+    Card Number : 603298******7975
+    13:10:27 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 13:10:31  Terminal ID : S1RK1MTS
+    Card Number : 603298******7975
+    13:10:37 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    13:10:39 Transaction Res. Received
+    (Host Sequence No. : 4593)
+    13:10:45 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :0    
+    13:10:48 Take Picture(Face) : Succeeded
+             CardRemoved
+    13:10:48 Card ejection : Succeeded
+    13:10:48 Shutter Open -> Take Cash
+    13:10:58 Shutter Close
+    13:10:58 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    13:10:58 Take Picture(Face) : Succeeded
+             NotesRemoved
+    13:10:58 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2490:C2188:D0000:E1254:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     13:11      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4593
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.            4,073,222.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    13:10:58 SolicitedStatus  Send : Succeeded
+    13:10:58 Card ejection : Succeeded
+    13:11:01 Transaction End
+==> 03-23-2025 13:11:05  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069670
+    13:11:05 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 13:11:05  Terminal ID : S1RK1MTS
+    Card Number : 603298******7975
+    13:11:11 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 13:11:16  Terminal ID : S1RK1MTS
+    Card Number : 603298******7975
+    13:11:20 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    13:11:22 Transaction Res. Received
+    (Host Sequence No. : 4594)
+    13:11:27 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :0    
+    13:11:30 Take Picture(Face) : Succeeded
+             CardRemoved
+    13:11:30 Card ejection : Succeeded
+    13:11:30 Shutter Open -> Take Cash
+    13:11:42 Shutter Close
+    13:11:43 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    13:11:43 Take Picture(Face) : Succeeded
+             NotesRemoved
+    13:11:43 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2490:C2183:D0000:E1254:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     13:11      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4594
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.            3,573,222.30
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    13:11:43 SolicitedStatus  Send : Succeeded
+    13:11:43 Card ejection : Succeeded
+    13:11:46 Transaction End
+==> 03-23-2025 13:37:25  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069671
+    13:37:25 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 13:37:25  Terminal ID : S1RK1MTS
+    Card Number : 603298******3508
+    13:37:32 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 13:37:36  Terminal ID : S1RK1MTS
+    Card Number : 603298******3508
+    13:37:42 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    13:37:44 Transaction Res. Received
+    (Host Sequence No. : 4594)
+    13:37:44 SolicitedStatus  Send : Succeeded
+    13:37:48 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    13:37:50 Transaction Res. Received
+    (Host Sequence No. : 4594)
+    13:37:50 SolicitedStatus  Send : Succeeded
+    03-23-2025 13:38:02  Terminal ID : S1RK1MTS
+    Card Number : 603298******3508
+    13:38:04 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    13:38:06 Transaction Res. Received
+    (Host Sequence No. : 4595)
+    13:38:11 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :6    IDR100000:0    Reject   :0    
+    13:38:21 Shutter Close
+    13:38:22 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    13:38:22 Take Picture(Face) : Succeeded
+             NotesRemoved
+    13:38:22 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2484:C2183:D0000:E1254:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     13:38      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4595
+PENARIKAN  RP.          300,000.00
+        
+SALDO REK. RP.           13,218,966.63
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    13:38:25 Take Picture(Face) : Succeeded
+             Receipt printed
+    13:38:25 SolicitedStatus  Send : Succeeded
+    13:38:30 Take Picture(Face) : Succeeded
+             CardRemoved
+    13:38:30 Card ejection : Succeeded
+    13:38:30 Transaction End
+==> 03-23-2025 13:41:48  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069672
+    13:41:48 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 13:41:48  Terminal ID : S1RK1MTS
+    Card Number : 461699******9781
+    13:41:57 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 13:42:01  Terminal ID : S1RK1MTS
+    Card Number : 461699******9781
+    13:42:05 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    13:42:06 Transaction Res. Received
+    (Host Sequence No. : 4595)
+    13:42:07 SolicitedStatus  Send : Succeeded
+    13:42:11 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    13:42:12 Transaction Res. Received
+    (Host Sequence No. : 4595)
+    13:42:12 SolicitedStatus  Send : Succeeded
+    03-23-2025 13:42:24  Terminal ID : S1RK1MTS
+    Card Number : 461699******9781
+    13:42:27 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    13:42:29 Transaction Res. Received
+    (Host Sequence No. : 4596)
+    13:42:57 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:22   Reject   :4    
+    13:43:07 Shutter Close
+    13:43:08 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    13:43:08 Take Picture(Face) : Succeeded
+             NotesRemoved
+    13:43:08 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2484:C2157:D0000:E1258:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     13:42      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4596
+PENARIKAN  RP.        2,200,000.00
+        
+SALDO REK. RP.              100,128.67
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    13:43:08 SolicitedStatus  Send : Succeeded
+    13:43:12 Take Picture(Face) : Succeeded
+             CardRemoved
+    13:43:12 Card ejection : Succeeded
+    13:43:12 Transaction End
+==> 03-23-2025 14:37:50  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069673
+    14:37:50 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 14:37:50  Terminal ID : S1RK1MTS
+    Card Number : 461700******1875
+    14:37:54 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 14:37:58  Terminal ID : S1RK1MTS
+    Card Number : 461700******1875
+    14:38:00 Shutter Open -> Insert Cash
+    14:38:07 Shutter Close
+    14:38:13 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:38:13 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:39:00 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x189  Rejectx11      
+    Total Amount IDR18900000
+    14:39:00 Shutter Open -> Take Cash
+    14:39:10 Shutter Close
+    14:39:10 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:39:11 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:39:12 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:39:14 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:39:15 Transaction Res. Received
+    (Host Sequence No. : 4596)
+    14:39:16 SolicitedStatus  Send : Succeeded
+    14:39:19 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:39:21 Transaction Res. Received
+    (Host Sequence No. : 4597)
+    14:39:43 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:189  
+A0000:B2484:C2346:D0000:E1258:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:39      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4597
+SETORAN    RP.       18,900,000.00
+KE         XXXXXXXXX0468
+SALDO REK. RP.           56,167,250.77
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:39:46 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:39:46 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:39:49  Terminal ID : S1RK1MTS
+    Card Number : 461700******1875
+    14:39:51 Shutter Open -> Insert Cash
+    14:39:59 Shutter Close
+    14:40:05 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:40:05 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:40:48 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x197  Rejectx3       
+    Total Amount IDR19700000
+    14:40:48 Shutter Open -> Take Cash
+    14:40:58 Shutter Close
+    14:40:58 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:40:58 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:41:00 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:41:02 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:41:04 Transaction Res. Received
+    (Host Sequence No. : 4597)
+    14:41:04 SolicitedStatus  Send : Succeeded
+    14:41:08 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:41:09 Transaction Res. Received
+    (Host Sequence No. : 4598)
+    14:41:32 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:197  
+A0000:B2484:C2520:D0000:E1281:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:41      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4598
+SETORAN    RP.       19,700,000.00
+KE         XXXXXXXXX0468
+SALDO REK. RP.           75,867,250.77
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:41:36 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:41:36 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:41:39  Terminal ID : S1RK1MTS
+    Card Number : 461700******1875
+    14:41:41 Shutter Open -> Insert Cash
+    14:41:49 Shutter Close
+    14:41:54 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:41:54 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:42:38 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x100   
+     IDR100000x96   Rejectx4       
+    Total Amount IDR14600000
+    14:42:38 Shutter Open -> Take Cash
+    14:42:48 Shutter Close
+    14:42:48 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:42:48 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:42:50 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:42:52 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:42:54 Transaction Res. Received
+    (Host Sequence No. : 4598)
+    14:42:54 SolicitedStatus  Send : Succeeded
+    14:42:58 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:42:59 Transaction Res. Received
+    (Host Sequence No. : 4599)
+    14:43:23 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :100  
+    IDR100000:96   
+A0000:B2519:C2520:D0000:E1442:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:43      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4599
+SETORAN    RP.       14,600,000.00
+KE         XXXXXXXXX0468
+SALDO REK. RP.           90,467,250.77
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:43:26 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:43:26 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:43:31  Terminal ID : S1RK1MTS
+    Card Number : 461700******1875
+    14:43:33 Shutter Open -> Insert Cash
+    14:43:44 Shutter Close
+    14:43:50 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:43:50 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:44:33 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x193   
+     IDR100000x0    Rejectx7       
+    Total Amount IDR9650000
+    14:44:33 Shutter Open -> Take Cash
+    14:44:43 Shutter Close
+    14:44:43 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:44:44 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:44:45 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:44:47 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:44:49 Transaction Res. Received
+    (Host Sequence No. : 4599)
+    14:44:49 SolicitedStatus  Send : Succeeded
+    14:44:53 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:44:55 Transaction Res. Received
+    (Host Sequence No. : 4600)
+    14:45:17 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :193  
+    IDR100000:0    
+A0000:B2519:C2520:D0000:E1635:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:45      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4600
+SETORAN    RP.        9,650,000.00
+KE         XXXXXXXXX0468
+SALDO REK. RP.          100,117,250.77
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:45:20 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:45:20 SolicitedStatus  Send : Succeeded
+    14:45:25 Take Picture(Face) : Succeeded
+             CardRemoved
+    14:45:25 Card ejection : Succeeded
+    14:45:26 Transaction End
+==> 03-23-2025 14:45:29  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069674
+    14:45:29 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 14:45:29  Terminal ID : S1RK1MTS
+    Card Number : 461700******9941
+    14:45:34 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 14:45:37  Terminal ID : S1RK1MTS
+    Card Number : 461700******9941
+    14:45:39 Shutter Open -> Insert Cash
+    14:45:50 Shutter Close
+    14:45:57 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:45:57 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:46:38 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x197   
+     IDR100000x0    Rejectx4       
+    Total Amount IDR9850000
+    14:46:39 Shutter Open -> Take Cash
+    14:46:49 Shutter Close
+    14:46:49 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:46:49 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:46:50 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:46:52 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:46:54 Transaction Res. Received
+    (Host Sequence No. : 4600)
+    14:46:54 SolicitedStatus  Send : Succeeded
+    14:46:57 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:46:59 Transaction Res. Received
+    (Host Sequence No. : 4601)
+    14:47:22 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :197  
+    IDR100000:0    
+A0000:B2519:C2520:D0000:E1832:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:47      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4601
+SETORAN    RP.        9,850,000.00
+KE         XXXXXXXXX0341
+SALDO REK. RP.            9,920,000.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:47:25 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:47:25 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:47:28  Terminal ID : S1RK1MTS
+    Card Number : 461700******9941
+    14:47:29 Shutter Open -> Insert Cash
+    14:47:37 Shutter Close
+    14:47:43 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:47:43 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:48:24 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x197   
+     IDR100000x0    Rejectx3       
+    Total Amount IDR9850000
+    14:48:24 Shutter Open -> Take Cash
+    14:48:35 Shutter Close
+    14:48:35 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:48:35 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:48:36 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:48:38 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:48:40 Transaction Res. Received
+    (Host Sequence No. : 4601)
+    14:48:40 SolicitedStatus  Send : Succeeded
+    14:48:43 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:48:45 Transaction Res. Received
+    (Host Sequence No. : 4602)
+    14:49:08 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :197  
+    IDR100000:0    
+A0000:B2519:C2520:D0000:E2029:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:49      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4602
+SETORAN    RP.        9,850,000.00
+KE         XXXXXXXXX0341
+SALDO REK. RP.           19,770,000.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:49:11 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:49:11 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:49:14  Terminal ID : S1RK1MTS
+    Card Number : 461700******9941
+    14:49:16 Shutter Open -> Insert Cash
+    14:49:23 Shutter Close
+    14:49:29 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:49:29 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:50:10 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x117   
+     IDR100000x0    Rejectx12      
+    Total Amount IDR5850000
+    14:50:10 Shutter Open -> Take Cash
+    14:50:22 Shutter Close
+    14:50:22 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:50:22 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:50:23 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:50:25 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:50:27 Transaction Res. Received
+    (Host Sequence No. : 4602)
+    14:50:27 SolicitedStatus  Send : Succeeded
+    14:50:30 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:50:32 Transaction Res. Received
+    (Host Sequence No. : 4603)
+    14:50:48 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :117  
+    IDR100000:0    
+A0000:B2519:C2520:D0000:E2146:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:51      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4603
+SETORAN    RP.        5,850,000.00
+KE         XXXXXXXXX0341
+SALDO REK. RP.           25,620,000.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:50:51 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:50:51 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:50:55  Terminal ID : S1RK1MTS
+    Card Number : 461700******9941
+    14:50:57 Shutter Open -> Insert Cash
+    14:51:05 Shutter Close
+    14:51:11 Take Picture(Hand) : Succeeded
+             NotesInserted
+    14:51:11 Take Picture(Face) : Succeeded
+             NotesInserted
+    14:51:54 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x195   
+     IDR100000x0    Rejectx6       
+    Total Amount IDR9750000
+    14:51:54 Shutter Open -> Take Cash
+    14:52:03 Shutter Close
+    14:52:03 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    14:52:03 Take Picture(Face) : Succeeded
+             NotesRemoved
+    14:52:04 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    14:52:07 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    14:52:08 Transaction Res. Received
+    (Host Sequence No. : 4603)
+    14:52:08 SolicitedStatus  Send : Succeeded
+    14:52:12 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    14:52:14 Transaction Res. Received
+    (Host Sequence No. : 4604)
+    14:52:36 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :195  
+    IDR100000:0    
+A0000:B2519:C2520:D0000:E2341:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:52      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+NO. RECORD  4604
+SETORAN    RP.        9,750,000.00
+KE         XXXXXXXXX0341
+SALDO REK. RP.           35,370,000.85
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    14:52:39 Take Picture(Face) : Succeeded
+             Receipt printed
+    14:52:39 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:52:43  Terminal ID : S1RK1MTS
+    Card Number : 461700******9941
+    14:53:01 Take Picture(Face) : Succeeded
+             CardRemoved
+    14:53:01 Card ejection : Succeeded
+    14:53:02 Transaction End
+==> 03-23-2025 14:54:58  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069675
+    14:54:58 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 14:54:58  Terminal ID : S1RK1MTS
+    Card Number : 603298******1825
+    14:55:20 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 14:55:23  Terminal ID : S1RK1MTS
+    Card Number : 603298******1825
+    14:55:38 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    14:55:40 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    14:55:40 SolicitedStatus  Send : Succeeded
+    14:55:56 Take Picture(Face) : Succeeded
+             CardRemoved
+    14:55:56 Card ejection : Succeeded
+    14:55:56 Transaction End
+==> 03-23-2025 14:56:04  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069676
+    14:56:04 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 14:56:04  Terminal ID : S1RK1MTS
+    Card Number : 603298******1825
+    14:56:17 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 14:56:21  Terminal ID : S1RK1MTS
+    Card Number : 603298******1825
+    14:56:29 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    14:56:31 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    14:56:31 SolicitedStatus  Send : Succeeded
+    14:56:35 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    14:56:37 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    14:56:37 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:56:48  Terminal ID : S1RK1MTS
+    Card Number : 603298******1825
+    14:56:50 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    14:56:52 Transaction Res. Received
+    (Host Sequence No. : 4605)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     14:57      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+    *RECORD NO.         
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    
+    *UNABLE TO DISPENSE     
+    14:56:52 SolicitedStatus  Send : Succeeded
+    03-23-2025 14:57:00  Terminal ID : S1RK1MTS
+    Card Number : 603298******1825
+    14:57:09 Take Picture(Face) : Succeeded
+             CardRemoved
+    14:57:09 Card ejection : Succeeded
+    14:57:09 Transaction End
+==> 03-23-2025 15:17:39  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069677
+    15:17:39 Take Picture(Face) : Succeeded
+             CardInserted
+    03-23-2025 15:17:39  Terminal ID : S1RK1MTS
+    Card Number : 603298******0392
+    15:17:47 Take Picture(Face) : Succeeded
+             PINEntered
+    03-23-2025 15:17:51  Terminal ID : S1RK1MTS
+    Card Number : 603298******0392
+    15:17:59 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    15:18:00 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    15:18:00 SolicitedStatus  Send : Succeeded
+    15:18:06 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    15:18:08 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    15:18:08 SolicitedStatus  Send : Succeeded
+    03-23-2025 15:18:23  Terminal ID : S1RK1MTS
+    Card Number : 603298******0392
+    15:18:25 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    15:18:27 Transaction Res. Received
+    (Host Sequence No. : 4605)
+TANGGAL      WAKTU      TERMINAL
+03/23/25     15:18      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+    *RECORD NO.         
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    
+    *UNABLE TO DISPENSE     
+    15:18:27 SolicitedStatus  Send : Succeeded
+    15:18:35 Take Picture(Face) : Succeeded
+             CardRemoved
+    15:18:35 Card ejection : Succeeded
+    15:18:35 Transaction End
+    15:23:15 OUT OF SERVICE
+    15:28:03 GO IN SERVICE
+    15:34:05 Logged into Supervisor Mode
+    15:34:34 Safe Door : Opened
+    15:34:36 Safe Door : Closed
+    15:35:32 Safe Door : Opened
+    15:35:34 Safe Door : Closed
+    15:36:40 Manual reset Failed
+    15:37:15 Safe Door : Opened
+    15:38:32 Manual reset Failed
+    15:38:43 Manual reset Failed
+    15:38:47 Safe Door : Closed
+    15:42:14 Logged out from Supervisor Mode
+    15:42:39 GO IN SERVICE
+    15:43:05 Logged into Supervisor Mode
+---StandardCash -----------------------------
+Terminal ID:   S1RK1MTS      Branch No:   12345678
+                                       03-23-2025 15:43:46
+            ****    Denomination count    ****
+Note              Initial    Dispensed    Deposited    Remaining
+IDR1000                 0            0            0            0
+IDR2000                 0            0            0            0
+IDR5000                 0            0            0            0
+IDR10000                0            0            0            0
+IDR20000                0            0            0            0
+IDR50000             1000          744         4307         4563
+IDR100000            1000         1818         3635         2817
+Total amount    150000000    219000000    578850000    509850000
+---StandardCash -----------------------------
+Terminal ID:   S1RK1MTS      Branch No:   12345678
+                                       03-23-2025 15:43:48
+            ****        Cash count        ****
+Cassette  Type         Denomi     Initial  Current  Status
+CAS_A     -            -                -        -  -
+CAS_B     Recycle      IDR50000      1000     2519  High
+CAS_C     Recycle      IDR100000     1000     2520  High
+CAS_D     -            -                -        -  -
+CAS_E     Dep&Rej&Ret  -                0     2341  High
+CAS_F     -            -                -        -  -
+CAS_R     Retract      -                0        0  Empty
+    15:44:05 Manual reset Succeeded
+---StandardCash -----------------------------
+Terminal ID:   S1RK1MTS      Branch No:   12345678
+                                       03-23-2025 15:44:43
+            ****    Denomination count    ****
+Note              Initial    Dispensed    Deposited    Remaining
+IDR1000                 0            0            0            0
+IDR2000                 0            0            0            0
+IDR5000                 0            0            0            0
+IDR10000                0            0            0            0
+IDR20000                0            0            0            0
+IDR50000             1000          744         4307         4563
+IDR100000            1000         1818         3635         2817
+Total amount    150000000    219000000    578850000    509850000
+---StandardCash -----------------------------
+Terminal ID:   S1RK1MTS      Branch No:   12345678
+                                       03-23-2025 15:44:46
+            ****        Cash count        ****
+Cassette  Type         Denomi     Initial  Current  Status
+CAS_A     -            -                -        -  -
+CAS_B     Recycle      IDR50000      1000     2514  High
+CAS_C     Recycle      IDR100000     1000     2515  High
+CAS_D     -            -                -        -  -
+CAS_E     Dep&Rej&Ret  -                0     2351  High
+CAS_F     -            -                -        -  -
+CAS_R     Retract      -                0        0  Empty
+    15:44:58 Logged out from Supervisor Mode
+    15:45:24 GO IN SERVICE
+    15:59:30 OUT OF SERVICE
+    16:05:03 GO IN SERVICE
+==> 03-23-2025 16:49:05  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069678
+    03-23-2025 16:49:05  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    16:49:09 EMONEY Load Succeeded
+BANK MANDIRI
+TID : S1RK1MTS
+DATE : 23/03/2025 16:49
+CARD NO : 6032982829521028
+DETAIL TRANSACTION :
+TYPE  DATE/TIME      TID      AMOUNT    BALANCE
+--------------------------------------------------------
+UNKWN 18/03/25 07:20 51094288 48,500 54,500
+DEBIT 18/03/25 07:20 13261400 9,000 45,500
+DEBIT 18/03/25 10:44 13310600 9,000 36,500
+DEBIT 19/03/25 15:27 13340400 7,000 29,500
+DEBIT 19/03/25 18:30 13310600 4,000 25,500
+DEBIT 21/03/25 05:21 13260800 9,000 16,500
+DEBIT 21/03/25 18:41 13310200 9,000 7,500
+TOPUP 23/03/25 06:13 74497142 100,000 107,500
+DEBIT 23/03/25 07:09 13210400 71,000 36,500
+DEBIT 23/03/25 16:46 13310200 7,000 29,500
+----------------------------------------------------------
+    16:49:12 Transaction End
+==> 03-23-2025 17:18:35  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069679
+    03-23-2025 17:18:35  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    17:18:39 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    17:18:41 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    17:18:41 SolicitedStatus  Send : Succeeded
+    Phone number : 0895357975540
+    17:18:51 Transaction Req. Send : Succeeded
+    (Operation Code : AAG A  B)
+    17:18:52 Transaction Res. Received
+    (Host Sequence No. : 4605)
+    17:18:52 SolicitedStatus  Send : Succeeded
+    17:19:00 Transaction Req. Send : Succeeded
+    (Operation Code : AAG AC B)
+    17:19:02 Transaction Res. Received
+    (Host Sequence No. : 4606)
+    17:19:07 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:1    Reject   :0    
+    17:19:07 Shutter Open -> Take Cash
+    17:19:17 Shutter Close
+    17:19:17 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    17:19:17 Take Picture(Face) : Succeeded
+             NotesRemoved
+    17:19:17 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2514:C2514:D0000:E2351:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     17:19      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4606
+ TARIK TUNAI BERHASIL
+  
+NO HANDPHONE: XXXXXXXXX5540         
+NOMINAL     : RP. 100,000.00        
+SILAHKAN GUNAKAN APLIKASI
+LIVIN' BY MANDIRI UNTUK
+TRANSAKSI SELANJUTNYA
+    17:19:21 Take Picture(Face) : Succeeded
+             Receipt printed
+    17:19:21 SolicitedStatus  Send : Succeeded
+    17:19:21 Card ejection : Succeeded
+    17:19:24 Transaction End
+==> 03-23-2025 19:26:19  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069680
+    03-23-2025 19:26:19  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    19:26:34 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    19:26:36 Transaction Res. Received
+    (Host Sequence No. : 4606)
+    19:26:36 SolicitedStatus  Send : Succeeded
+    Phone number : 081315399907
+    19:27:10 Transaction Req. Send : Succeeded
+    (Operation Code : AAG B  B)
+    19:27:12 Transaction Res. Received
+    (Host Sequence No. : 4606)
+    19:27:12 SolicitedStatus  Send : Succeeded
+    19:27:19 Transaction Req. Send : Succeeded
+    (Operation Code : AAG BC B)
+    19:27:21 Transaction Res. Received
+    (Host Sequence No. : 4606)
+    19:27:21 SolicitedStatus  Send : Succeeded
+    19:27:21 Shutter Open -> Insert Cash
+    19:27:27 Shutter Close
+    19:27:32 Take Picture(Hand) : Succeeded
+             NotesInserted
+    19:27:32 Take Picture(Face) : Succeeded
+             NotesInserted
+    19:27:49 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x7     
+     IDR100000x8    Rejectx1       
+    Total Amount IDR1150000
+    19:27:49 Shutter Open -> Take Cash
+    19:28:02 Shutter Close
+    19:28:02 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    19:28:02 Take Picture(Face) : Succeeded
+             NotesRemoved
+    19:28:04 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    19:28:06 Transaction Req. Send : Succeeded
+    (Operation Code : BAG BC B)
+    19:28:09 Transaction Res. Received
+    (Host Sequence No. : 4607)
+    19:28:09 SolicitedStatus  Send : Succeeded
+    19:28:14 Transaction Req. Send : Succeeded
+    (Operation Code : CAG BC B)
+    19:28:16 Transaction Res. Received
+    (Host Sequence No. : 4607)
+    19:28:22 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :7    
+    IDR100000:8    
+A0000:B2519:C2522:D0000:E2353:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     19:28      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4607
+SETOR TUNAI TANPA KARTU
+  
+NO. HANDPHONE   : XXXXXXXX9907          
+JUMLAH          : RP. 1,150,000.00      
+KE              : DADAN RAMDANI       
+NO. REKENING    : XXXXXXXXX4648
+SALDO REKENING  : RP. 1,162,935.00
+    19:28:25 Take Picture(Face) : Succeeded
+             Receipt printed
+    19:28:25 SolicitedStatus  Send : Succeeded
+    19:28:25 Card ejection : Succeeded
+    19:28:28 Transaction End
+==> 03-23-2025 19:50:16  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069681
+    03-23-2025 19:50:16  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    19:50:20 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    19:50:22 Transaction Res. Received
+    (Host Sequence No. : 4607)
+    19:50:22 SolicitedStatus  Send : Succeeded
+    Phone number : 088210534169
+    19:50:39 Transaction Req. Send : Succeeded
+    (Operation Code : AAG A  B)
+    19:50:41 Transaction Res. Received
+    (Host Sequence No. : 4607)
+    19:50:41 SolicitedStatus  Send : Succeeded
+    19:51:04 Transaction Req. Send : Succeeded
+    (Operation Code : AAG AC B)
+    19:51:06 Transaction Res. Received
+    (Host Sequence No. : 4608)
+    19:51:11 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:1    Reject   :0    
+    19:51:11 Shutter Open -> Take Cash
+    19:51:24 Shutter Close
+    19:51:24 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    19:51:24 Take Picture(Face) : Succeeded
+             NotesRemoved
+    19:51:24 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2519:C2521:D0000:E2353:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     19:51      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4608
+ TARIK TUNAI BERHASIL
+  
+NO HANDPHONE: XXXXXXXX4169          
+NOMINAL     : RP. 100,000.00        
+SILAHKAN GUNAKAN APLIKASI
+LIVIN' BY MANDIRI UNTUK
+TRANSAKSI SELANJUTNYA
+    19:51:27 Take Picture(Face) : Succeeded
+             Receipt printed
+    19:51:28 SolicitedStatus  Send : Succeeded
+    19:51:28 Card ejection : Succeeded
+    19:51:31 Transaction End
+==> 03-23-2025 20:23:00  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069682
+    03-23-2025 20:23:00  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    20:23:09 EMONEY Load Succeeded
+    20:23:11 Transaction Req. Send : Succeeded
+    (Operation Code : GFHA    )
+    20:23:13 Transaction Res. Received
+    (Host Sequence No. : 4609)
+    20:23:13 SolicitedStatus  Send : Succeeded
+    20:23:13 Card ejection : Succeeded
+    20:23:16 Transaction End
+==> 03-23-2025 20:23:20  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069683
+    03-23-2025 20:23:20  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    20:23:25 EMONEY Load Succeeded
+BANK MANDIRI
+TID : S1RK1MTS
+DATE : 23/03/2025 20:23
+CARD NO : 6032984028436230
+DETAIL TRANSACTION :
+TYPE  DATE/TIME      TID      AMOUNT    BALANCE
+--------------------------------------------------------
+DEBIT 13/03/25 05:34 13261200 5,500 13,100
+UNKWN 13/03/25 18:06 29020100 50,000 63,100
+DEBIT 13/03/25 18:58 13310600 35,500 27,600
+DEBIT 14/03/25 09:47 70010400 8,500 19,100
+DEBIT 17/03/25 05:48 13261200 5,500 13,600
+DEBIT 17/03/25 14:26 13310600 5,500 8,100
+DEBIT 17/03/25 18:00 13310600 2,500 5,600
+TOPUP 22/03/25 10:58 74822076 18,500 24,100
+TOPUP 23/03/25 05:49 79311321 50,000 74,100
+DEBIT 23/03/25 06:46 13210600 42,000 32,100
+----------------------------------------------------------
+    20:23:28 Transaction End
+==> 03-23-2025 20:23:33  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069684
+    03-23-2025 20:23:33  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    20:23:39 EMONEY Load Succeeded
+BANK MANDIRI
+TID : S1RK1MTS
+DATE : 23/03/2025 20:23
+CARD NO : 6032984028436230
+DETAIL TRANSACTION :
+TYPE  DATE/TIME      TID      AMOUNT    BALANCE
+--------------------------------------------------------
+DEBIT 13/03/25 05:34 13261200 5,500 13,100
+UNKWN 13/03/25 18:06 29020100 50,000 63,100
+DEBIT 13/03/25 18:58 13310600 35,500 27,600
+DEBIT 14/03/25 09:47 70010400 8,500 19,100
+DEBIT 17/03/25 05:48 13261200 5,500 13,600
+DEBIT 17/03/25 14:26 13310600 5,500 8,100
+DEBIT 17/03/25 18:00 13310600 2,500 5,600
+TOPUP 22/03/25 10:58 74822076 18,500 24,100
+TOPUP 23/03/25 05:49 79311321 50,000 74,100
+DEBIT 23/03/25 06:46 13210600 42,000 32,100
+----------------------------------------------------------
+    20:23:42 Transaction End
+==> 03-23-2025 20:24:26  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069685
+    03-23-2025 20:24:26  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    20:24:33 EMONEY Load Succeeded
+    20:24:36 Transaction Req. Send : Succeeded
+    (Operation Code : GFHA    )
+    20:24:38 Transaction Res. Received
+    (Host Sequence No. : 4610)
+    20:24:38 SolicitedStatus  Send : Succeeded
+    20:24:38 Card ejection : Succeeded
+    20:24:41 Transaction End
+==> 03-23-2025 20:49:32  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069686
+    03-23-2025 20:49:32  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    20:49:41 Card ejection : Succeeded
+    20:49:44 Transaction End
+==> 03-23-2025 23:10:27  Terminal ID : S1RK1MTS
+    Machine Sequence No : 069687
+    03-23-2025 23:10:27  Terminal ID : S1RK1MTS
+    Non Card Transaction
+    23:10:37 Transaction Req. Send : Succeeded
+    (Operation Code : AAG    B)
+    23:10:39 Transaction Res. Received
+    (Host Sequence No. : 4610)
+    23:10:39 SolicitedStatus  Send : Succeeded
+    23:11:18 Req Addition Time -> Y
+    Phone number : 081287020746
+    23:11:49 Transaction Req. Send : Succeeded
+    (Operation Code : AAG A  B)
+    23:11:51 Transaction Res. Received
+    (Host Sequence No. : 4610)
+    23:11:51 SolicitedStatus  Send : Succeeded
+    23:12:08 Transaction Req. Send : Succeeded
+    (Operation Code : AAG AC B)
+    23:12:10 Transaction Res. Received
+    (Host Sequence No. : 4611)
+    23:12:16 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:10   Reject   :0    
+    23:12:16 Shutter Open -> Take Cash
+    23:12:27 Shutter Close
+    23:12:27 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    23:12:27 Take Picture(Face) : Succeeded
+             NotesRemoved
+    23:12:27 Banknote ejection to
+                    banknote bucket : Succeeded
+A0000:B2519:C2511:D0000:E2353:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+03/23/25     23:12      S1RK1MTS
+               
+LOKASI      BDG CB SUMBERSARI CRM    
+RECORD NO.  4611
+ TARIK TUNAI BERHASIL
+  
+NO HANDPHONE: XXXXXXXX0746          
+NOMINAL     : RP. 1,000,000.00      
+SILAHKAN GUNAKAN APLIKASI
+LIVIN' BY MANDIRI UNTUK
+TRANSAKSI SELANJUTNYA
+    23:12:30 Take Picture(Face) : Succeeded
+             Receipt printed
+    23:12:30 SolicitedStatus  Send : Succeeded
+    23:12:30 Card ejection : Succeeded
+    23:12:33 Transaction End

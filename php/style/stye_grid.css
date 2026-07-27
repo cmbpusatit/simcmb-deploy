@@ -1,0 +1,40 @@
+.ui-jqgrid .loading {
+    background: #133959 !important;
+    color: white !important;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 2px;
+    border-color: #133959 !important;
+}
+
+.ui-jqgrid-htable th {
+    color: white !important;
+    background-image: url('../style/style/formbg2.gif') !important;
+    font-weight: bold !important;
+}
+
+.ui-jqgrid .ui-jqgrid-htable th div {
+    color: white !important;
+    /* Warna teks dan ikon */
+}
+
+.ui-jqgrid .ui-jqgrid-htable th .s-ico {
+    filter: brightness(0) invert(1) !important;
+    /* Ubah ikon menjadi putih */
+}
+
+.custom-toast {
+    color: white !important;
+    /* Warna teks */
+}
+
+.notyf__message {
+    font-weight: bold !important;
+}
+
+/* Kelas khusus untuk kolom dengan word-wrap */
+.word-wrap {
+    white-space: normal !important;
+    word-wrap: break-word !important;
+}

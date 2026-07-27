@@ -1,0 +1,8 @@
+ALTER TABLE `data_mesin`
+	ADD COLUMN `kunci_atm` VARCHAR(50) NULL AFTER `rv_cassette_4`;
+
+ALTER TABLE `data_mesin`
+	ADD COLUMN `kartu_admin` VARCHAR(50) NULL DEFAULT NULL AFTER `kunci_atm`;
+
+
+	

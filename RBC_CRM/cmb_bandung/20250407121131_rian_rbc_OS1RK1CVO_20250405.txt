@@ -1,0 +1,1775 @@
+==> 04-05-2025 00:49:32  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374871
+    04-05-2025 00:49:32  Terminal ID : S1RK1CVO
+    Non Card Transaction
+    00:49:37 Card ejection : Succeeded
+    00:49:40 Transaction End
+==> 04-05-2025 00:50:30  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374872
+    00:50:31 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 00:50:31  Terminal ID : S1RK1CVO
+    Card Number : 603298******6942
+    00:50:39 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 00:50:43  Terminal ID : S1RK1CVO
+    Card Number : 603298******6942
+    00:50:47 Shutter Open -> Insert Cash
+    00:50:51 Shutter Close
+    00:50:57 Take Picture(Hand) : Succeeded
+             NotesInserted
+    00:50:57 Take Picture(Face) : Succeeded
+             NotesInserted
+    00:51:15 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x17    
+     IDR100000x8    Rejectx1       
+    Total Amount IDR1650000
+    00:51:16 Shutter Open -> Take Cash
+    00:51:26 Shutter Close
+    00:51:27 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    00:51:27 Take Picture(Face) : Succeeded
+             NotesRemoved
+    00:51:31 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    00:51:35 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    00:51:37 Transaction Res. Received
+    (Host Sequence No. : 2287)
+    00:51:38 SolicitedStatus  Send : Succeeded
+    00:51:47 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    00:51:49 Transaction Res. Received
+    (Host Sequence No. : 2288)
+    00:51:57 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :17   
+    IDR100000:8    
+A2316:B2447:C1347:D2389:E0066:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     00:52      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2288
+SETORAN    RP.        1,650,000.00
+KE         XXXXXXXXX9977
+SALDO REK. RP.            8,254,946.11
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    00:52:01 Take Picture(Face) : Succeeded
+             Receipt printed
+    00:52:01 SolicitedStatus  Send : Succeeded
+    04-05-2025 00:52:19  Terminal ID : S1RK1CVO
+    Card Number : 603298******6942
+    00:52:24 Shutter Open -> Insert Cash
+    00:52:28 Shutter Close
+    00:52:34 Take Picture(Hand) : Succeeded
+             NotesInserted
+    00:52:34 Take Picture(Face) : Succeeded
+             NotesInserted
+    00:52:40 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x18    
+     IDR100000x5    Rejectx0       
+    Total Amount IDR1400000
+    00:52:49 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    00:52:53 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    00:52:54 Transaction Res. Received
+    (Host Sequence No. : 2288)
+    00:52:55 SolicitedStatus  Send : Succeeded
+    00:53:05 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    00:53:07 Transaction Res. Received
+    (Host Sequence No. : 2289)
+    00:53:16 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :18   
+    IDR100000:5    
+A2334:B2447:C1352:D2389:E0066:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     00:53      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2289
+SETORAN    RP.        1,400,000.00
+KE         XXXXXXXXX9977
+SALDO REK. RP.            9,654,946.11
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    00:53:19 Take Picture(Face) : Succeeded
+             Receipt printed
+    00:53:20 SolicitedStatus  Send : Succeeded
+    00:53:41 Take Picture(Face) : Succeeded
+             CardRemoved
+    00:53:41 Card ejection : Succeeded
+    00:53:41 Transaction End
+==> 04-05-2025 04:22:36  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374873
+    04:22:37 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 04:22:37  Terminal ID : S1RK1CVO
+    Card Number : 461699******4105
+    04:22:43 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 04:22:48  Terminal ID : S1RK1CVO
+    Card Number : 461699******4105
+    04:22:54 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    04:22:56 Transaction Res. Received
+    (Host Sequence No. : 2289)
+    04:22:57 SolicitedStatus  Send : Succeeded
+    04:23:02 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    04:23:03 Transaction Res. Received
+    (Host Sequence No. : 2289)
+    04:23:04 SolicitedStatus  Send : Succeeded
+    04-05-2025 04:23:18  Terminal ID : S1RK1CVO
+    Card Number : 461699******4105
+    04:23:23 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    04:23:25 Transaction Res. Received
+    (Host Sequence No. : 2290)
+    04:23:39 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :20   IDR100000:0    Reject   :1    
+    04:23:49 Shutter Close
+    04:23:50 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    04:23:50 Take Picture(Face) : Succeeded
+             NotesRemoved
+    04:23:50 Banknote ejection to
+                    banknote bucket : Succeeded
+A2313:B2447:C1352:D2389:E0067:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     04:23      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2290
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.            5,311,721.28
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    04:23:53 Take Picture(Face) : Succeeded
+             Receipt printed
+    04:23:54 SolicitedStatus  Send : Succeeded
+    04:23:59 Take Picture(Face) : Succeeded
+             CardRemoved
+    04:23:59 Card ejection : Succeeded
+    04:23:59 Transaction End
+==> 04-05-2025 05:43:02  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374874
+    05:43:03 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 05:43:03  Terminal ID : S1RK1CVO
+    Card Number : 603298******4099
+    05:43:10 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 05:43:15  Terminal ID : S1RK1CVO
+    Card Number : 603298******4099
+    05:43:22 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    05:43:24 Transaction Res. Received
+    (Host Sequence No. : 2290)
+    05:43:25 SolicitedStatus  Send : Succeeded
+    05:43:31 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    05:43:32 Transaction Res. Received
+    (Host Sequence No. : 2290)
+    05:43:33 SolicitedStatus  Send : Succeeded
+    04-05-2025 05:43:49  Terminal ID : S1RK1CVO
+    Card Number : 603298******4099
+    05:43:53 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    05:43:55 Transaction Res. Received
+    (Host Sequence No. : 2291)
+    05:44:01 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :4    IDR100000:0    Reject   :0    
+    05:44:14 Shutter Close
+    05:44:14 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    05:44:14 Take Picture(Face) : Succeeded
+             NotesRemoved
+    05:44:14 Banknote ejection to
+                    banknote bucket : Succeeded
+A2309:B2447:C1352:D2389:E0067:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     05:44      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2291
+PENARIKAN  RP.          200,000.00
+        
+SALDO REK. RP.              645,445.35
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    05:44:15 SolicitedStatus  Send : Succeeded
+    05:44:23 Take Picture(Face) : Succeeded
+             CardRemoved
+    05:44:23 Card ejection : Succeeded
+    05:44:24 Transaction End
+==> 04-05-2025 06:34:51  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374875
+    06:34:52 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 06:34:52  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:34:58 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 06:35:03  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:35:14 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    06:35:17 Transaction Res. Received
+    (Host Sequence No. : 2292)
+    06:35:19 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:35:45  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:35:57 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    06:35:59 Transaction Res. Received
+    (Host Sequence No. : 2292)
+    06:36:00 SolicitedStatus  Send : Succeeded
+    06:36:06 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    06:36:08 Transaction Res. Received
+    (Host Sequence No. : 2292)
+    06:36:09 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:36:25  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:36:31 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    06:36:35 Transaction Res. Received
+    (Host Sequence No. : 2293)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:37      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+    *RECORD NO.         2293
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    059
+    
+    06:36:37 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:36:50  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:36:57 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    06:37:01 Transaction Res. Received
+    (Host Sequence No. : 2294)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:37      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+    *RECORD NO.         2294
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    059
+    
+    06:37:03 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:37:09  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:37:18 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    06:37:20 Transaction Res. Received
+    (Host Sequence No. : 2294)
+    06:37:21 SolicitedStatus  Send : Succeeded
+    06:37:26 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    06:37:28 Transaction Res. Received
+    (Host Sequence No. : 2294)
+    06:37:29 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:37:42  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:37:46 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    06:37:49 Transaction Res. Received
+    (Host Sequence No. : 2295)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:38      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+    *RECORD NO.         2295
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    059
+    
+    06:37:51 SolicitedStatus  Send : Succeeded
+    06:38:01 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:38:01 Card ejection : Succeeded
+    06:38:01 Transaction End
+==> 04-05-2025 06:38:07  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374876
+    06:38:08 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 06:38:08  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:38:16 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 06:38:21  Terminal ID : S1RK1CVO
+    Card Number : 502996******4861
+    06:38:28 Transaction Req. Send : Succeeded
+    (Operation Code : ADCD   B)
+    06:38:33 Transaction Res. Received
+    (Host Sequence No. : 2296)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:38      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+    *RECORD NO.         2296
+    *WITHDRAWL
+    *TRANSACTION DECLINED
+    059
+    
+    06:38:35 SolicitedStatus  Send : Succeeded
+    06:38:41 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:38:41 Card ejection : Succeeded
+    06:38:42 Transaction End
+==> 04-05-2025 06:39:17  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374877
+    06:39:18 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 06:39:18  Terminal ID : S1RK1CVO
+    Card Number : 603298******4496
+    06:39:26 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 06:39:32  Terminal ID : S1RK1CVO
+    Card Number : 603298******4496
+    06:39:40 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    06:39:42 Transaction Res. Received
+    (Host Sequence No. : 2296)
+    06:39:43 SolicitedStatus  Send : Succeeded
+    06:39:49 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCBB)
+    06:39:51 Transaction Res. Received
+    (Host Sequence No. : 2296)
+    06:39:52 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:40:08  Terminal ID : S1RK1CVO
+    Card Number : 603298******4496
+    06:40:12 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    06:40:15 Transaction Res. Received
+    (Host Sequence No. : 2297)
+    06:40:21 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :0    IDR100000:5    Reject   :0    
+    06:40:32 Shutter Close
+    06:40:32 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    06:40:33 Take Picture(Face) : Succeeded
+             NotesRemoved
+    06:40:33 Banknote ejection to
+                    banknote bucket : Succeeded
+A2309:B2447:C1347:D2389:E0067:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:40      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2297
+PENARIKAN  RP.          500,000.00
+        
+SALDO REK. RP.            2,875,900.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    06:40:36 Take Picture(Face) : Succeeded
+             Receipt printed
+    06:40:37 SolicitedStatus  Send : Succeeded
+    06:40:44 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:40:44 Card ejection : Succeeded
+    06:40:44 Transaction End
+==> 04-05-2025 06:49:57  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374878
+    06:49:58 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 06:49:58  Terminal ID : S1RK1CVO
+    Card Number : 461699******5356
+    06:50:05 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 06:50:09  Terminal ID : S1RK1CVO
+    Card Number : 461699******5356
+    06:50:16 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    06:50:17 Transaction Res. Received
+    (Host Sequence No. : 2297)
+    06:50:18 SolicitedStatus  Send : Succeeded
+    06:50:23 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    06:50:25 Transaction Res. Received
+    (Host Sequence No. : 2297)
+    06:50:26 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:50:41  Terminal ID : S1RK1CVO
+    Card Number : 461699******5356
+    06:50:45 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    06:50:47 Transaction Res. Received
+    (Host Sequence No. : 2298)
+    06:50:54 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :20   IDR100000:0    Reject   :0    
+    06:51:06 Shutter Close
+    06:51:06 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    06:51:06 Take Picture(Face) : Succeeded
+             NotesRemoved
+    06:51:06 Banknote ejection to
+                    banknote bucket : Succeeded
+A2289:B2447:C1347:D2389:E0067:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:51      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2298
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.           28,774,205.93
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    06:51:07 SolicitedStatus  Send : Succeeded
+    06:51:16 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:51:16 Card ejection : Succeeded
+    06:51:16 Transaction End
+==> 04-05-2025 06:51:22  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374879
+    06:51:23 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 06:51:23  Terminal ID : S1RK1CVO
+    Card Number : 461699******5356
+    06:51:31 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 06:51:36  Terminal ID : S1RK1CVO
+    Card Number : 461699******5356
+    06:51:42 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    06:51:44 Transaction Res. Received
+    (Host Sequence No. : 2298)
+    06:51:45 SolicitedStatus  Send : Succeeded
+    06:51:51 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    06:51:53 Transaction Res. Received
+    (Host Sequence No. : 2298)
+    06:51:53 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:52:08  Terminal ID : S1RK1CVO
+    Card Number : 461699******5356
+    06:52:13 Transaction Req. Send : Succeeded
+    (Operation Code : C      B)
+    06:52:15 Transaction Res. Received
+    (Host Sequence No. : 2299)
+    06:52:27 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :20   IDR100000:0    Reject   :1    
+    06:52:38 Shutter Close
+    06:52:38 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    06:52:39 Take Picture(Face) : Succeeded
+             NotesRemoved
+    06:52:39 Banknote ejection to
+                    banknote bucket : Succeeded
+A2268:B2447:C1347:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:52      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2299
+PENARIKAN  RP.        1,000,000.00
+        
+SALDO REK. RP.           27,774,205.93
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    06:52:42 Take Picture(Face) : Succeeded
+             Receipt printed
+    06:52:43 SolicitedStatus  Send : Succeeded
+    06:52:50 Take Picture(Face) : Succeeded
+             CardRemoved
+    06:52:50 Card ejection : Succeeded
+    06:52:50 Transaction End
+==> 04-05-2025 06:57:47  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374880
+    06:57:48 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 06:57:48  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    06:58:02 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 06:58:06  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    06:58:10 Shutter Open -> Insert Cash
+    06:58:18 Shutter Close
+    06:58:24 Take Picture(Hand) : Succeeded
+             NotesInserted
+    06:58:24 Take Picture(Face) : Succeeded
+             NotesInserted
+    06:58:46 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x100  Rejectx0       
+    Total Amount IDR10000000
+    06:58:49 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    06:58:52 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    06:58:55 Transaction Res. Received
+    (Host Sequence No. : 2299)
+    06:58:55 SolicitedStatus  Send : Succeeded
+    06:59:01 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    06:59:03 Transaction Res. Received
+    (Host Sequence No. : 2300)
+    06:59:18 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:100  
+A2268:B2447:C1447:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     06:59      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2300
+SETORAN    RP.       10,000,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           10,104,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    06:59:22 Take Picture(Face) : Succeeded
+             Receipt printed
+    06:59:22 SolicitedStatus  Send : Succeeded
+    04-05-2025 06:59:27  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    06:59:30 Shutter Open -> Insert Cash
+    06:59:33 Shutter Close
+    06:59:38 Take Picture(Hand) : Succeeded
+             NotesInserted
+    06:59:39 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:00:03 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x99   Rejectx1       
+    Total Amount IDR9900000
+    07:00:03 Shutter Open -> Take Cash
+    07:00:16 Shutter Close
+    07:00:16 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:00:16 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:00:18 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:00:21 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:00:23 Transaction Res. Received
+    (Host Sequence No. : 2300)
+    07:00:24 SolicitedStatus  Send : Succeeded
+    07:00:30 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:00:32 Transaction Res. Received
+    (Host Sequence No. : 2301)
+    07:00:47 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:99   
+A2268:B2447:C1546:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:01      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2301
+SETORAN    RP.        9,900,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           20,004,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:00:51 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:00:52 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:00:55  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:00:58 Shutter Open -> Insert Cash
+    07:01:02 Shutter Close
+    07:01:09 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:01:09 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:01:33 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x98   Rejectx2       
+    Total Amount IDR9800000
+    07:01:33 Shutter Open -> Take Cash
+    07:01:46 Shutter Close
+    07:01:46 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:01:47 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:01:49 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:01:52 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:01:54 Transaction Res. Received
+    (Host Sequence No. : 2301)
+    07:01:55 SolicitedStatus  Send : Succeeded
+    07:02:01 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:02:03 Transaction Res. Received
+    (Host Sequence No. : 2302)
+    07:02:18 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:98   
+A2268:B2447:C1644:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:02      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2302
+SETORAN    RP.        9,800,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           29,804,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:02:22 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:02:22 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:02:26  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:02:29 Shutter Open -> Insert Cash
+    07:02:32 Shutter Close
+    07:02:38 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:02:38 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:03:13 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x94   Rejectx6       
+    Total Amount IDR9400000
+    07:03:14 Shutter Open -> Take Cash
+    07:03:23 Shutter Close
+    07:03:24 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:03:24 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:03:26 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:03:29 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:03:30 Transaction Res. Received
+    (Host Sequence No. : 2302)
+    07:03:31 SolicitedStatus  Send : Succeeded
+    07:03:36 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:03:38 Transaction Res. Received
+    (Host Sequence No. : 2303)
+    07:03:53 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:94   
+A2268:B2447:C1738:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:04      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2303
+SETORAN    RP.        9,400,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           39,204,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:03:57 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:03:57 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:04:01  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:04:04 Shutter Open -> Insert Cash
+    07:04:08 Shutter Close
+    07:04:13 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:04:13 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:04:37 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x97   Rejectx3       
+    Total Amount IDR9700000
+    07:04:38 Shutter Open -> Take Cash
+    07:04:47 Shutter Close
+    07:04:48 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:04:48 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:04:51 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:04:54 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:04:56 Transaction Res. Received
+    (Host Sequence No. : 2303)
+    07:04:57 SolicitedStatus  Send : Succeeded
+    07:05:02 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:05:04 Transaction Res. Received
+    (Host Sequence No. : 2304)
+    07:05:19 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:97   
+A2268:B2447:C1835:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:05      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2304
+SETORAN    RP.        9,700,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           48,904,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:05:22 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:05:23 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:05:27  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:05:30 Shutter Open -> Insert Cash
+    07:05:34 Shutter Close
+    07:05:39 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:05:40 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:06:03 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x98   Rejectx2       
+    Total Amount IDR9800000
+    07:06:04 Shutter Open -> Take Cash
+    07:06:15 Shutter Close
+    07:06:15 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:06:15 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:06:17 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:06:20 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:06:22 Transaction Res. Received
+    (Host Sequence No. : 2304)
+    07:06:23 SolicitedStatus  Send : Succeeded
+    07:06:29 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:06:31 Transaction Res. Received
+    (Host Sequence No. : 2305)
+    07:06:46 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:98   
+A2268:B2447:C1933:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:06      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2305
+SETORAN    RP.        9,800,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           58,704,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:06:49 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:06:50 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:06:54  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:06:57 Shutter Open -> Insert Cash
+    07:07:01 Shutter Close
+    07:07:06 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:07:06 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:07:41 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x93   Rejectx7       
+    Total Amount IDR9300000
+    07:07:42 Shutter Open -> Take Cash
+    07:07:51 Shutter Close
+    07:07:52 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:07:52 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:07:53 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:07:57 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:07:59 Transaction Res. Received
+    (Host Sequence No. : 2305)
+    07:08:00 SolicitedStatus  Send : Succeeded
+    07:08:04 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:08:06 Transaction Res. Received
+    (Host Sequence No. : 2306)
+    07:08:21 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:93   
+A2268:B2447:C2026:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:08      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2306
+SETORAN    RP.        9,300,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           68,004,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:08:25 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:08:25 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:08:29  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:08:33 Shutter Open -> Insert Cash
+    07:08:37 Shutter Close
+    07:08:43 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:08:43 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:09:07 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x98   Rejectx2       
+    Total Amount IDR9800000
+    07:09:08 Shutter Open -> Take Cash
+    07:09:17 Shutter Close
+    07:09:18 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:09:18 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:09:20 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:09:23 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:09:25 Transaction Res. Received
+    (Host Sequence No. : 2306)
+    07:09:26 SolicitedStatus  Send : Succeeded
+    07:09:31 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:09:33 Transaction Res. Received
+    (Host Sequence No. : 2307)
+    07:09:49 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:98   
+A2268:B2447:C2124:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:10      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2307
+SETORAN    RP.        9,800,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           77,804,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:09:52 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:09:53 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:09:57  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:10:00 Shutter Open -> Insert Cash
+    07:10:05 Shutter Close
+    07:10:10 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:10:11 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:10:44 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x97   Rejectx3       
+    Total Amount IDR9700000
+    07:10:45 Shutter Open -> Take Cash
+    07:10:57 Shutter Close
+    07:10:57 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:10:57 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:10:59 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:11:02 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:11:04 Transaction Res. Received
+    (Host Sequence No. : 2307)
+    07:11:05 SolicitedStatus  Send : Succeeded
+    07:11:11 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:11:13 Transaction Res. Received
+    (Host Sequence No. : 2308)
+    07:11:27 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:97   
+A2268:B2447:C2221:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:11      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2308
+SETORAN    RP.        9,700,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           87,504,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:11:31 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:11:32 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:11:36  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:11:39 Shutter Open -> Insert Cash
+    07:11:43 Shutter Close
+    07:11:49 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:11:49 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:12:24 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x95   Rejectx3       
+    Total Amount IDR9500000
+    07:12:25 Shutter Open -> Take Cash
+    07:12:35 Shutter Close
+    07:12:35 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:12:35 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:12:39 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:12:42 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:12:45 Transaction Res. Received
+    (Host Sequence No. : 2308)
+    07:12:45 SolicitedStatus  Send : Succeeded
+    07:12:52 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:12:53 Transaction Res. Received
+    (Host Sequence No. : 2309)
+    07:13:08 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:95   
+A2268:B2447:C2316:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:13      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2309
+SETORAN    RP.        9,500,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.           97,004,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:13:12 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:13:13 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:13:16  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:13:20 Shutter Open -> Insert Cash
+    07:13:23 Shutter Close
+    07:13:29 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:13:29 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:13:59 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x36   Rejectx18      
+    Total Amount IDR3600000
+    07:14:00 Shutter Open -> Take Cash
+    07:14:10 Shutter Close
+    07:14:10 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:14:10 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:14:15 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:14:18 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:14:20 Transaction Res. Received
+    (Host Sequence No. : 2309)
+    07:14:21 SolicitedStatus  Send : Succeeded
+    07:14:26 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:14:28 Transaction Res. Received
+    (Host Sequence No. : 2310)
+    07:14:38 Shutter Open -> Take Cash
+    07:14:47 Shutter Close
+    07:14:48 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:14:48 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:14:48 Banknote returned : Succeeded
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:14      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+    *RECORD NO.         2310
+    *DEPOSIT  
+    *TRANSACTION DECLINED
+    078
+    
+    07:14:49 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:14:54  Terminal ID : S1RK1CVO
+    Card Number : 461700******5457
+    07:14:57 Shutter Open -> Insert Cash
+    07:15:00 Shutter Close
+    07:15:07 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:15:07 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:15:14 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x31   Rejectx0       
+    Total Amount IDR3100000
+    07:15:16 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:15:19 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:15:21 Transaction Res. Received
+    (Host Sequence No. : 2310)
+    07:15:22 SolicitedStatus  Send : Succeeded
+    07:15:27 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:15:29 Transaction Res. Received
+    (Host Sequence No. : 2311)
+    07:15:38 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:31   
+A2268:B2447:C2347:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:15      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2311
+SETORAN    RP.        3,100,000.00
+KE         XXXXXXXXX8561
+SALDO REK. RP.          100,104,623.99
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:15:42 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:15:43 SolicitedStatus  Send : Succeeded
+    07:15:47 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:15:47 Card ejection : Succeeded
+    07:15:47 Transaction End
+==> 04-05-2025 07:15:53  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374881
+    07:15:54 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 07:15:54  Terminal ID : S1RK1CVO
+    Card Number : 461700******4567
+    07:16:02 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 07:16:06  Terminal ID : S1RK1CVO
+    Card Number : 461700******4567
+    07:16:09 Shutter Open -> Insert Cash
+    07:16:13 Shutter Close
+    07:16:20 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:16:20 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:16:44 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x98    
+     IDR100000x0    Rejectx2       
+    Total Amount IDR4900000
+    07:16:44 Shutter Open -> Take Cash
+    07:16:54 Shutter Close
+    07:16:55 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:16:55 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:16:56 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:17:00 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:17:01 Transaction Res. Received
+    (Host Sequence No. : 2311)
+    07:17:02 SolicitedStatus  Send : Succeeded
+    07:17:07 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:17:09 Transaction Res. Received
+    (Host Sequence No. : 2312)
+    07:17:24 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :98   
+    IDR100000:0    
+A2366:B2447:C2347:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:17      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2312
+SETORAN    RP.        4,900,000.00
+KE         XXXXXXXXX4585
+SALDO REK. RP.            5,050,707.96
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:17:28 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:17:28 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:17:33  Terminal ID : S1RK1CVO
+    Card Number : 461700******4567
+    07:17:36 Shutter Open -> Insert Cash
+    07:17:39 Shutter Close
+    07:17:45 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:17:45 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:18:09 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x99    
+     IDR100000x0    Rejectx3       
+    Total Amount IDR4950000
+    07:18:09 Shutter Open -> Take Cash
+    07:18:19 Shutter Close
+    07:18:20 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:18:20 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:18:22 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:18:25 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:18:27 Transaction Res. Received
+    (Host Sequence No. : 2312)
+    07:18:28 SolicitedStatus  Send : Succeeded
+    07:18:33 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:18:35 Transaction Res. Received
+    (Host Sequence No. : 2313)
+    07:18:50 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :99   
+    IDR100000:0    
+A2465:B2447:C2347:D2389:E0068:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:19      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2313
+SETORAN    RP.        4,950,000.00
+KE         XXXXXXXXX4585
+SALDO REK. RP.           10,000,707.96
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:18:54 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:18:54 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:19:00  Terminal ID : S1RK1CVO
+    Card Number : 461700******4567
+    07:19:04 Shutter Open -> Insert Cash
+    07:19:07 Shutter Close
+    07:19:13 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:19:13 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:19:37 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x97    
+     IDR100000x0    Rejectx3       
+    Total Amount IDR4850000
+    07:19:38 Shutter Open -> Take Cash
+    07:19:48 Shutter Close
+    07:19:48 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:19:48 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:19:51 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:19:54 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:19:56 Transaction Res. Received
+    (Host Sequence No. : 2313)
+    07:19:57 SolicitedStatus  Send : Succeeded
+    07:20:04 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:20:06 Transaction Res. Received
+    (Host Sequence No. : 2314)
+    07:20:21 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :97   
+    IDR100000:0    
+A2490:B2447:C2347:D2389:E0140:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:20      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2314
+SETORAN    RP.        4,850,000.00
+KE         XXXXXXXXX4585
+SALDO REK. RP.           14,850,707.96
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:20:24 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:20:25 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:20:29  Terminal ID : S1RK1CVO
+    Card Number : 461700******4567
+    07:20:32 Shutter Open -> Insert Cash
+    07:20:36 Shutter Close
+    07:20:42 Take Picture(Hand) : Succeeded
+             NotesInserted
+    07:20:42 Take Picture(Face) : Succeeded
+             NotesInserted
+    07:21:20 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x94    
+     IDR100000x0    Rejectx6       
+    Total Amount IDR4700000
+    07:21:20 Shutter Open -> Take Cash
+    07:21:30 Shutter Close
+    07:21:30 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:21:31 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:21:33 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    07:21:36 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    07:21:38 Transaction Res. Received
+    (Host Sequence No. : 2314)
+    07:21:39 SolicitedStatus  Send : Succeeded
+    07:21:43 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    07:21:45 Transaction Res. Received
+    (Host Sequence No. : 2315)
+    07:22:00 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :94   
+    IDR100000:0    
+A2490:B2447:C2347:D2389:E0234:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:22      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2315
+SETORAN    RP.        4,700,000.00
+KE         XXXXXXXXX4585
+SALDO REK. RP.           19,550,707.96
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    07:22:03 Take Picture(Face) : Succeeded
+             Receipt printed
+    07:22:04 SolicitedStatus  Send : Succeeded
+    07:22:10 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:22:10 Card ejection : Succeeded
+    07:22:10 Transaction End
+==> 04-05-2025 07:28:38  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374882
+    07:28:38 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 07:28:38  Terminal ID : S1RK1CVO
+    Card Number : 603298******4702
+    07:28:44 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 07:28:50  Terminal ID : S1RK1CVO
+    Card Number : 603298******4702
+    07:29:00 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    07:29:02 Transaction Res. Received
+    (Host Sequence No. : 2316)
+    07:29:04 SolicitedStatus  Send : Succeeded
+    07:29:10 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:29:10 Card ejection : Succeeded
+    07:29:11 Transaction End
+==> 04-05-2025 07:52:40  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374883
+    07:52:41 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 07:52:41  Terminal ID : S1RK1CVO
+    Card Number : 603298******1101
+    07:52:48 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 07:52:53  Terminal ID : S1RK1CVO
+    Card Number : 603298******1101
+    07:53:00 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CC B)
+    07:53:03 Transaction Res. Received
+    (Host Sequence No. : 2316)
+    07:53:03 SolicitedStatus  Send : Succeeded
+    07:53:08 Transaction Req. Send : Succeeded
+    (Operation Code : CCC CCAB)
+    07:53:11 Transaction Res. Received
+    (Host Sequence No. : 2316)
+    07:53:11 SolicitedStatus  Send : Succeeded
+    04-05-2025 07:53:29  Terminal ID : S1RK1CVO
+    Card Number : 603298******1101
+    07:53:33 Transaction Req. Send : Succeeded
+    (Operation Code : D      B)
+    07:53:35 Transaction Res. Received
+    (Host Sequence No. : 2317)
+    07:53:41 Banknote separation
+                        in cassette : Succeeded
+    IDR50000 :3    IDR100000:0    Reject   :0    
+    07:53:53 Shutter Close
+    07:53:53 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    07:53:53 Take Picture(Face) : Succeeded
+             NotesRemoved
+    07:53:54 Banknote ejection to
+                    banknote bucket : Succeeded
+A2487:B2447:C2347:D2389:E0234:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     07:54      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2317
+PENARIKAN  RP.          150,000.00
+        
+SALDO REK. RP.            1,386,917.12
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    07:53:54 SolicitedStatus  Send : Succeeded
+    07:53:59 Take Picture(Face) : Succeeded
+             CardRemoved
+    07:53:59 Card ejection : Succeeded
+    07:53:59 Transaction End
+==> 04-05-2025 08:09:42  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374884
+    08:09:43 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 08:09:43  Terminal ID : S1RK1CVO
+    Card Number : 603298******9672
+    08:09:49 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 08:09:54  Terminal ID : S1RK1CVO
+    Card Number : 603298******9672
+    08:09:59 Shutter Open -> Insert Cash
+    08:10:04 Shutter Close
+    08:10:10 Take Picture(Hand) : Succeeded
+             NotesInserted
+    08:10:11 Take Picture(Face) : Succeeded
+             NotesInserted
+    08:10:27 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x5    Rejectx1       
+    Total Amount IDR500000
+    08:10:27 Shutter Open -> Take Cash
+    08:10:38 Shutter Close
+    08:10:39 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:10:39 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:10:43 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    08:10:46 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    08:10:48 Transaction Res. Received
+    (Host Sequence No. : 2317)
+    08:10:49 SolicitedStatus  Send : Succeeded
+    08:10:56 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    08:10:59 Transaction Res. Received
+    (Host Sequence No. : 2318)
+    08:11:05 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:5    
+A2487:B2447:C2352:D2389:E0234:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:11      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2318
+SETORAN    RP.          500,000.00
+KE         XXXXXXXXX4141
+SALDO REK. RP.            1,771,028.00
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    08:11:09 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:11:09 SolicitedStatus  Send : Succeeded
+    08:11:15 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:11:16 Card ejection : Succeeded
+    08:11:16 Transaction End
+==> 04-05-2025 08:43:49  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374885
+    08:43:50 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 08:43:50  Terminal ID : S1RK1CVO
+    Card Number : 461699******7273
+    08:43:58 Take Picture(Face) : Succeeded
+             PINEntered
+    04-05-2025 08:44:03  Terminal ID : S1RK1CVO
+    Card Number : 461699******7273
+    08:44:07 Shutter Open -> Insert Cash
+    08:44:30 Shutter Close
+    08:44:35 Take Picture(Hand) : Succeeded
+             NotesInserted
+    08:44:35 Take Picture(Face) : Succeeded
+             NotesInserted
+    08:44:59 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x78    
+     IDR100000x0    Rejectx3       
+    Total Amount IDR3900000
+    08:44:59 Shutter Open -> Take Cash
+    08:45:16 Shutter Close
+    08:45:16 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:45:16 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:45:19 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    08:45:22 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    08:45:24 Transaction Res. Received
+    (Host Sequence No. : 2318)
+    08:45:25 SolicitedStatus  Send : Succeeded
+    08:45:42 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    08:45:44 Transaction Res. Received
+    (Host Sequence No. : 2319)
+    08:45:57 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :78   
+    IDR100000:0    
+A2487:B2447:C2352:D2389:E0312:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:46      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2319
+SETORAN    RP.        3,900,000.00
+KE         XXXXXXXXX0771
+SALDO REK. RP.            4,057,771.51
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    08:46:00 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:46:01 SolicitedStatus  Send : Succeeded
+    04-05-2025 08:46:09  Terminal ID : S1RK1CVO
+    Card Number : 461699******7273
+    08:46:13 Shutter Open -> Insert Cash
+    08:46:17 Shutter Close
+    08:46:24 Take Picture(Hand) : Succeeded
+             NotesInserted
+    08:46:24 Take Picture(Face) : Succeeded
+             NotesInserted
+    08:46:53 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x135  Rejectx4       
+    Total Amount IDR13500000
+    08:46:53 Shutter Open -> Take Cash
+    08:47:03 Shutter Close
+    08:47:04 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:47:04 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:47:08 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    08:47:11 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    08:47:12 Transaction Res. Received
+    (Host Sequence No. : 2319)
+    08:47:13 SolicitedStatus  Send : Succeeded
+    08:47:21 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    08:47:22 Transaction Res. Received
+    (Host Sequence No. : 2320)
+    08:47:41 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:135  
+A2487:B2447:C2487:D2389:E0312:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:47      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2320
+SETORAN    RP.       13,500,000.00
+KE         XXXXXXXXX0771
+SALDO REK. RP.           17,557,771.51
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    08:47:45 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:47:46 SolicitedStatus  Send : Succeeded
+    04-05-2025 08:47:50  Terminal ID : S1RK1CVO
+    Card Number : 461699******7273
+    08:47:54 Shutter Open -> Insert Cash
+    08:47:57 Shutter Close
+    08:48:04 Take Picture(Hand) : Succeeded
+             NotesInserted
+    08:48:05 Take Picture(Face) : Succeeded
+             NotesInserted
+    08:48:28 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x54    
+     IDR100000x2    Rejectx4       
+    Total Amount IDR2900000
+    08:48:29 Shutter Open -> Take Cash
+    08:48:39 Shutter Close
+    08:48:39 Take Picture(Hand) : Succeeded
+             NotesRemoved
+    08:48:39 Take Picture(Face) : Succeeded
+             NotesRemoved
+    08:48:43 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    08:48:47 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    08:48:49 Transaction Res. Received
+    (Host Sequence No. : 2320)
+    08:48:49 SolicitedStatus  Send : Succeeded
+    08:48:56 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    08:48:58 Transaction Res. Received
+    (Host Sequence No. : 2321)
+    08:49:10 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :54   
+    IDR100000:2    
+A2487:B2447:C2489:D2389:E0366:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:49      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2321
+SETORAN    RP.        2,900,000.00
+KE         XXXXXXXXX0771
+SALDO REK. RP.           20,457,771.51
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    08:49:13 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:49:14 SolicitedStatus  Send : Succeeded
+    04-05-2025 08:49:21  Terminal ID : S1RK1CVO
+    Card Number : 461699******7273
+    08:49:25 Shutter Open -> Insert Cash
+    08:49:28 Shutter Close
+    08:49:34 Take Picture(Hand) : Succeeded
+             NotesInserted
+    08:49:34 Take Picture(Face) : Succeeded
+             NotesInserted
+    08:49:38 Counted banknote :
+     IDR10000x0     IDR20000x0     IDR50000x0     
+     IDR100000x3    Rejectx0       
+    Total Amount IDR300000
+    08:49:41 Take Picture(Face) : Succeeded
+             DepositConfirmed
+    08:49:44 Transaction Req. Send : Succeeded
+    (Operation Code : BD     B)
+    08:49:46 Transaction Res. Received
+    (Host Sequence No. : 2321)
+    08:49:47 SolicitedStatus  Send : Succeeded
+    08:49:59 Transaction Req. Send : Succeeded
+    (Operation Code : I      B)
+    08:50:01 Transaction Res. Received
+    (Host Sequence No. : 2322)
+    08:50:07 Stored banknote :
+    IDR10000 :0    IDR20000 :0    IDR50000 :0    
+    IDR100000:3    
+A2487:B2447:C2492:D2389:E0366:F0000:R0000
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:50      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+NO. RECORD  2322
+SETORAN    RP.          300,000.00
+KE         XXXXXXXXX0771
+SALDO REK. RP.           20,757,771.51
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+    08:50:11 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:50:11 SolicitedStatus  Send : Succeeded
+    04-05-2025 08:50:19  Terminal ID : S1RK1CVO
+    Card Number : 461699******7273
+    08:51:06 Transaction Req. Send : Succeeded
+    (Operation Code : DA     B)
+    08:51:08 Transaction Res. Received
+    (Host Sequence No. : 2323)
+    08:51:08 SolicitedStatus  Send : Succeeded
+    08:51:22 Transaction Req. Send : Succeeded
+    (Operation Code : DA  B  B)
+    08:51:23 Transaction Res. Received
+    (Host Sequence No. : 2324)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:51      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+RECORD NO.  2324
+TRANSFER RP.       20,600,000.00
+DARI TABUNGAN   
+REK. NO. : XXXXXXXXX0771
+KE       : SYIFA NUR LATHIFAH  
+REK. NO. : 1300021345080
+           
+CARI ATM MANDIRI KETEMUNYA ATM LINK
+     SINI DEH KITA KENALINK
+ ATM LINK SAMA DENGAN ATM MANDIRI
+DENGAN ATAU TANPA LOGO BANK MANDIRI
+   
+    08:51:29 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:51:29 SolicitedStatus  Send : Succeeded
+    08:51:35 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:51:35 Card ejection : Succeeded
+    08:51:35 Transaction End
+==> 04-05-2025 08:51:43  Terminal ID : S1RK1CVO
+    Machine Sequence No : 374886
+    08:51:43 Take Picture(Face) : Succeeded
+             CardInserted
+    04-05-2025 08:51:44  Terminal ID : S1RK1CVO
+    Card Number : 981002******3860
+    08:51:48 Take Picture(Face) : Succeeded
+             PINEntered
+    08:51:51 Transaction Req. Send : Succeeded
+    (Operation Code : DI     B)
+    08:51:53 Transaction Res. Received
+    (Host Sequence No. : 2325)
+    08:51:54 SolicitedStatus  Send : Succeeded
+    08:51:58 Transaction Req. Send : Succeeded
+    (Operation Code :   A    B)
+    08:52:00 Transaction Res. Received
+    (Host Sequence No. : 2326)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:52      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+*TRANSAKSI ADMIN DITOLAK
+*  /  /     :  
+    08:52:04 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:52:04 SolicitedStatus  Send : Succeeded
+    08:52:09 Transaction Req. Send : Succeeded
+    (Operation Code : B AB   B)
+    08:52:11 Transaction Res. Received
+    (Host Sequence No. : 2326)
+    08:52:12 SolicitedStatus  Send : Succeeded
+    08:52:21 Transaction Req. Send : Succeeded
+    (Operation Code : B A    B)
+    08:52:23 Transaction Res. Received
+    (Host Sequence No. : 2326)
+    08:52:24 SolicitedStatus  Send : Succeeded
+    08:52:32 Transaction Req. Send : Succeeded
+    (Operation Code : B AA   B)
+    08:52:34 Transaction Res. Received
+    (Host Sequence No. : 2326)
+    08:52:35 SolicitedStatus  Send : Succeeded
+    08:52:44 Transaction Req. Send : Succeeded
+    (Operation Code : B AAC  B)
+    08:52:46 Transaction Res. Received
+    (Host Sequence No. : 2326)
+TANGGAL      WAKTU      TERMINAL
+04/05/25     08:52      S1RK1CVO
+               
+LOKASI      CMH CB CIMAHI 02         
+   DENOM      :       50000
+   JUMLAH     : RP.    50,000,000,
+   
+   DENOM      :      100000
+   JUMLAH     : RP.   100,000,000,
+   TOTAL JUMLAH : RP.   150,000,000,
+      STRUK INI ADALAH TANDA
+         PENGISIAN KAS ATM
+    08:52:47 SolicitedStatus  Send : Succeeded
+    08:52:53 Take Picture(Face) : Succeeded
+             Receipt printed
+    08:52:55 Take Picture(Face) : Succeeded
+             CardRemoved
+    08:52:55 Card ejection : Succeeded
+    08:52:55 Transaction End
+    08:53:01 Logged into Supervisor Mode
+---StandardCash -----------------------------
+Terminal ID:   S1RK1CVO      Branch No:   12345678
+                                       04-05-2025 08:53:25
+            ****    Denomination count    ****
+Note              Initial    Dispensed    Deposited    Remaining
+IDR1000                 0            0            0            0
+IDR2000                 0            0            0            0
+IDR5000                 0            0            0            0
+IDR10000                0            0            0            0
+IDR20000                0            0            0            0
+IDR50000             1000          571         4824         5253
+IDR100000            1000          687         4615         4928
+Total amount    150000000     97250000    702700000    755450000
+---StandardCash -----------------------------
+Terminal ID:   S1RK1CVO      Branch No:   12345678
+                                       04-05-2025 08:53:28
+            ****        Cash count        ****
+Cassette  Type         Denomi     Initial  Current  Status
+CAS_A     Recycle      IDR50000       500     2487  Full
+CAS_B     Recycle      IDR50000       500     2447  Full
+CAS_C     Recycle      IDR100000      500     2492  High
+CAS_D     Recycle      IDR100000      500     2389  Full
+CAS_E     Dep&Rej&Ret  -                0      366  Normal
+CAS_F     -            -                -        -  -
+CAS_R     Retract      -                0        0  Empty
+---Settlement 04-05-2025 08:53:52 ----------
+Terminal No.S1RK1CVO      Serial No.000412
+Start of settlement period:04-03-2025 11:10:10
+End of settlement period:04-05-2025 08:53:52
+    08:54:10 Safe Door : Opened
+    08:59:42 Safe Door : Closed
+Replenishment
+Serial No.000412   Date:04-05-2025 09:00:58
+ Cas A        B        C        D        E
+     IDR50000 IDR50000 IDR100K  IDR100K  ALL
+ Typ Recycle  Recycle  Recycle  Recycle  Dp&Rj&Rt
+ Cnt 500      500      500      500      0
+---StandardCash -----------------------------
+Terminal ID:   S1RK1CVO      Branch No:   12345678
+                                       04-05-2025 09:01:33
+            ****    Denomination count    ****
+Note              Initial    Dispensed    Deposited    Remaining
+IDR1000                 0            0            0            0
+IDR2000                 0            0            0            0
+IDR5000                 0            0            0            0
+IDR10000                0            0            0            0
+IDR20000                0            0            0            0
+IDR50000             1000            0            0         1000
+IDR100000            1000            0            0         1000
+Total amount    150000000            0            0    150000000
+---StandardCash -----------------------------
+Terminal ID:   S1RK1CVO      Branch No:   12345678
+                                       04-05-2025 09:01:35
+            ****        Cash count        ****
+Cassette  Type         Denomi     Initial  Current  Status
+CAS_A     Recycle      IDR50000       500      495  Normal
+CAS_B     Recycle      IDR50000       500      495  Normal
+CAS_C     Recycle      IDR100000      500      495  Normal
+CAS_D     Recycle      IDR100000      500      495  Normal
+CAS_E     Dep&Rej&Ret  -                0       20  Normal
+CAS_F     -            -                -        -  -
+CAS_R     Retract      -                0        0  Empty

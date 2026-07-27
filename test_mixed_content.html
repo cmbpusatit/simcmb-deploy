@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <title>Mixed Content Test</title>
+    <link href="css/stylesheets.css" rel="stylesheet" type="text/css" />
+    <style>
+        body { padding: 20px; font-family: Arial, sans-serif; }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ddd; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Mixed Content Fix Test</h1>
+    
+    <div class="test-section">
+        <h2>FontAwesome Icons Test</h2>
+        <p>If fonts load correctly, you should see icons below:</p>
+        <i class="icon-home"></i> Home
+        <i class="icon-user"></i> User
+        <i class="icon-search"></i> Search
+        <i class="icon-cog"></i> Settings
+    </div>
+    
+    <div class="test-section">
+        <h2>Bootstrap Glyphicons Test</h2>
+        <p>Bootstrap glyphicons:</p>
+        <span class="glyphicon glyphicon-star"></span> Star
+        <span class="glyphicon glyphicon-heart"></span> Heart
+        <span class="glyphicon glyphicon-ok"></span> OK
+    </div>
+    
+    <div class="test-section">
+        <h2>Console Check</h2>
+        <p>Open browser console (F12) and check for:</p>
+        <ul>
+            <li class="success">✓ No mixed content errors</li>
+            <li class="success">✓ All fonts loaded via HTTPS</li>
+            <li class="success">✓ No blocked resource warnings</li>
+        </ul>
+    </div>
+    
+    <script>
+        // Check for mixed content issues
+        console.log('Testing mixed content fixes...');
+        
+        // Test font loading
+        document.fonts.ready.then(function() {
+            console.log('✓ All fonts loaded successfully');
+        }).catch(function(error) {
+            console.error('✗ Font loading error:', error);
+        });
+        
+        // Check for any HTTP requests
+        if (location.protocol === 'https:') {
+            console.log('✓ Page loaded over HTTPS');
+        } else {
+            console.warn('⚠ Page not loaded over HTTPS');
+        }
+    </script>
+</body>
+</html>

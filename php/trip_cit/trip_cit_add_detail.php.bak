@@ -1,0 +1,83 @@
+<?php
+require_once("../../include/sessionchecker.php");
+require_once("../../include/common.php");
+require_once("../../include/rupiah.php");
+require_once("../../include/mainconfig.php");
+require_once("../../include/db_functions.php");
+require_once("../../include/sessioninfo.php");
+
+$res = [];
+
+$username = $_SESSION['login'];
+$now = date('Y-m-d H:i:s');
+
+$p_id3 = '';
+if(isset($_REQUEST['p_id3']))
+    $p_id3 = $_REQUEST['p_id3'];
+
+$p_valuta_kode3 = '';
+if(isset($_REQUEST['p_valuta_kode3']))
+    $p_valuta_kode3 = $_REQUEST['p_valuta_kode3'];
+
+$p_denom3 = '';
+if(isset($_REQUEST['p_denom3']))
+    $p_denom3 = $_REQUEST['p_denom3'];
+
+//diganti nominal
+$p_total_lembar3 = '';
+if(isset($_REQUEST['p_total_lembar3']))
+    $p_total_lembar3 = $_REQUEST['p_total_lembar3'];
+
+$ex_denom = explode('#*#', $p_denom3);
+$DENOM = $ex_denom[0];
+$DENOM_NAMA = $ex_denom[1];
+
+$p_lembar = ($p_total_lembar3/$DENOM);
+
+if($p_valuta_kode3 <> 'IDR')
+{
+    $tanggal_kurs = GetValue("db_cit.trip_cit_header", "TANGGAL", "ID = '$p_id3'");
+    $p_tgl = $tanggal_kurs;
+
+    // $p_tgl = date('Y-m-d');
+
+    $kurs = getKursLokal($p_valuta_kode3, $p_tgl);
+
+    $TOTAL_NOMINAL = str_replace(",", "", $kurs['tengah'])*$p_lembar;
+
+    $kurs_tengah = str_replace(",", "", $kurs['tengah'])*1;
+
+}
+else
+{
+    $TOTAL_NOMINAL = $DENOM*$p_lembar;
+    $kurs_tengah = 0;
+}
+
+$p_act = 'tambah';
+
+$sql    = "INSERT
+INTO
+db_cit.trip_cit_detail
+SET
+ID_HEADER = '$p_id3',
+VALUTA_KODE = '$p_valuta_kode3',
+DENOM_NAMA = '$DENOM_NAMA',
+DENOM = '$DENOM',
+TOTAL_LEMBAR = '$p_lembar',
+KURS_TENGAH = '$kurs_tengah',
+TOTAL_NOMINAL = '$TOTAL_NOMINAL',
+CREATED_BY = '$username'";
+
+$result = $koneksi->query($sql);
+
+if($result)
+{
+    $res ['status'] = true;
+    $res ['message'] = 'Berhasil '.$p_act.' data!';
+}else{
+    $res ['status'] = false;
+    $res ['message'] = 'Gagal '.$p_act.' data!';
+}
+
+echo json_encode($res);
