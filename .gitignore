@@ -19,7 +19,9 @@ upload/
 debug_*.php
 
 # Config sensitif
-../include/mainconfig.php
+mainconfig.php
+config.php
+*.sql
 
 # OS files
 .DS_Store
